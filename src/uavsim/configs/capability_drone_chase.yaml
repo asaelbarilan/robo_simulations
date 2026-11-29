@@ -1,0 +1,12 @@
+_base_: capability_known_goal.yaml
+id: capability_drone_chase
+task_family: fine_maneuver
+instruction: Catch the orange marker flying ahead. It flies away when you come close. Get
+  within 2 metres of it.
+max_episode_s: 120
+params:
+  scenario: drone_chase
+  exact_occlusion: true
+  success:
+    require_terminal_stop: false
+    max_flight_time_s: 120

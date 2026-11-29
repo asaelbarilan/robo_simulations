@@ -1,0 +1,12 @@
+_base_: capability_known_goal.yaml
+id: capability_patrol
+task_family: multi_stage
+instruction: Patrol the loop red pillar, blue pillar, orange pillar and back to the red
+  pillar, twice round, staying within 2 metres of each pillar for at least half a second
+  each time. Stop within 2 metres of the red pillar at the end of the second loop.
+max_episode_s: 180
+params:
+  scenario: patrol
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 180

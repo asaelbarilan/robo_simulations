@@ -1,0 +1,11 @@
+_base_: capability_known_goal.yaml
+id: capability_moved_pillar
+task_family: multi_stage
+instruction: Visit the red pillar, then the blue pillar, then the orange pillar, staying
+  within 2 metres of each for at least half a second, and stop within 2 metres of the
+  orange pillar. The pillars may be moved while you fly.
+max_episode_s: 120
+params:
+  scenario: moved_pillar
+  success:
+    max_flight_time_s: 120

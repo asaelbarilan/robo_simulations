@@ -1,0 +1,110 @@
+[
+  {
+    "condition": "radio / no loss",
+    "metric": "rescued",
+    "mean": 5.6,
+    "bootstrap95": [
+      4.8,
+      6.0
+    ]
+  },
+  {
+    "condition": "radio / loss",
+    "metric": "rescued",
+    "mean": 6.0,
+    "bootstrap95": [
+      6.0,
+      6.0
+    ]
+  },
+  {
+    "condition": "no radio / no loss",
+    "metric": "rescued",
+    "mean": 6.0,
+    "bootstrap95": [
+      6.0,
+      6.0
+    ]
+  },
+  {
+    "condition": "no radio / loss",
+    "metric": "rescued",
+    "mean": 6.0,
+    "bootstrap95": [
+      6.0,
+      6.0
+    ]
+  },
+  {
+    "condition": "no reservations / loss",
+    "metric": "rescued",
+    "mean": 6.0,
+    "bootstrap95": [
+      6.0,
+      6.0
+    ]
+  },
+  {
+    "condition": "mixed skills / loss",
+    "metric": "rescued",
+    "mean": 6.0,
+    "bootstrap95": [
+      6.0,
+      6.0
+    ]
+  },
+  {
+    "condition": "radio / no loss",
+    "metric": "survivors",
+    "mean": 4.4,
+    "bootstrap95": [
+      3.4,
+      5.2
+    ]
+  },
+  {
+    "condition": "radio / loss",
+    "metric": "survivors",
+    "mean": 3.9,
+    "bootstrap95": [
+      3.2,
+      4.6
+    ]
+  },
+  {
+    "condition": "no radio / no loss",
+    "metric": "survivors",
+    "mean": 5.2,
+    "bootstrap95": [
+      4.2,
+      6.0
+    ]
+  },
+  {
+    "condition": "no radio / loss",
+    "metric": "survivors",
+    "mean": 4.6,
+    "bootstrap95": [
+      4.0,
+      5.0
+    ]
+  },
+  {
+    "condition": "no reservations / loss",
+    "metric": "survivors",
+    "mean": 5.0,
+    "bootstrap95": [
+      5.0,
+      5.0
+    ]
+  },
+  {
+    "condition": "mixed skills / loss",
+    "metric": "survivors",
+    "mean": 5.0,
+    "bootstrap95": [
+      5.0,
+      5.0
+    ]
+  }
+]

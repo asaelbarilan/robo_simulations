@@ -1,0 +1,409 @@
+{
+  "upstream": "https://github.com/asaelbarilan/drones_architecture_comparison_paper",
+  "date": "2026-11-29",
+  "scope": "Simulator, camera, contracts and capability scene configurations only",
+  "files": [
+    {
+      "source": "src/uavlab/contracts/admission.py",
+      "sha256": "7923252667d725eb11c01c07187f702653df4adc096bf9003ee4268f7c91f90a",
+      "destination": "src/uavsim/contracts/admission.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/common.py",
+      "sha256": "b8e365c66b48a9887cf7c661b3519ef0810bbe6b31ae441e7d111533149f572d",
+      "destination": "src/uavsim/contracts/common.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/decision.py",
+      "sha256": "d5be47b5f9d737610072776e4290ad1994d2f3c033b7f000c56935256f2da84c",
+      "destination": "src/uavsim/contracts/decision.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/env_status.py",
+      "sha256": "1e98c1a90fd75f67dabfdccf505d854399e873539a5a665b8d4181a4e6d56285",
+      "destination": "src/uavsim/contracts/env_status.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/events.py",
+      "sha256": "c5869649dc969b8db1cef79be76e3ac0c316bbba503369b9613d9d5ee2becde3",
+      "destination": "src/uavsim/contracts/events.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/memory.py",
+      "sha256": "6b1a03c1de49c2716bb8a939c9ab24242abe03c97ad6a7153c4cf49b1e501134",
+      "destination": "src/uavsim/contracts/memory.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/mission.py",
+      "sha256": "480766ce32d4e2cdfb7a3f4235270c1fe542aa728d197c2e946686f947db6f83",
+      "destination": "src/uavsim/contracts/mission.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/motion.py",
+      "sha256": "b466246ae9dfb1c2731bfe42ea613e8631e4b06ebef2ef99bf05a562c2c18ff6",
+      "destination": "src/uavsim/contracts/motion.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/observation.py",
+      "sha256": "f2a82797ea8d3c72efe272d69df62b84e864db87cfdd52eb8facb1d7ce5da61e",
+      "destination": "src/uavsim/contracts/observation.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/perception.py",
+      "sha256": "b6334f4046ef650a3caffa8afc8a9301ac4aca06d8f1ceae6ed2ac327fb05671",
+      "destination": "src/uavsim/contracts/perception.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/progress.py",
+      "sha256": "bd78fd01ffc3160568a352eb4b5386b149ae7fc6e98fc61d3dc53d992b25d605",
+      "destination": "src/uavsim/contracts/progress.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/safety.py",
+      "sha256": "3586e9b2797872fc1574a1779c5eb968af985b78ba33eb63c74704707c9e025f",
+      "destination": "src/uavsim/contracts/safety.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/contracts/__init__.py",
+      "sha256": "c59559b00b49b704f74eddb907f95da9288631d464102d1e3cd85eae20b295e4",
+      "destination": "src/uavsim/contracts/__init__.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_batch.py",
+      "sha256": "03210c8b14bacdb81e52922c3b098eab09865c55f80a7d461b8103d363abd582",
+      "destination": "src/uavsim/adapters/gym/capability_batch.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_env.py",
+      "sha256": "4258fc50e36bf5489b0fbce5861ca5c43167722797f4efad41e45c49cf4fc426",
+      "destination": "src/uavsim/adapters/gym/capability_env.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_ladder.py",
+      "sha256": "6268f155054602c43aff7ebedaa9db77892a65ecaeb036c488f3594fe813292e",
+      "destination": "src/uavsim/adapters/gym/capability_ladder.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_layouts.py",
+      "sha256": "66f01e9d956189fca2630ee9571bd1c4be144ede2e86bed744786e005a493b0a",
+      "destination": "src/uavsim/adapters/gym/capability_layouts.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_maze_cues.py",
+      "sha256": "8eb59d2c55476f0f1d3cd927d3d38f33429e7119ca8e11a29649062cbc4e2c0d",
+      "destination": "src/uavsim/adapters/gym/capability_maze_cues.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_plans.py",
+      "sha256": "84846ce7755b365399f22b36b86eb0381717845b808141cbea8f63d46caf5279",
+      "destination": "src/uavsim/adapters/gym/capability_plans.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/capability_seeded.py",
+      "sha256": "fb1da8d0f592f4b9bb8eaaa1c59ae24044cf1f4728eda0de1b8668ee6abef757",
+      "destination": "src/uavsim/adapters/gym/capability_seeded.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/deterministic_env.py",
+      "sha256": "c05d6798db7fcd359792048614b3c2afe9b9ebd08c978d2325d9f3d0a2afa7c5",
+      "destination": "src/uavsim/adapters/gym/deterministic_env.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/render.py",
+      "sha256": "f5b815d1a382cb2a11aa649aa40a030beb8c223c0dc5022399645ba63f896d24",
+      "destination": "src/uavsim/adapters/gym/render.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/adapters/gym/__init__.py",
+      "sha256": "d0556afb241e54167d109487dbca27d8a6bc2ea6600e840fccef2c643d301439",
+      "destination": "src/uavsim/adapters/gym/__init__.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/core/camera.py",
+      "sha256": "0ca43b3bc85a97057ed3f8b5c81fa4f54f5f56340184279a45c67e52dc3e42c5",
+      "destination": "src/uavsim/core/camera.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "src/uavlab/core/frame_store.py",
+      "sha256": "804fa13d1a3e8a6697cb0d6bda03773ff819c989bcddd10d541ec039ecea5685",
+      "destination": "src/uavsim/core/frame_store.py",
+      "transform": "namespace uavlab -> uavsim; subsequent refactors tracked by Git"
+    },
+    {
+      "source": "configs/environments/capability_approach_hover.yaml",
+      "sha256": "13bf566c0308479a87f42d4f8de7ab307ae81f4b515448e9f50efd865094e895",
+      "destination": "src/uavsim/configs/capability_approach_hover.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_blocked_route.yaml",
+      "sha256": "f2c5de0fa1b5df9216922dc50cd7335976e8d35b218381aba812fc960b581c07",
+      "destination": "src/uavsim/configs/capability_blocked_route.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_closing_passage.yaml",
+      "sha256": "914a343494ef2a9faf6aa9d14a463fc37f1c15f6bebe841ddbc3e4480760ef81",
+      "destination": "src/uavsim/configs/capability_closing_passage.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_closing_passage_late.yaml",
+      "sha256": "a91603b4b5656163d3572f5b4dd094264ce4eb3238e25a5f29ed7e6a3d326cb9",
+      "destination": "src/uavsim/configs/capability_closing_passage_late.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_colour_chain.yaml",
+      "sha256": "97129e9b0c1fc12f8a4df388e5f61e4815ddbcae39c2bbe3fcb08c86efbb221b",
+      "destination": "src/uavsim/configs/capability_colour_chain.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_conditional_gate.yaml",
+      "sha256": "feb5b11b82e9d8fbd3bab7b0443d987300e9c3acc31dcd0fb81f0b1d8af9b178",
+      "destination": "src/uavsim/configs/capability_conditional_gate.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_conditional_search.yaml",
+      "sha256": "76fe718dee95006e92128336adcfba002df2f425ce79d3aefbc557733a0646f0",
+      "destination": "src/uavsim/configs/capability_conditional_search.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_drone_chase.yaml",
+      "sha256": "fc6be7ce370c5dbe17beb5b23d3c30ed7d24dc145c6a6f765e60c722183fdaf6",
+      "destination": "src/uavsim/configs/capability_drone_chase.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_follow_target.yaml",
+      "sha256": "43ac08698bd97a6ca468cb9dc3dc43f2b4854b38e4dfce9a9bc6adf69beec5b0",
+      "destination": "src/uavsim/configs/capability_follow_target.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_follow_target_slow.yaml",
+      "sha256": "b28e3b737bea148bb4c911b145118b17a8d0272e389ad65bbf47ff336a074f9e",
+      "destination": "src/uavsim/configs/capability_follow_target_slow.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_forest.yaml",
+      "sha256": "d06eb9a0f74b8f29c0b53ca031952fedd92e5f2b7845ee66ecfb1dcc6bd49d41",
+      "destination": "src/uavsim/configs/capability_forest.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_known_goal.yaml",
+      "sha256": "e4d3cfff05e4b567f86337fc21f750d8883cdb6eb644ec5e1af59bd3ad20c6b8",
+      "destination": "src/uavsim/configs/capability_known_goal.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze.yaml",
+      "sha256": "a8f90138b4a12cd2916ba3c48d6506b36bac855f89be1bed96801e97b20ccd6e",
+      "destination": "src/uavsim/configs/capability_maze.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_l1.yaml",
+      "sha256": "3df93946581f7c7cccd9e07fae202ddb4a16827551f4ef2f55ee61135a1e9d55",
+      "destination": "src/uavsim/configs/capability_maze_l1.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_l3.yaml",
+      "sha256": "613937aeea6d3ddc6027902b4b9a6929b88d7b5f3b73a917be8bb40303983424",
+      "destination": "src/uavsim/configs/capability_maze_l3.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_l4.yaml",
+      "sha256": "144d7ae3212178c1effc318697704d7df0d8b5fd69d0061e52df867915aecbc6",
+      "destination": "src/uavsim/configs/capability_maze_l4.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_l5.yaml",
+      "sha256": "4a405378c435caae343c887ba7fabc0262cf54c3db5a078c2e6328b6d6f5419a",
+      "destination": "src/uavsim/configs/capability_maze_l5.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_order.yaml",
+      "sha256": "659f958fad19276e520b9e4737a0bf85ebdd769b3301a65686be1b10cadf372b",
+      "destination": "src/uavsim/configs/capability_maze_order.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_region.yaml",
+      "sha256": "eb5bbf2f9095637243aa5bb48d4332b63c03896d3348f6b221356aaf66598f7e",
+      "destination": "src/uavsim/configs/capability_maze_region.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_maze_route.yaml",
+      "sha256": "5451cbc4cdebe24c146edf8bfae7b588b24b12dbbf7dc03bcdd6eb7897936b34",
+      "destination": "src/uavsim/configs/capability_maze_route.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_moved_pillar.yaml",
+      "sha256": "05cda23c6da1d40e1ca19c5b9b9f777efcde47bff589fe44dcc7dcb98c31d7ae",
+      "destination": "src/uavsim/configs/capability_moved_pillar.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_obstacle_low_wall.yaml",
+      "sha256": "1b2ed10078278f51dab231cf799c89ffa9ed76c18a9c9d1c2951fb6d366a7d18",
+      "destination": "src/uavsim/configs/capability_obstacle_low_wall.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_obstacle_post.yaml",
+      "sha256": "b2a9352a1f1a23644ed494cd9b9b14649ffbdc3217248ec7ea559133e0ef59c7",
+      "destination": "src/uavsim/configs/capability_obstacle_post.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_obstacle_slalom.yaml",
+      "sha256": "b701fd93867a9007b1bae5e75073fe9a736dfc8b7f520cccfe58bc02a316a348",
+      "destination": "src/uavsim/configs/capability_obstacle_slalom.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_ordered_visit.yaml",
+      "sha256": "6d63fcbea9a17ff5995ad4aeb732a20c8509a025fd4b67c7291cdc027dfc7ede",
+      "destination": "src/uavsim/configs/capability_ordered_visit.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_ordered_visit_3.yaml",
+      "sha256": "101afff7298d41aa980bbd04cee8016e99ad21c481b2a62a497b5b4f5c54acce",
+      "destination": "src/uavsim/configs/capability_ordered_visit_3.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_ordered_visit_4.yaml",
+      "sha256": "547169bcd6bfa2831a2e0da9b7d9c73aa18bc6a64a933292727eb056f83627a5",
+      "destination": "src/uavsim/configs/capability_ordered_visit_4.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_ordered_visit_tools.yaml",
+      "sha256": "b5d96d397d4f599ddbf6ba852e26518f163dc9483cc1712b08a6af5cbcbef09a",
+      "destination": "src/uavsim/configs/capability_ordered_visit_tools.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_overturned_vehicle.yaml",
+      "sha256": "14b0fbdd500a917b303a49d0bc1be9d97d7c19f1e7948dad378a3ec1a2e7c5f1",
+      "destination": "src/uavsim/configs/capability_overturned_vehicle.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_patrol.yaml",
+      "sha256": "c7354cdbc6a3cde6cc65ac3c5c9606559c6573358a833f246d754889c2c8c372",
+      "destination": "src/uavsim/configs/capability_patrol.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_reasoning_gates.yaml",
+      "sha256": "072064ae862ada7cf3fe4938cf84fc98f905be3e336ce603d2b564f12a75a8a0",
+      "destination": "src/uavsim/configs/capability_reasoning_gates.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_revisit.yaml",
+      "sha256": "2d857fbf63b0048455735871230ee339edec3c6f34bcfb24c0fb412f62c372bb",
+      "destination": "src/uavsim/configs/capability_revisit.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_rooms.yaml",
+      "sha256": "df673330b43e1f1b9bca704ee735172518a8b69fc51ce0d898a2c078a713efe1",
+      "destination": "src/uavsim/configs/capability_rooms.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_shortest_tour.yaml",
+      "sha256": "3703b38cb7577be8bb6e07ee9585fd969e4995d03f991c4b6cb68e0f6e17f14c",
+      "destination": "src/uavsim/configs/capability_shortest_tour.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_spatial_relation.yaml",
+      "sha256": "7c6df630489a16bd99c1f8039432dfbbb9d44b87b6a5ac3c63dfa8ffd6e6fdc0",
+      "destination": "src/uavsim/configs/capability_spatial_relation.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_tour_6.yaml",
+      "sha256": "d71618557ea8df6efee88308186f71697925888c9ac23959375e8e37a5129038",
+      "destination": "src/uavsim/configs/capability_tour_6.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_turn_search.yaml",
+      "sha256": "a379698336a120557ac7fde460c84ac43d0705db68541a136f18376c8a5e00ed",
+      "destination": "src/uavsim/configs/capability_turn_search.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_turn_search_tools.yaml",
+      "sha256": "00fa7e73fc2907cf7cc9d8b2d2bbca8c1f0356c68aa0fa8d06e26ced12d3aa21",
+      "destination": "src/uavsim/configs/capability_turn_search_tools.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_unordered_set.yaml",
+      "sha256": "d61f46f18fab0e7362d814cce27a8afa29ced7bd34ca91fb54fbf6e69c493a81",
+      "destination": "src/uavsim/configs/capability_unordered_set.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_visible_target.yaml",
+      "sha256": "24b2e98086831d78fdc9b7df6d113de89023166de99b090909d7694159ca3750",
+      "destination": "src/uavsim/configs/capability_visible_target.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_visible_target_slow_240_dev.yaml",
+      "sha256": "b7136f4d00e43edf73bf4418cb6a3f7016f8f2ae88f268520677e3604bd79bcc",
+      "destination": "src/uavsim/configs/capability_visible_target_slow_240_dev.yaml",
+      "transform": "none"
+    },
+    {
+      "source": "configs/environments/capability_visible_target_tools.yaml",
+      "sha256": "9695695319c339081e2fcf0fa45b6981228521bb94362f3ca06185c6a37b1e2a",
+      "destination": "src/uavsim/configs/capability_visible_target_tools.yaml",
+      "transform": "none"
+    }
+  ]
+}

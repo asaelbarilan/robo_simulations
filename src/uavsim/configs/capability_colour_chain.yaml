@@ -1,0 +1,11 @@
+_base_: capability_known_goal.yaml
+id: capability_colour_chain
+task_family: multi_stage
+instruction: Fly to the red pillar and stay within 2 metres of it for at least half a
+  second. A small cube stands next to it. Then fly to the pillar that has the same colour
+  as the cube and stop within 2 metres of it.
+max_episode_s: 90
+params:
+  scenario: colour_chain
+  success:
+    max_flight_time_s: 90

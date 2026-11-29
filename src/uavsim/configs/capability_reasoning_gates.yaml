@@ -1,0 +1,12 @@
+_base_: capability_known_goal.yaml
+id: capability_reasoning_gates
+task_family: conditional_task
+instruction: Each of the two walls ahead has three coloured gates. Pass the first wall
+  through the gate that has the colour of a ripe banana, then pass the second wall through
+  the gate that has the colour of a clear sky. Stay below 7 metres. Then fly to the red
+  pillar and stop within 2 metres of it.
+max_episode_s: 120
+params:
+  scenario: reasoning_gates
+  success:
+    max_flight_time_s: 120

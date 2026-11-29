@@ -1,0 +1,14 @@
+# D-211 maze with a language cue (the corridor route from the entrance); the maze_l3 layout of the same seed
+# (src/uavlab/adapters/gym/capability_maze_cues.py). The flight's instruction is built from the
+# seed by capability_maze_cues.mission_text; the text below only describes the task.
+_base_: capability_known_goal.yaml
+id: capability_maze_route
+task_family: long_horizon_nav
+instruction: Enter the maze and find the red pillar using the cue in the mission text, then
+  stop within 2 metres of it. Stay below 7 metres and do not touch the walls.
+max_episode_s: 360
+params:
+  scenario: maze_route
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 360

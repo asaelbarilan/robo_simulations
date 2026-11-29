@@ -1,0 +1,12 @@
+# D-203 maze ladder level 1 (see src/uavlab/adapters/gym/capability_ladder.py); level 2 is capability_maze.
+_base_: capability_known_goal.yaml
+id: capability_maze_l1
+task_family: long_horizon_nav
+instruction: The red pillar is somewhere inside the maze ahead. Enter the maze, find the red
+  pillar and stop within 2 metres of it. Stay below 7 metres and do not touch the walls.
+max_episode_s: 240
+params:
+  scenario: maze_l1
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 240

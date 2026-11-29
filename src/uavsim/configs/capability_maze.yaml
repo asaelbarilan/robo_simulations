@@ -1,0 +1,11 @@
+_base_: capability_known_goal.yaml
+id: capability_maze
+task_family: long_horizon_nav
+instruction: The red pillar is somewhere inside the maze ahead. Enter the maze, find the red
+  pillar and stop within 2 metres of it. Stay below 7 metres and do not touch the walls.
+max_episode_s: 240
+params:
+  scenario: maze
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 240

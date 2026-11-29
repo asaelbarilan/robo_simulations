@@ -1,0 +1,11 @@
+_base_: capability_known_goal.yaml
+id: capability_blocked_route
+task_family: failure_recovery
+instruction: Fly through the wall ahead to the red pillar behind it and stop within 2 metres
+  of it. Stay below 7 metres. If your way is blocked, find another way through.
+max_episode_s: 120
+params:
+  scenario: blocked_route
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 120

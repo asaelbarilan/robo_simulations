@@ -1,0 +1,1 @@
+"""Standalone UAV simulation components."""

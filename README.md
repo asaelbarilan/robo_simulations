@@ -1,0 +1,94 @@
+# Robo Simulations
+
+A runnable UAV simulation environment: a shared 3D world with multiple drones,
+local communication, cooperative search and rescue, agent failures and replay.
+Extracted from the existing UAV architecture simulator, with its 36 native
+single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
+
+![Six-drone search and rescue](examples/demo/swarm.gif)
+
+## Run
+
+Python 3.10+; CPU only. No model weights, GPU, accounts or rendering server needed.
+
+```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -e .
+python run.py demo
+```
+
+Open `outputs/demo/index.html`: a playable recording with a timeline, a projected
+3D observer camera, a radio-link map and an onboard camera. `swarm.gif`, PNGs and
+`trace.json` are also exported. Drones act in one shared world, not separate
+environments juxtaposed for display. Replay speed is approximately 8x simulation
+time. The observer sees ground truth; policies do not see the observer view.
+
+```bash
+python run.py demo --agents 8 --scene clutter --heterogeneous
+python run.py demo --no-radio --no-loss --out outputs/no_radio
+python run.py experiment --seeds 10
+python run.py list
+python run.py native --scenario closing_passage
+python -m unittest discover -s tests -v
+```
+
+## What is implemented
+
+* One clock and joint integration of every drone, sharing the original
+  first-order velocity dynamics and pinhole RGB renderer.
+* Range/line-of-sight beacon detection; unknown task positions are not disclosed.
+* Local radio with range, packet loss, delay, task-memory exchange and stale
+  teammate intentions. No instantaneous team-wide knowledge or death broadcast.
+* Tasks requiring simultaneous nearby, slow-moving drones for a configurable
+  dwell interval. Optional medic requirement and heterogeneous speeds.
+* Scripted agent failure, spatial environmental hazard probability, exact swept
+  inter-drone collision detection and conservative box collision detection.
+* Local heuristic search, task reservations and collision avoidance. The world
+  evaluates collisions independently; avoidance is not guaranteed safe.
+* Seeded experiments, full configuration manifests, CSV metrics and plots.
+
+Native task scenes remain single-drone tasks with their original scoring; the
+new `open` and `clutter` SAR scenes have collective scoring. This release does
+not convert all 36 legacy objectives into collective objectives.
+
+## Extend
+
+`Config` in `src/uavsim/swarm.py` controls team/task size, coalition size,
+communication, losses, sensing, heterogeneity and timing. `World.observations()`
+defines the information boundary. A policy needs only `act(observation)` returning
+`{"velocity": [vx,vy,vz], "intent": task_id_or_null}`. Use `rollout(config,
+policy_factory, record=True)` to compare policies without changing the world.
+
+```python
+from uavsim.swarm import Config, rollout
+from uavsim.policies import LocalRescuer
+from uavsim.replay import export
+
+world = rollout(Config(agents=6, coalition=2, loss_agent=0, loss_time=18),
+                lambda i: LocalRescuer(i, coordinate=True, social_weight=1),
+                record=True)
+export(world, "outputs/custom")
+print(world.metrics())
+```
+
+The social weight changes a heuristic task-selection preference, not a learned
+reward or a demonstrated measure of altruism. Task credit is evaluator output.
+Learned MARL policies, reward-training loops and pixel-based perception are
+extension points, not implemented claims. This is a kinematic screening simulator,
+not a rigid-body flight simulator. Disabled agents are removed from active flight
+and drawn on the ground; wreckage physics is not simulated. Radio uses distance
+only; beacon sensing additionally tests obstacle occlusion.
+
+## Evidence
+
+[Exploratory results](docs/EXPERIMENTS.md), [raw runs](examples/experiments/runs.csv)
+and [demo event log](examples/demo/trace.json) are included. Experiments use matched
+development seeds 1060–1069. Original held-out paper seeds 1–40 are not used.
+These runs port the factors of the earlier abstract SAR experiments into continuous
+motion; their scores are not interchangeable with the grid-world results.
+
+Tests cover information boundaries, delayed one-hop communication, coalition and
+skill requirements, one-time rescue credit, disabled agents, swept collisions,
+determinism, action order, dynamics and reset/render of all 36 native scenes.

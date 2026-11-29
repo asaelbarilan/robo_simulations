@@ -1,0 +1,12 @@
+_base_: capability_known_goal.yaml
+id: capability_rooms
+task_family: object_search
+instruction: The building ahead has a corridor with rooms on both sides. The red pillar is in
+  one of the rooms. Find it and stop within 2 metres of it. Stay below 7 metres and do not
+  touch the walls.
+max_episode_s: 240
+params:
+  scenario: rooms
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 240

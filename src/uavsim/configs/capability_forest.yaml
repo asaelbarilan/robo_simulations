@@ -1,0 +1,11 @@
+_base_: capability_known_goal.yaml
+id: capability_forest
+task_family: fine_maneuver
+instruction: Fly through the forest ahead to the red pillar on its far side and stop within 2
+  metres of it. Stay below 7 metres and do not touch any tree.
+max_episode_s: 120
+params:
+  scenario: forest
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 120

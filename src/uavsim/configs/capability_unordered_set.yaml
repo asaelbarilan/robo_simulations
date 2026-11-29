@@ -1,0 +1,12 @@
+_base_: capability_known_goal.yaml
+id: capability_unordered_set
+task_family: multi_stage
+instruction: Visit the red, blue, orange and yellow pillars, in any order you choose, staying
+  within 2 metres of each for at least half a second. Some may be behind you. Stop within 2
+  metres of the last pillar you visit.
+max_episode_s: 150
+params:
+  scenario: unordered_set
+  exact_occlusion: true
+  success:
+    max_flight_time_s: 150
