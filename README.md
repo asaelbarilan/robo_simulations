@@ -83,6 +83,15 @@ only; beacon sensing additionally tests obstacle occlusion.
 
 ## Evidence
 
+An additional [anchor mechanism diagnostic](examples/anchor_diagnostic/index.html)
+compares private utility, value-ratio social utility and weighted team welfare
+using identical finite trajectory candidates. Run `python experiments_anchor.py`.
+The last two objectives produced identical decisions in five development seeds,
+as expected algebraically. This is a shared-information, planar planner diagnostic,
+not a reproduction of the paper's gradient planner, a no-message policy, or a
+trained UAV controller. Its reconstruction choices and raw trajectories are saved
+with the results. It is separate from the rendered SAR environment below.
+
 [Exploratory results](docs/EXPERIMENTS.md), [raw runs](examples/experiments/runs.csv)
 and [demo event log](examples/demo/trace.json) are included. Experiments use matched
 development seeds 1060–1069. Original held-out paper seeds 1–40 are not used.

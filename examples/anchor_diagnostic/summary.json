@@ -1,0 +1,81 @@
+{
+  "kind": "Finite candidate mechanism diagnostic, not author reproduction",
+  "source": "https://arxiv.org/html/2608.28409v1",
+  "config": {
+    "values": [
+      40.0,
+      40.0,
+      15.0,
+      15.0
+    ],
+    "grid_size": 40,
+    "horizon": 4,
+    "step": 0.2,
+    "sensing_sigma": 0.1,
+    "alpha": 0.1,
+    "beta": 0.1,
+    "self_overlap": true
+  },
+  "steps": 15,
+  "seeds": [
+    1060,
+    1061,
+    1062,
+    1063,
+    1064
+  ],
+  "paired_results": [
+    {
+      "seed": 1060,
+      "social_welfare_path_max_error": 0.0,
+      "social_welfare_choices_equal": true,
+      "social_minus_private_uncertainty": 0.002953332256682595,
+      "social_minus_private_weighted_exposure": -1.2259743430030596
+    },
+    {
+      "seed": 1061,
+      "social_welfare_path_max_error": 0.0,
+      "social_welfare_choices_equal": true,
+      "social_minus_private_uncertainty": 0.0022808659820447996,
+      "social_minus_private_weighted_exposure": -0.8850766771641077
+    },
+    {
+      "seed": 1062,
+      "social_welfare_path_max_error": 0.0,
+      "social_welfare_choices_equal": true,
+      "social_minus_private_uncertainty": 0.00116321626794047,
+      "social_minus_private_weighted_exposure": -0.9785183262597315
+    },
+    {
+      "seed": 1063,
+      "social_welfare_path_max_error": 0.0,
+      "social_welfare_choices_equal": true,
+      "social_minus_private_uncertainty": 0.00308385381200571,
+      "social_minus_private_weighted_exposure": -1.0616847005206864
+    },
+    {
+      "seed": 1064,
+      "social_welfare_path_max_error": 0.0,
+      "social_welfare_choices_equal": true,
+      "social_minus_private_uncertainty": 0.00043153627916159287,
+      "social_minus_private_weighted_exposure": -0.5926049097522252
+    }
+  ],
+  "all_social_welfare_decisions_equal": true,
+  "elapsed_seconds": 17.10077910000109,
+  "conventions": [
+    "Shared exact history and all current planned trajectories; no message-free claim.",
+    "Midpoint quadrature on 40x40 cells; first planned pose fixed, past poses not double-counted.",
+    "alpha=0.1 and beta=0.1 are reconstruction choices, not recovered experiment parameters.",
+    "Literal signed kappa=(1-rho)*exp(-rho), self-overlap included per equation 4.",
+    "Private utility from equations 4,6,16,22,23; does not use ambiguous expanded equation 24.",
+    "Nine straight-path candidates including stay; random common orientation; one sequential sweep.",
+    "Executed next waypoint exactly; no aircraft dynamics, collision filter, sampled failures or training.",
+    "Risk planning uses full planned coverage; exposure evaluation uses executed history only.",
+    "Small development-seed sample; no significance or novelty claim."
+  ],
+  "source_hashes": {
+    "src/uavsim/exploration.py": "971ff06727d162c372d46ebbcfd4484075a4fe283bf3e9f72eee4afa62672712",
+    "experiments_anchor.py": "97ed6b84cd98f885bf5e31850e3d151e2b2eb24e763b224b45e7af722b8d9564"
+  }
+}

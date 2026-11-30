@@ -1,0 +1,133 @@
+"""Explicit candidate-planner reconstruction of Butler et al. arXiv:2608.28409.
+
+This is NOT the authors' implementation or a reproduction of their figures.
+Uses equations 4, 6, 16--23 with declared conventions. Finite candidate search
+replaces projected gradient ascent. All plans/history are shared; no sampled
+failures, learning, collision avoidance or UAV dynamics are included here.
+"""
+from dataclasses import dataclass
+import numpy as np
+
+
+@dataclass(frozen=True)
+class ExplorationConfig:
+    values: tuple = (40., 40., 15., 15.)
+    grid_size: int = 40
+    horizon: int = 4
+    step: float = .2
+    sensing_sigma: float = .1
+    alpha: float = .1  # reconstruction choice, not a reported experiment value
+    beta: float = .1   # reconstruction choice, not a reported experiment value
+    self_overlap: bool = True  # literal equation 4
+
+
+class ExplorationModel:
+    def __init__(self, config=ExplorationConfig()):
+        self.config = config
+        self.values = np.asarray(config.values, dtype=float)
+        if np.any(self.values <= 0) or config.grid_size < 2 or config.horizon < 2:
+            raise ValueError('Positive values, grid >=2 and horizon >=2 required')
+        self.low, self.high = np.array([-1.5, -1.]), np.array([1.5, 1.])
+        # Midpoint quadrature: exactly domain area / number of cells.
+        xs = -1.5 + (np.arange(config.grid_size)+.5)*3/config.grid_size
+        ys = -1 + (np.arange(config.grid_size)+.5)*2/config.grid_size
+        self.grid = np.stack(np.meshgrid(xs, ys), axis=-1).reshape(-1, 2)
+        self.cell_area = 6 / len(self.grid)
+
+    def kernel(self, query, samples):
+        diff = np.asarray(query)[:, None, :] - np.asarray(samples)[None, :, :]
+        return np.exp(-np.sum(diff*diff, axis=-1)/(2*self.config.sensing_sigma**2))
+
+    @staticmethod
+    def hazard(query):
+        centers = np.array([[.5, .5], [-.5, -.3]])
+        sigma = np.array([.3, .5])
+        d = np.asarray(query)[:, None, :] - centers[None, :, :]
+        return np.exp(-np.sum(d*d, axis=-1)/(2*sigma**2)).sum(axis=1)
+
+    def components(self, plans, history):
+        """Plans [agent, waypoint, xy]; history contains executed samples only.
+
+        Past samples of ALL robots remain in rho_-i. Only future plans of i
+        are removed. Current pose is first planned waypoint, not also in
+        history. Risk uses full past+planned coverage, including own plan.
+        """
+        plans = np.asarray(plans)
+        n, t, _ = plans.shape
+        if n != len(self.values):
+            raise ValueError('One plan per configured agent required')
+        flat = plans.reshape(-1, 2)
+        history = np.asarray(history).reshape(-1, 2)
+        coverage = self.kernel(self.grid, flat).reshape(len(self.grid), n, t).sum(axis=2)
+        past = self.kernel(self.grid, history).sum(axis=1)
+        others = past[:, None] + coverage.sum(axis=1)[:, None] - coverage
+        kappa = (1-others)*np.exp(-others)  # literal signed surrogate
+        information = (kappa*coverage).sum(axis=0)*self.cell_area
+        overlaps = self.kernel(flat, flat).reshape(n, t, n, t)
+        redundancy = overlaps.sum(axis=(1, 2, 3))
+        if not self.config.self_overlap:
+            redundancy -= np.array([overlaps[i, :, i, :].sum() for i in range(n)])
+        rho_at_plan = self.kernel(flat, history).sum(axis=1) + overlaps.reshape(n*t, n*t).sum(axis=1)
+        exposure = (self.hazard(flat)+self.config.beta*np.exp(-rho_at_plan)).reshape(n,t).sum(axis=1)
+        private = information-self.config.alpha*redundancy-self.values*exposure
+        return dict(information=information, redundancy=redundancy, exposure=exposure, private=private)
+
+    def utilities(self, plans, history):
+        u = self.components(plans, history)['private']
+        # Compute social utilities directly, independently of the potential.
+        social = (self.values[None, :]/self.values[:, None]) @ u
+        return u, social, float(self.values @ u)
+
+    def candidates(self, position, angle):
+        angles = angle+np.arange(8)*np.pi/4
+        directions = np.vstack([np.zeros(2), np.stack([np.cos(angles), np.sin(angles)], axis=1)])
+        plans = position[None,None,:] + directions[:,None,:]*np.arange(self.config.horizon)[None,:,None]*self.config.step
+        return np.clip(plans, self.low, self.high)
+
+    def plan_round(self, positions, history, mode, angles):
+        """One sequential exact best-response sweep over nine candidates/agent.
+
+        Candidate sets and initialization are identical in all modes. This is
+        exact only within the finite library, not over all feasible paths.
+        """
+        if mode not in ('private', 'social', 'welfare'):
+            raise ValueError(mode)
+        plans = np.repeat(np.asarray(positions)[:,None,:], self.config.horizon, axis=1)
+        choices = []
+        for i in range(len(positions)):
+            candidates = self.candidates(positions[i], angles[i])
+            scores = []
+            for candidate in candidates:
+                trial = plans.copy()
+                trial[i] = candidate
+                private, social, potential = self.utilities(trial, history)
+                scores.append(private[i] if mode=='private' else social[i] if mode=='social' else potential)
+            # Stable first-candidate tie rule. Relative tolerance is scale aware.
+            scores = np.asarray(scores)
+            tolerance = 1e-12*max(1., float(np.max(np.abs(scores))))
+            choice = int(np.flatnonzero(scores >= scores.max()-tolerance)[0])
+            plans[i] = candidates[choice]
+            choices.append(choice)
+        return plans, choices
+
+    def rollout(self, mode, seed=0, steps=15):
+        if len(self.values) != 4:
+            raise ValueError('This published-position demonstration uses four agents')
+        rng = np.random.default_rng(seed)
+        positions = np.array([[-1.,0.],[1.,0.],[0.,.5],[0.,-.5]])
+        history = np.empty((0,2))
+        paths, choices = [positions.copy()], []
+        exposures = np.zeros(4)
+        for _ in range(steps):
+            plans, selected = self.plan_round(positions, history, mode, rng.uniform(0,2*np.pi,4))
+            history = np.vstack([history, positions])
+            positions = plans[:,1].copy()
+            # Measured executed exposure uses executed history, never future plans.
+            uncertainty = np.exp(-self.kernel(positions, history).sum(axis=1))
+            exposures += self.hazard(positions)+self.config.beta*uncertainty
+            paths.append(positions.copy())
+            choices.append(selected)
+        coverage = self.kernel(self.grid, np.vstack([history,positions])).sum(axis=1)
+        return dict(mode=mode, seed=seed, steps=steps, paths=np.asarray(paths).tolist(),
+                    choices=choices, mean_uncertainty=float(np.exp(-coverage).mean()),
+                    exposure=exposures.tolist(), value_weighted_exposure=float(self.values@exposures))
