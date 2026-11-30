@@ -1,10 +1,39 @@
 import unittest
+import copy
+import json
 import numpy as np
 from uavsim.swarm import Config,World,swept_distance,rollout
 from uavsim.policies import LocalRescuer
 
 
 class SwarmTests(unittest.TestCase):
+    def test_hidden_failure_is_indistinguishable_until_observation(self):
+        """No-message histories cannot reveal an unobserved teammate's failure.
+
+        This is an information-boundary check, not a fault-detection algorithm.
+        The evaluator's active-agent keys must never be passed to an actor.
+        """
+        live=World(Config(agents=2,tasks=1,sensor_range=3,
+                          communication=False,loss_agent=-1,hazard_rate=0))
+        live.pos[:]=[[3,3,3],[20,20,3]]
+        live.tasks[0]['position']=[25,25,3]
+        failed=copy.deepcopy(live)
+        failed.disable(1,'counterfactual hidden failure')
+        def local(world):
+            return json.dumps(world.observations()[0],sort_keys=True,
+                              default=lambda x:x.tolist())
+        for _ in range(10):
+            self.assertEqual(local(live),local(failed))
+            action={0:dict(velocity=[.2,0,0],intent=None)}
+            live.step(action)
+            failed.step(action)
+        # Paired states at a later reveal: now the live teammate is observable.
+        live.pos[1]=live.pos[0]+np.array([1.5,0,0])
+        failed.pos[1]=failed.pos[0]+np.array([1.5,0,0])
+        self.assertNotEqual(local(live),local(failed))
+        self.assertEqual(len(live.observations()[0]['neighbors']),1)
+        self.assertEqual(len(failed.observations()[0]['neighbors']),0)
+
     def test_hidden_task_not_in_observation(self):
         w=World(Config(sensor_range=.1,loss_agent=-1))
         self.assertEqual(w.observations()[0]['tasks'],{})
