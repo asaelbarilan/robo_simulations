@@ -1,8 +1,8 @@
 """Explicit candidate-planner reconstruction of Butler et al. arXiv:2608.28409.
 
 This is NOT the authors' implementation or a reproduction of their figures.
-Uses equations 4, 6, 16--23 with declared conventions. Finite candidate search
-replaces projected gradient ascent. All plans/history are shared; no sampled
+Uses equations 4, 6, 16--23 with declared conventions. Includes finite candidate
+search and numerical projected ascent. All plans/history are shared; no sampled
 failures, learning, collision avoidance or UAV dynamics are included here.
 """
 from dataclasses import dataclass
@@ -109,6 +109,82 @@ class ExplorationModel:
             plans[i] = candidates[choice]
             choices.append(choice)
         return plans, choices
+
+    def project(self, path, position, tolerance=1e-10, max_iterations=2000):
+        """Euclidean projection by Dykstra onto box, fixed start and step balls.
+
+        A one-pass forward clamp is feasible but is generally not the Euclidean
+        projection required by a projected-gradient update. Corrections below
+        account for the intersections. Algorithm/tolerance are our choices.
+        """
+        x=np.asarray(path,dtype=float).copy()
+        corrections=[np.zeros_like(x) for _ in range(self.config.horizon+1)]
+        for _ in range(max_iterations):
+            old=x.copy()
+            for k in range(len(corrections)):
+                y=x+corrections[k]
+                z=y.copy()
+                if k==0: z=np.clip(y,self.low,self.high)
+                elif k==1: z[0]=position
+                else:
+                    j=k-2
+                    delta=y[j+1]-y[j]
+                    length=np.linalg.norm(delta)
+                    if length>self.config.step:
+                        adjustment=.5*(1-self.config.step/length)*delta
+                        z[j]+=adjustment
+                        z[j+1]-=adjustment
+                corrections[k]=y-z
+                x=z
+            feasible=(np.max(np.abs(x[0]-position))<tolerance and
+                      np.all(x>=self.low-tolerance) and np.all(x<=self.high+tolerance) and
+                      np.max(np.linalg.norm(np.diff(x,axis=0),axis=1))<=self.config.step+tolerance)
+            if feasible and np.max(np.abs(x-old))<tolerance:
+                x[0]=position
+                return x
+        raise RuntimeError('Trajectory projection did not converge')
+
+    def projected_round(self, positions, history, mode, angles, iterations=4):
+        """Sequential projected ascent on the declared utility, with backtracking.
+
+        Central differences avoid silently reusing inconsistent printed analytic
+        gradients. Welfare gradients are divided by lambda_i, so numerical step
+        scales match social utility. Parameters are not recovered author values.
+        """
+        if mode not in ('private','social','welfare'): raise ValueError(mode)
+        plans=np.array([self.candidates(p,a)[1] for p,a in zip(positions,angles)])
+        diagnostics=[]
+        for i in range(len(positions)):
+            def score(path):
+                trial=plans.copy()
+                trial[i]=path
+                u,v,potential=self.utilities(trial,history)
+                return float(u[i] if mode=='private' else v[i] if mode=='social' else potential/self.values[i])
+            before=score(plans[i])
+            accepted=0
+            for _ in range(iterations):
+                gradient=np.zeros_like(plans[i])
+                eps=1e-5
+                for t in range(1,self.config.horizon):
+                    for axis in range(2):
+                        plus,minus=plans[i].copy(),plans[i].copy()
+                        plus[t,axis]+=eps
+                        minus[t,axis]-=eps
+                        gradient[t,axis]=(score(plus)-score(minus))/(2*eps)
+                current=score(plans[i])
+                rate=.05
+                for _ in range(15):
+                    candidate=self.project(plans[i]+rate*gradient,positions[i])
+                    delta=candidate-plans[i]
+                    if np.max(np.abs(delta))<1e-10: break
+                    if score(candidate)>=current+1e-4*np.sum(gradient*delta)-1e-12:
+                        plans[i]=candidate
+                        accepted+=1
+                        break
+                    rate*=.5
+                else: break
+            diagnostics.append(dict(agent=i,initial_score=before,final_score=score(plans[i]),accepted=accepted))
+        return plans, diagnostics
 
     def rollout(self, mode, seed=0, steps=15):
         if len(self.values) != 4:

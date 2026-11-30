@@ -92,6 +92,16 @@ not a reproduction of the paper's gradient planner, a no-message policy, or a
 trained UAV controller. Its reconstruction choices and raw trajectories are saved
 with the results. It is separate from the rendered SAR environment below.
 
+`ExplorationModel.projected_round(...)` additionally provides sequential projected
+ascent using central differences, Dykstra projection and backtracking. It uses the
+same explicitly declared utility, rather than assuming the paper's printed hand
+gradients are consistent. Its initial step, iteration budget and quadrature are
+reconstruction choices. See [numerical checks](examples/anchor_diagnostic/projected_checks.json):
+projection was compared with independent constrained quadratic minimization, and
+five initial-planning seeds checked social versus scaled-welfare updates. These
+are optimizer checks, not repeated-horizon performance results or the original
+paper's figures. The CLI experiment above still uses finite candidates.
+
 [Exploratory results](docs/EXPERIMENTS.md), [raw runs](examples/experiments/runs.csv)
 and [demo event log](examples/demo/trace.json) are included. Experiments use matched
 development seeds 1060–1069. Original held-out paper seeds 1–40 are not used.
