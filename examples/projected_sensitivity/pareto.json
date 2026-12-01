@@ -1,0 +1,128 @@
+{
+  "kind": "Empirical Pareto comparison of tested means only",
+  "directions": "Minimize uncertainty and fixed-asset exposure; same domain/hazard/process and evaluation weights",
+  "limits": [
+    "Five paired development seeds; no uncertainty-qualified dominance claim",
+    "Self-overlap and value scales change planner objectives, not evaluation metrics",
+    "Nondominance is relative to twelve tested configurations, not all feasible policies",
+    "No optimality, statistical significance, physical risk probability or altruism claim"
+  ],
+  "points": [
+    {
+      "scale": 0.01,
+      "self_overlap": true,
+      "mode": "private",
+      "uncertainty": 0.6994571724688201,
+      "fixed_asset_exposure": 474.55323683078825,
+      "dominated_by": [
+        1
+      ],
+      "nondominated_in_tested_means": false
+    },
+    {
+      "scale": 0.01,
+      "self_overlap": true,
+      "mode": "social",
+      "uncertainty": 0.6988367797137258,
+      "fixed_asset_exposure": 474.53872796122613,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 0.01,
+      "self_overlap": false,
+      "mode": "private",
+      "uncertainty": 0.7032053979473079,
+      "fixed_asset_exposure": 432.115602966592,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 0.01,
+      "self_overlap": false,
+      "mode": "social",
+      "uncertainty": 0.702837516547633,
+      "fixed_asset_exposure": 433.0849079543756,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 0.1,
+      "self_overlap": true,
+      "mode": "private",
+      "uncertainty": 0.7545211876982092,
+      "fixed_asset_exposure": 167.71453033404822,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 0.1,
+      "self_overlap": true,
+      "mode": "social",
+      "uncertainty": 0.7518587417039702,
+      "fixed_asset_exposure": 168.78688304377252,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 0.1,
+      "self_overlap": false,
+      "mode": "private",
+      "uncertainty": 0.7528300673723819,
+      "fixed_asset_exposure": 168.81610729145626,
+      "dominated_by": [
+        5
+      ],
+      "nondominated_in_tested_means": false
+    },
+    {
+      "scale": 0.1,
+      "self_overlap": false,
+      "mode": "social",
+      "uncertainty": 0.7511812663628342,
+      "fixed_asset_exposure": 170.09223347180233,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 1.0,
+      "self_overlap": true,
+      "mode": "private",
+      "uncertainty": 0.7913777564263219,
+      "fixed_asset_exposure": 111.96380853065595,
+      "dominated_by": [
+        11
+      ],
+      "nondominated_in_tested_means": false
+    },
+    {
+      "scale": 1.0,
+      "self_overlap": true,
+      "mode": "social",
+      "uncertainty": 0.7896087834359617,
+      "fixed_asset_exposure": 113.19783859659375,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    },
+    {
+      "scale": 1.0,
+      "self_overlap": false,
+      "mode": "private",
+      "uncertainty": 0.7928459221993014,
+      "fixed_asset_exposure": 110.98333094851584,
+      "dominated_by": [
+        11
+      ],
+      "nondominated_in_tested_means": false
+    },
+    {
+      "scale": 1.0,
+      "self_overlap": false,
+      "mode": "social",
+      "uncertainty": 0.7903665797999676,
+      "fixed_asset_exposure": 110.78852926656327,
+      "dominated_by": [],
+      "nondominated_in_tested_means": true
+    }
+  ]
+}
