@@ -1,0 +1,120 @@
+{
+  "status": "complete",
+  "seeds": [
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2066,
+    2067,
+    2068,
+    2069
+  ],
+  "factors": {
+    "communication": [
+      false,
+      true
+    ],
+    "loss_agent": [
+      -1,
+      0
+    ],
+    "hazard_rate": [
+      0.0,
+      0.02
+    ],
+    "coalition": [
+      1,
+      2
+    ]
+  },
+  "fixed": {
+    "agents": 6,
+    "tasks": 12,
+    "duration": 40,
+    "sensor_range": 6,
+    "scene": "open",
+    "heterogeneous": false,
+    "dwell": 2,
+    "loss_time": 12
+  },
+  "policy": {
+    "name": "LocalRescuer",
+    "coordinate": true,
+    "social_weight": 1,
+    "trained": false
+  },
+  "protocol": "Predeclared research/next_sar_protocol.json; all sixteen combinations retained",
+  "replay_selection": "First seed 2060, coalition 2, scheduled loss 0, hazard .02, both radio settings; chosen before outcomes",
+  "source_hashes": {
+    "experiments_sar_stress.py": "b06d17ffca89698c1db5c89ff94700dbe66195f6336eb24e5cdf39bfa1c13174",
+    "src/uavsim/swarm.py": "d34e7a92d247516f1b2835913846eb42f50a2a94e2d448c96a1113d3a6d73e1c",
+    "src/uavsim/policies.py": "bd7bd5f6cfeda0b187a250cc8b9bb4d6606f8ba3adfebc61eed356343e297dc5",
+    "src/uavsim/core/kinematics.py": "6cedb5227dac5a1dc9a5bc06687567a4112e76bdae23568bb4d2d85d78e2bdf0",
+    "src/uavsim/replay.py": "e4aee8c78e9b952b00f52cbc1838e018a464bfa0f62706a055495b1a5d331616"
+  },
+  "runs": 160,
+  "elapsed_seconds": 104.2316276000056,
+  "scenario_pairing": "Task coordinates, hazard draws and radio draws identical within each seed across all 16 conditions",
+  "scenario_hashes": {
+    "2060": [
+      "0adde403d15c8e8e8d04bb19eb0536a1e41fb717bb364b40e93cca678d7b85a0",
+      "5bd9d89fce825a55cba3a6e5b5dc4173e7d8340857c3da5f23ebbe9c140b9f53",
+      "1dcfb33b056eb9a492f5be75b354fafafdf6fa24335cf905df8a5b66ca60a934"
+    ],
+    "2061": [
+      "bf4e27153c87c98b9689f607b70665a9e81d09a5e85de459b0156862173a6d2b",
+      "40e04a9b1888db4bcc4b20d87b80dfeac7c3626690c5f0b881228f8535862957",
+      "a7d9b10f94dd933c264c11c5ce505922541dc83e7b7028a1938abf6670f961c5"
+    ],
+    "2062": [
+      "c82369e12fcd48bf21db86744909c43cd5f0675dcbddf19d31de5c3b4f0ec1f2",
+      "7a98272673b93a1c41c942a08859897e609775a7916b0ff66de5809e1d689067",
+      "bb21a102eba0c4d3cb18f54cb53320b67009c47e16c133344d04c9f165f2cd1b"
+    ],
+    "2063": [
+      "22fc9e8cf4e4a348019a3771f964d1c6947e19925354fcb8b93d25bb2554a31e",
+      "4716727c86e0fb0a121d3219421b2af3c38d545efeada6184ccf521015d01b03",
+      "e784018628fde440adffa89abde0c7cd0f5ec372fa9607002932e897e12c7b12"
+    ],
+    "2064": [
+      "aa7c8ad0699724fbe735882b0545f315bb4eec10ab462a31f16f6909aa888ed7",
+      "32e4833d11305ec3e80c19c6d2111fb9938af2677886d8e8d7d85cd7dff042fd",
+      "5a7e0e86865cb5e7c8d349197c9ffd3eb227bf040f4d107d0ea5e1a5789dca87"
+    ],
+    "2065": [
+      "45c206d78b8da344f49e73d4bef7d92981ec9ebb0a7f8c26301eca42be058e51",
+      "6c17a174012b40eaeb2579373f0acdb38230331a0af17a43b4c58bd9db96f5dc",
+      "162d4f5c68a25cc90f3c04c90b277be166aca104c5dc7833e2b865a52220c979"
+    ],
+    "2066": [
+      "e6608dbd52fa4b0ef15797ce96a2f8f669874938692aa88dba86efd626390842",
+      "43e0cfac6dad60e215dee4a9714d19df6b1a66f0725e517ebee3614a904b62bf",
+      "ad52c15ad1f69dcd4ac5aa8bf2e3adccd9ed7e629b64dc9957905303afd5e8d1"
+    ],
+    "2067": [
+      "0c88211706126435a9e595f3628c748208956ba64570e6dd363bdc666f3ff537",
+      "f9f015a9530ce6400f74f0651cd51a77f829e392b2d78b56164bb180cc770165",
+      "68934cee913c71d010f6cc2ed73d822c2c723b3442b539513f65fdd77d32ba1d"
+    ],
+    "2068": [
+      "47a71087818a5757bdb2e476e54f00aeb4eda3d7a7b3d0e9f5f574d4f6f8969e",
+      "fa9274b9c868cb6cc9ba0cb641b886b1a71e87d04c9fb6b042fbbcd1dbb7dc8f",
+      "450cc117e17148bf1eada2725d345868eb38de468ce5bd0bb38befec4c219a51"
+    ],
+    "2069": [
+      "98a725393a2a0bf2dbca7969531f4ecc84a360a98c1a25e8b061d544004355eb",
+      "e806c63606f65a9199ab0647db3f5cdcf26c388a718c6544f36a0a3cab144321",
+      "a26c302350eb65fa7d6178043232889ad062f61e5294b84917ace607e792ee5c"
+    ]
+  },
+  "limits": [
+    "Ten development seeds; pointwise exploratory bootstrap intervals, no multiplicity-adjusted significance claims",
+    "Communication bundles discoveries and intentions; no isolation of each component",
+    "No-radio social_weight inactive with empty peer memory",
+    "Fixed loss identity and time; homogeneous skills",
+    "Kinematic, ideal beacon observations; no physical validation or trained policy"
+  ]
+}

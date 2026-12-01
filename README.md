@@ -83,6 +83,17 @@ only; beacon sensing additionally tests obstacle occlusion.
 
 ## Evidence
 
+[Higher-load SAR study](examples/sar_stress/index.html) contains 160 predeclared
+factorial runs (radio, scheduled loss, environmental hazard and one/two-agent
+tasks), paired scenario checks, mission-end metrics, and two predetermined
+rendered examples. Run `python experiments_sar_stress.py`,
+`python experiments_counterfactual.py`, then `python render_sar_stress_report.py`.
+With two-agent tasks, radio improved mean rescues by 1.4–1.8 of 12 across the four
+loss/hazard settings; one-agent tasks remained ceiling-limited. Messages bundle
+discoveries and intentions, so this is not a mechanism-isolating result. An
+additional 18 participation interventions show that contribution and any label
+of costly helping depend on the counterfactual and declared private cost.
+
 An additional [anchor mechanism diagnostic](examples/anchor_diagnostic/index.html)
 compares private utility, value-ratio social utility and weighted team welfare
 using identical finite trajectory candidates. Run `python experiments_anchor.py`.

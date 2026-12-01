@@ -1,0 +1,4610 @@
+[
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": -1,
+      "hazard_rate": 0.0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.008333333333333326,
+        "bootstrap95": [
+          -0.04999999999999999,
+          0.025000000000000012
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -0.16666666666666663,
+          0.0,
+          0.08333333333333337,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.3,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 1.1999999999999997,
+        "bootstrap95": [
+          -2.7009999999999996,
+          5.279999999999999
+        ],
+        "paired_differences": [
+          -9.399999999999999,
+          5.399999999999999,
+          -5.9999999999999964,
+          13.600000000000001,
+          3.799999999999997,
+          -4.200000000000003,
+          0.0,
+          7.399999999999999,
+          -2.0,
+          3.3999999999999986
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.4,
+        "bootstrap95": [
+          -1.2,
+          0.4
+        ],
+        "paired_differences": [
+          -2.0,
+          -2.0,
+          2.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.4,
+        "bootstrap95": [
+          -0.4,
+          1.2
+        ],
+        "paired_differences": [
+          2.0,
+          2.0,
+          -2.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 1044.0,
+        "bootstrap95": [
+          919.595,
+          1141.4
+        ],
+        "paired_differences": [
+          792.0,
+          596.0,
+          1136.0,
+          1044.0,
+          1184.0,
+          1166.0,
+          1078.0,
+          1142.0,
+          1172.0,
+          1130.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": -1,
+      "hazard_rate": 0.0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.15,
+        "bootstrap95": [
+          0.016666666666666663,
+          0.275
+        ],
+        "paired_differences": [
+          0.16666666666666663,
+          -0.25,
+          0.5833333333333333,
+          0.25,
+          0.0,
+          0.25,
+          -0.08333333333333326,
+          0.16666666666666663,
+          0.16666666666666663,
+          0.25
+        ]
+      },
+      "completed": {
+        "mean": 0.1,
+        "bootstrap95": [
+          0.0,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": -0.060000000000000143,
+        "bootstrap95": [
+          -0.18000000000000044,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.6000000000000014
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.2,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.0,
+          1.2
+        ],
+        "paired_differences": [
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 899.4,
+        "bootstrap95": [
+          722.1700000000001,
+          1065.005
+        ],
+        "paired_differences": [
+          486.0,
+          558.0,
+          506.0,
+          1138.0,
+          866.0,
+          1138.0,
+          802.0,
+          1150.0,
+          1162.0,
+          1188.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": -1,
+      "hazard_rate": 0.02,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.016666666666666673,
+        "bootstrap95": [
+          -0.016666666666666673,
+          0.050000000000000024
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          0.08333333333333337,
+          0.0,
+          0.08333333333333337,
+          0.0,
+          0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": 0.2,
+        "bootstrap95": [
+          -0.2,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": -2.18,
+        "bootstrap95": [
+          -5.26,
+          1.5405000000000015
+        ],
+        "paired_differences": [
+          -1.6000000000000014,
+          -7.399999999999999,
+          -5.9999999999999964,
+          10.0,
+          3.799999999999997,
+          -6.399999999999999,
+          0.0,
+          -2.6000000000000014,
+          -2.0,
+          -9.600000000000001
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.5,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          -1.0,
+          2.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.6,
+          0.5
+        ],
+        "paired_differences": [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.7,
+          0.3
+        ],
+        "paired_differences": [
+          1.0,
+          -2.0,
+          0.0,
+          -1.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 958.6,
+        "bootstrap95": [
+          840.39,
+          1061.81
+        ],
+        "paired_differences": [
+          854.0,
+          596.0,
+          1136.0,
+          906.0,
+          1154.0,
+          848.0,
+          1078.0,
+          830.0,
+          1172.0,
+          1012.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": -1,
+      "hazard_rate": 0.02,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.125,
+        "bootstrap95": [
+          -0.008333333333333326,
+          0.275
+        ],
+        "paired_differences": [
+          0.16666666666666663,
+          -0.25,
+          0.5833333333333333,
+          0.16666666666666674,
+          0.0,
+          0.0,
+          -0.08333333333333326,
+          0.16666666666666674,
+          0.08333333333333337,
+          0.41666666666666663
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.2,
+          0.0
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          0.0,
+          1.0,
+          -2.0,
+          -1.0,
+          -2.0,
+          0.0,
+          -1.0,
+          1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.0,
+          1.2
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          0.0,
+          -1.0,
+          2.0,
+          1.0,
+          2.0,
+          0.0,
+          1.0,
+          -1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 830.4,
+        "bootstrap95": [
+          691.785,
+          969.205
+        ],
+        "paired_differences": [
+          486.0,
+          558.0,
+          506.0,
+          978.0,
+          848.0,
+          898.0,
+          802.0,
+          1068.0,
+          1102.0,
+          1058.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": 0,
+      "hazard_rate": 0.0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.016666666666666673,
+        "bootstrap95": [
+          -0.050000000000000024,
+          0.016666666666666673
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          0.0,
+          0.08333333333333337,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.2
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 1.4799999999999993,
+        "bootstrap95": [
+          -1.7600000000000005,
+          5.18
+        ],
+        "paired_differences": [
+          -8.800000000000004,
+          0.0,
+          3.200000000000003,
+          8.199999999999996,
+          1.0,
+          -2.3999999999999986,
+          0.0,
+          -0.40000000000000213,
+          1.0,
+          13.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": 0.1,
+        "bootstrap95": [
+          -0.3,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          -1.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": -0.1,
+        "bootstrap95": [
+          -0.6,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          1.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.2,
+        "bootstrap95": [
+          0.0,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 849.4,
+        "bootstrap95": [
+          788.59,
+          889.805
+        ],
+        "paired_differences": [
+          864.0,
+          596.0,
+          848.0,
+          900.0,
+          910.0,
+          902.0,
+          878.0,
+          828.0,
+          902.0,
+          866.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": 0,
+      "hazard_rate": 0.0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.11666666666666667,
+        "bootstrap95": [
+          1.1102230246251566e-17,
+          0.2333333333333334
+        ],
+        "paired_differences": [
+          -0.08333333333333326,
+          -0.16666666666666663,
+          0.4166666666666667,
+          0.4166666666666667,
+          -0.08333333333333337,
+          0.08333333333333326,
+          0.08333333333333337,
+          0.25,
+          0.08333333333333326,
+          0.16666666666666674
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.2,
+          0.0
+        ],
+        "paired_differences": [
+          -2.0,
+          -2.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.0,
+          1.2
+        ],
+        "paired_differences": [
+          2.0,
+          2.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 715.2,
+        "bootstrap95": [
+          549.0,
+          873.82
+        ],
+        "paired_differences": [
+          266.0,
+          390.0,
+          338.0,
+          858.0,
+          846.0,
+          908.0,
+          842.0,
+          900.0,
+          896.0,
+          908.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": 0,
+      "hazard_rate": 0.02,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.008333333333333326,
+        "bootstrap95": [
+          -0.04166666666666667,
+          0.025000000000000022
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          0.0,
+          0.08333333333333337,
+          0.0,
+          0.08333333333333337,
+          -0.08333333333333337,
+          -0.08333333333333326
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.4,
+          0.4
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": -2.9199999999999995,
+        "bootstrap95": [
+          -5.7005,
+          -0.05999999999999943
+        ],
+        "paired_differences": [
+          -9.400000000000002,
+          -7.399999999999999,
+          3.200000000000003,
+          -1.3999999999999986,
+          1.0,
+          -6.399999999999999,
+          0.0,
+          -9.8,
+          1.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.4,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.5,
+          0.4
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.5,
+          0.4
+        ],
+        "paired_differences": [
+          1.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 753.8,
+        "bootstrap95": [
+          687.795,
+          821.0
+        ],
+        "paired_differences": [
+          646.0,
+          596.0,
+          848.0,
+          742.0,
+          886.0,
+          848.0,
+          878.0,
+          618.0,
+          794.0,
+          682.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "communication",
+    "contrast": "True minus False",
+    "other_factors": {
+      "loss_agent": 0,
+      "hazard_rate": 0.02,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.1333333333333333,
+        "bootstrap95": [
+          5.551115123125783e-18,
+          0.26666666666666666
+        ],
+        "paired_differences": [
+          -0.16666666666666663,
+          -0.16666666666666663,
+          0.4166666666666667,
+          0.33333333333333337,
+          -0.08333333333333337,
+          0.08333333333333326,
+          0.08333333333333337,
+          0.33333333333333326,
+          0.08333333333333326,
+          0.41666666666666663
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.7,
+        "bootstrap95": [
+          -1.4,
+          -0.2
+        ],
+        "paired_differences": [
+          -3.0,
+          -1.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.7,
+        "bootstrap95": [
+          0.19750000000000087,
+          1.4
+        ],
+        "paired_differences": [
+          3.0,
+          1.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 673.6,
+        "bootstrap95": [
+          517.195,
+          808.61
+        ],
+        "paired_differences": [
+          266.0,
+          390.0,
+          338.0,
+          700.0,
+          834.0,
+          898.0,
+          842.0,
+          828.0,
+          896.0,
+          744.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": false,
+      "hazard_rate": 0.0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.8800000000000004,
+        "bootstrap95": [
+          7.105427357601002e-16,
+          2.120500000000004
+        ],
+        "paired_differences": [
+          -0.19999999999999574,
+          5.399999999999999,
+          0.0,
+          3.200000000000003,
+          0.19999999999999574,
+          0.0,
+          0.0,
+          0.0,
+          0.20000000000000284,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.0,
+          -1.0
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": false,
+      "hazard_rate": 0.0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.1166666666666667,
+        "bootstrap95": [
+          -0.1833333333333333,
+          -0.06666666666666665
+        ],
+        "paired_differences": [
+          -0.08333333333333337,
+          -0.16666666666666674,
+          0.0,
+          -0.3333333333333333,
+          0.0,
+          -0.08333333333333326,
+          -0.16666666666666663,
+          -0.08333333333333337,
+          -0.16666666666666663,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.0,
+          -1.0
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": false,
+      "hazard_rate": 0.02,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.8,
+        "bootstrap95": [
+          -0.07999999999999971,
+          2.4200000000000004
+        ],
+        "paired_differences": [
+          -0.3999999999999986,
+          0.0,
+          0.0,
+          8.0,
+          0.19999999999999574,
+          0.0,
+          0.0,
+          0.0,
+          0.20000000000000284,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.0,
+          -1.0
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.1,
+        "bootstrap95": [
+          -0.3,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": false,
+      "hazard_rate": 0.02,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.1333333333333333,
+        "bootstrap95": [
+          -0.21666666666666662,
+          -0.06645833333333254
+        ],
+        "paired_differences": [
+          0.0,
+          -0.16666666666666674,
+          0.0,
+          -0.41666666666666663,
+          0.0,
+          -0.08333333333333326,
+          -0.16666666666666663,
+          -0.08333333333333326,
+          -0.16666666666666663,
+          -0.25
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.0,
+          -1.0
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          1.0,
+          1.0
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": true,
+      "hazard_rate": 0.0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.008333333333333349,
+        "bootstrap95": [
+          -0.050000000000000024,
+          0.033333333333333326
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.16666666666666663,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.2
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 1.1600000000000001,
+        "bootstrap95": [
+          -1.9,
+          4.44
+        ],
+        "paired_differences": [
+          0.3999999999999986,
+          0.0,
+          9.2,
+          -2.200000000000003,
+          -2.6000000000000014,
+          1.8000000000000043,
+          0.0,
+          -7.800000000000001,
+          3.200000000000003,
+          9.600000000000001
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.5,
+        "bootstrap95": [
+          -1.0,
+          0.0
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          -1.0,
+          1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.5,
+        "bootstrap95": [
+          0.0,
+          0.9
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.2,
+        "bootstrap95": [
+          0.0,
+          0.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -194.6,
+        "bootstrap95": [
+          -263.605,
+          -109.4
+        ],
+        "paired_differences": [
+          72.0,
+          0.0,
+          -288.0,
+          -144.0,
+          -274.0,
+          -264.0,
+          -200.0,
+          -314.0,
+          -270.0,
+          -264.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": true,
+      "hazard_rate": 0.0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.15,
+        "bootstrap95": [
+          -0.20833333333333331,
+          -0.09166666666666665
+        ],
+        "paired_differences": [
+          -0.33333333333333326,
+          -0.08333333333333337,
+          -0.16666666666666663,
+          -0.16666666666666663,
+          -0.08333333333333337,
+          -0.25,
+          0.0,
+          0.0,
+          -0.25,
+          -0.16666666666666663
+        ]
+      },
+      "completed": {
+        "mean": -0.1,
+        "bootstrap95": [
+          -0.3,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.060000000000000143,
+        "bootstrap95": [
+          0.0,
+          0.18000000000000044
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6000000000000014
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.6,
+          -0.4
+        ],
+        "paired_differences": [
+          -3.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          1.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          0.4,
+          1.6
+        ],
+        "paired_differences": [
+          3.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          -1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -184.2,
+        "bootstrap95": [
+          -243.605,
+          -112.0
+        ],
+        "paired_differences": [
+          -220.0,
+          -168.0,
+          -168.0,
+          -280.0,
+          -20.0,
+          -230.0,
+          40.0,
+          -250.0,
+          -266.0,
+          -280.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": true,
+      "hazard_rate": 0.02,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.025,
+        "bootstrap95": [
+          -0.06666666666666668,
+          0.016666666666666673
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.08333333333333337,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          -0.16666666666666663
+        ]
+      },
+      "completed": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.2
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0600000000000005,
+        "bootstrap95": [
+          -3.260499999999999,
+          3.720500000000003
+        ],
+        "paired_differences": [
+          -8.2,
+          0.0,
+          9.2,
+          -3.3999999999999986,
+          -2.6000000000000014,
+          0.0,
+          0.0,
+          -7.199999999999999,
+          3.200000000000003,
+          9.600000000000001
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.0,
+        "bootstrap95": [
+          -1.6,
+          -0.5
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -2.0,
+          -3.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.0,
+        "bootstrap95": [
+          0.5,
+          1.6
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          2.0,
+          3.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.1,
+        "bootstrap95": [
+          0.0,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -204.8,
+        "bootstrap95": [
+          -275.405,
+          -127.8
+        ],
+        "paired_differences": [
+          -208.0,
+          0.0,
+          -288.0,
+          -164.0,
+          -268.0,
+          0.0,
+          -200.0,
+          -212.0,
+          -378.0,
+          -330.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "loss_agent",
+    "contrast": "0 minus -1",
+    "other_factors": {
+      "communication": true,
+      "hazard_rate": 0.02,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.125,
+        "bootstrap95": [
+          -0.19999999999999998,
+          -0.050000000000000024
+        ],
+        "paired_differences": [
+          -0.33333333333333326,
+          -0.08333333333333337,
+          -0.16666666666666663,
+          -0.25,
+          -0.08333333333333337,
+          0.0,
+          0.0,
+          0.08333333333333326,
+          -0.16666666666666674,
+          -0.25
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -1.1,
+        "bootstrap95": [
+          -1.9,
+          -0.3
+        ],
+        "paired_differences": [
+          -3.0,
+          -1.0,
+          -1.0,
+          -2.0,
+          -1.0,
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          -3.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 1.1,
+        "bootstrap95": [
+          0.4,
+          1.9
+        ],
+        "paired_differences": [
+          3.0,
+          1.0,
+          1.0,
+          2.0,
+          1.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          3.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -156.8,
+        "bootstrap95": [
+          -226.0,
+          -82.97999999999993
+        ],
+        "paired_differences": [
+          -220.0,
+          -168.0,
+          -168.0,
+          -278.0,
+          -14.0,
+          0.0,
+          40.0,
+          -240.0,
+          -206.0,
+          -314.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": -1,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.016666666666666673,
+        "bootstrap95": [
+          -0.041666666666666685,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.5,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 3.9,
+        "bootstrap95": [
+          0.9399999999999998,
+          7.379999999999998
+        ],
+        "paired_differences": [
+          0.20000000000000284,
+          12.799999999999997,
+          0.0,
+          3.6000000000000014,
+          0.0,
+          0.0,
+          0.0,
+          9.399999999999999,
+          0.0,
+          13.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.8,
+        "bootstrap95": [
+          -1.3,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.8,
+        "bootstrap95": [
+          0.3,
+          1.3
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.4,
+        "bootstrap95": [
+          0.0,
+          0.9
+        ],
+        "paired_differences": [
+          0.0,
+          2.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": -1,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.03333333333333334,
+        "bootstrap95": [
+          -0.08333333333333334,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          -0.25
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.2,
+          0.0
+        ],
+        "paired_differences": [
+          1.0,
+          -1.0,
+          0.0,
+          -2.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.0,
+          1.2
+        ],
+        "paired_differences": [
+          -1.0,
+          1.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": 0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.016666666666666673,
+        "bootstrap95": [
+          -0.041666666666666685,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333337,
+          0.0,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.5,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 3.8199999999999994,
+        "bootstrap95": [
+          0.8399999999999999,
+          6.9799999999999995
+        ],
+        "paired_differences": [
+          0.0,
+          7.399999999999999,
+          0.0,
+          8.399999999999999,
+          0.0,
+          0.0,
+          0.0,
+          9.399999999999999,
+          0.0,
+          13.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.8,
+        "bootstrap95": [
+          -1.3,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.8,
+        "bootstrap95": [
+          0.3,
+          1.4
+        ],
+        "paired_differences": [
+          1.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.3,
+        "bootstrap95": [
+          0.0,
+          0.7
+        ],
+        "paired_differences": [
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": 0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.04999999999999998,
+        "bootstrap95": [
+          -0.14166666666666664,
+          0.01666666666666668
+        ],
+        "paired_differences": [
+          0.08333333333333337,
+          0.0,
+          0.0,
+          -0.08333333333333331,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333326,
+          0.0,
+          -0.41666666666666663
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.2,
+          -0.1
+        ],
+        "paired_differences": [
+          1.0,
+          -1.0,
+          0.0,
+          -2.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.0,
+          1.2
+        ],
+        "paired_differences": [
+          -1.0,
+          1.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          2.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": -1,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": 0.008333333333333326,
+        "bootstrap95": [
+          0.0,
+          0.024999999999999977
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.08333333333333326,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.5200000000000002,
+        "bootstrap95": [
+          -0.7199999999999989,
+          2.4
+        ],
+        "paired_differences": [
+          8.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.1999999999999957,
+          0.0,
+          -0.6000000000000014,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.4,
+        "bootstrap95": [
+          -0.9,
+          0.1
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -2.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.4,
+        "bootstrap95": [
+          -0.1,
+          0.9
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          2.0,
+          0.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.2,
+        "bootstrap95": [
+          0.0,
+          0.5
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -85.4,
+        "bootstrap95": [
+          -169.0,
+          -14.6
+        ],
+        "paired_differences": [
+          62.0,
+          0.0,
+          0.0,
+          -138.0,
+          -30.0,
+          -318.0,
+          0.0,
+          -312.0,
+          0.0,
+          -118.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": -1,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.05833333333333331,
+        "bootstrap95": [
+          -0.10833333333333332,
+          -0.016666666666666653
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333326,
+          0.0,
+          -0.25,
+          0.0,
+          -0.08333333333333326,
+          -0.08333333333333326,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.1,
+        "bootstrap95": [
+          -0.3,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.060000000000000143,
+        "bootstrap95": [
+          0.0,
+          0.18000000000000044
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6000000000000014
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -0.9,
+          -0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          0.3,
+          0.9
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -69.0,
+        "bootstrap95": [
+          -119.005,
+          -22.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -160.0,
+          -18.0,
+          -240.0,
+          0.0,
+          -82.0,
+          -60.0,
+          -130.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": 0,
+      "coalition": 1
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.008333333333333326,
+        "bootstrap95": [
+          -0.024999999999999977,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.08333333333333326
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": -0.5799999999999994,
+        "bootstrap95": [
+          -1.439999999999999,
+          0.0
+        ],
+        "paired_differences": [
+          -0.5999999999999979,
+          0.0,
+          0.0,
+          -1.1999999999999957,
+          0.0,
+          -4.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.9,
+        "bootstrap95": [
+          -1.6,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.0,
+          -1.0,
+          -3.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.9,
+        "bootstrap95": [
+          0.3,
+          1.6
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          3.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.1,
+        "bootstrap95": [
+          -0.5,
+          0.6
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -95.6,
+        "bootstrap95": [
+          -149.005,
+          -44.169999999999895
+        ],
+        "paired_differences": [
+          -218.0,
+          0.0,
+          0.0,
+          -158.0,
+          -24.0,
+          -54.0,
+          0.0,
+          -210.0,
+          -108.0,
+          -184.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "hazard_rate",
+    "contrast": "0.02 minus 0.0",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": 0,
+      "coalition": 2
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.03333333333333334,
+        "bootstrap95": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -0.16666666666666663,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.16666666666666674
+        ]
+      },
+      "completed": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.7,
+        "bootstrap95": [
+          -1.4,
+          -0.1
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -2.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -3.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.7,
+        "bootstrap95": [
+          0.1,
+          1.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          3.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -41.6,
+        "bootstrap95": [
+          -82.205,
+          -4.6
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          -158.0,
+          -12.0,
+          -10.0,
+          0.0,
+          -72.0,
+          0.0,
+          -164.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": -1,
+      "hazard_rate": 0.0
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.3083333333333333,
+        "bootstrap95": [
+          -0.4666666666666666,
+          -0.19166666666666665
+        ],
+        "paired_differences": [
+          -0.25,
+          -0.16666666666666663,
+          -0.9166666666666666,
+          -0.33333333333333337,
+          -0.41666666666666663,
+          -0.25,
+          0.0,
+          -0.25,
+          -0.25,
+          -0.25
+        ]
+      },
+      "completed": {
+        "mean": -0.8,
+        "bootstrap95": [
+          -1.0,
+          -0.5
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 6.32,
+        "bootstrap95": [
+          2.9400000000000004,
+          9.7
+        ],
+        "paired_differences": [
+          2.6000000000000014,
+          14.399999999999999,
+          3.200000000000003,
+          13.600000000000001,
+          5.799999999999997,
+          0.0,
+          0.0,
+          9.399999999999999,
+          1.2000000000000028,
+          13.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.0
+        ],
+        "paired_differences": [
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.2,
+        "bootstrap95": [
+          0.0,
+          0.6
+        ],
+        "paired_differences": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": -1,
+      "hazard_rate": 0.02
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.32499999999999996,
+        "bootstrap95": [
+          -0.475,
+          -0.20833333333333331
+        ],
+        "paired_differences": [
+          -0.25,
+          -0.16666666666666663,
+          -0.9166666666666666,
+          -0.33333333333333337,
+          -0.41666666666666663,
+          -0.25,
+          0.0,
+          -0.25,
+          -0.25,
+          -0.41666666666666663
+        ]
+      },
+      "completed": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -0.9,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 2.4200000000000004,
+        "bootstrap95": [
+          0.8,
+          4.5600000000000005
+        ],
+        "paired_differences": [
+          2.3999999999999986,
+          1.6000000000000014,
+          3.200000000000003,
+          10.0,
+          5.799999999999997,
+          0.0,
+          0.0,
+          0.0,
+          1.2000000000000028,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.3,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.3,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.4,
+        "bootstrap95": [
+          -0.9,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          -2.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": 0,
+      "hazard_rate": 0.0
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.425,
+        "bootstrap95": [
+          -0.5666666666666667,
+          -0.31666666666666665
+        ],
+        "paired_differences": [
+          -0.33333333333333337,
+          -0.33333333333333337,
+          -0.9166666666666666,
+          -0.6666666666666667,
+          -0.41666666666666663,
+          -0.33333333333333326,
+          -0.16666666666666663,
+          -0.33333333333333337,
+          -0.41666666666666663,
+          -0.33333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.8,
+        "bootstrap95": [
+          -1.0,
+          -0.5
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 5.4399999999999995,
+        "bootstrap95": [
+          2.8,
+          8.379999999999999
+        ],
+        "paired_differences": [
+          2.799999999999997,
+          9.0,
+          3.200000000000003,
+          10.399999999999999,
+          5.600000000000001,
+          0.0,
+          0.0,
+          9.399999999999999,
+          1.0,
+          13.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.0
+        ],
+        "paired_differences": [
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.2,
+        "bootstrap95": [
+          0.0,
+          0.6
+        ],
+        "paired_differences": [
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": false,
+      "loss_agent": 0,
+      "hazard_rate": 0.02
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.4583333333333333,
+        "bootstrap95": [
+          -0.6083333333333333,
+          -0.33333333333333326
+        ],
+        "paired_differences": [
+          -0.25,
+          -0.33333333333333337,
+          -0.9166666666666666,
+          -0.75,
+          -0.41666666666666663,
+          -0.33333333333333326,
+          -0.16666666666666663,
+          -0.33333333333333326,
+          -0.41666666666666663,
+          -0.6666666666666666
+        ]
+      },
+      "completed": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -0.9,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 1.6200000000000003,
+        "bootstrap95": [
+          0.6,
+          2.7600000000000007
+        ],
+        "paired_differences": [
+          2.799999999999997,
+          1.6000000000000014,
+          3.200000000000003,
+          2.0,
+          5.600000000000001,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.3,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.0,
+        "bootstrap95": [
+          -0.3,
+          0.3
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.3,
+        "bootstrap95": [
+          -0.8,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": -1,
+      "hazard_rate": 0.0
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.15,
+        "bootstrap95": [
+          -0.2583333333333333,
+          -0.05000000000000003
+        ],
+        "paired_differences": [
+          -0.08333333333333337,
+          -0.41666666666666663,
+          -0.33333333333333337,
+          0.08333333333333326,
+          -0.41666666666666663,
+          -0.08333333333333337,
+          -0.08333333333333326,
+          -0.08333333333333337,
+          -0.08333333333333337,
+          0.0
+        ]
+      },
+      "completed": {
+        "mean": -0.7,
+        "bootstrap95": [
+          -1.0,
+          -0.4
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 5.0600000000000005,
+        "bootstrap95": [
+          2.460000000000001,
+          7.659999999999999
+        ],
+        "paired_differences": [
+          12.0,
+          9.0,
+          9.2,
+          0.0,
+          2.0,
+          4.200000000000003,
+          0.0,
+          2.0,
+          3.200000000000003,
+          9.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.4,
+        "bootstrap95": [
+          -1.2,
+          0.4
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          -2.0,
+          2.0,
+          -2.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.4,
+        "bootstrap95": [
+          -0.4,
+          1.2
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          2.0,
+          -2.0,
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": 0.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -144.6,
+        "bootstrap95": [
+          -283.805,
+          -21.789999999999964
+        ],
+        "paired_differences": [
+          -306.0,
+          -38.0,
+          -630.0,
+          94.0,
+          -318.0,
+          -28.0,
+          -276.0,
+          8.0,
+          -10.0,
+          58.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": -1,
+      "hazard_rate": 0.02
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.21666666666666665,
+        "bootstrap95": [
+          -0.3,
+          -0.1333333333333333
+        ],
+        "paired_differences": [
+          -0.08333333333333337,
+          -0.41666666666666663,
+          -0.33333333333333337,
+          -0.08333333333333326,
+          -0.41666666666666663,
+          -0.33333333333333337,
+          -0.08333333333333326,
+          -0.16666666666666663,
+          -0.16666666666666663,
+          -0.08333333333333337
+        ]
+      },
+      "completed": {
+        "mean": -0.8,
+        "bootstrap95": [
+          -1.0,
+          -0.5
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 4.6000000000000005,
+        "bootstrap95": [
+          2.5200000000000005,
+          6.8199999999999985
+        ],
+        "paired_differences": [
+          4.0,
+          9.0,
+          9.2,
+          0.0,
+          2.0,
+          6.399999999999999,
+          0.0,
+          2.6000000000000014,
+          3.200000000000003,
+          9.600000000000001
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -1.3,
+          0.1
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          -2.0,
+          1.0,
+          -2.0,
+          0.0,
+          -2.0,
+          1.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.6,
+        "bootstrap95": [
+          -0.1,
+          1.3
+        ],
+        "paired_differences": [
+          1.0,
+          0.0,
+          2.0,
+          -1.0,
+          2.0,
+          0.0,
+          2.0,
+          -1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.5,
+          0.0
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -128.2,
+        "bootstrap95": [
+          -290.075,
+          15.610000000000037
+        ],
+        "paired_differences": [
+          -368.0,
+          -38.0,
+          -630.0,
+          72.0,
+          -306.0,
+          50.0,
+          -276.0,
+          238.0,
+          -70.0,
+          46.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": 0,
+      "hazard_rate": 0.0
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.29166666666666663,
+        "bootstrap95": [
+          -0.39166666666666666,
+          -0.19166666666666665
+        ],
+        "paired_differences": [
+          -0.41666666666666663,
+          -0.5,
+          -0.41666666666666663,
+          -0.25,
+          -0.5,
+          -0.33333333333333337,
+          -0.08333333333333326,
+          -0.08333333333333337,
+          -0.25,
+          -0.08333333333333326
+        ]
+      },
+      "completed": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -0.9,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 3.960000000000001,
+        "bootstrap95": [
+          1.3800000000000003,
+          6.8
+        ],
+        "paired_differences": [
+          11.600000000000001,
+          9.0,
+          0.0,
+          2.200000000000003,
+          4.600000000000001,
+          2.3999999999999986,
+          0.0,
+          9.8,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.9,
+        "bootstrap95": [
+          -1.8,
+          -0.2
+        ],
+        "paired_differences": [
+          -4.0,
+          -1.0,
+          -2.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.9,
+        "bootstrap95": [
+          0.2,
+          1.8
+        ],
+        "paired_differences": [
+          4.0,
+          1.0,
+          2.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.2,
+        "bootstrap95": [
+          -0.6,
+          0.0
+        ],
+        "paired_differences": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -2.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -134.2,
+        "bootstrap95": [
+          -281.005,
+          -13.179999999999927
+        ],
+        "paired_differences": [
+          -598.0,
+          -206.0,
+          -510.0,
+          -42.0,
+          -64.0,
+          6.0,
+          -36.0,
+          72.0,
+          -6.0,
+          42.0
+        ]
+      }
+    }
+  },
+  {
+    "factor": "coalition",
+    "contrast": "2 minus 1",
+    "other_factors": {
+      "communication": true,
+      "loss_agent": 0,
+      "hazard_rate": 0.02
+    },
+    "metrics": {
+      "rescued_fraction": {
+        "mean": -0.3166666666666667,
+        "bootstrap95": [
+          -0.4083333333333333,
+          -0.22499999999999995
+        ],
+        "paired_differences": [
+          -0.41666666666666663,
+          -0.5,
+          -0.41666666666666663,
+          -0.41666666666666663,
+          -0.5,
+          -0.33333333333333337,
+          -0.08333333333333326,
+          -0.08333333333333337,
+          -0.25,
+          -0.16666666666666674
+        ]
+      },
+      "completed": {
+        "mean": -0.6,
+        "bootstrap95": [
+          -0.9,
+          -0.3
+        ],
+        "paired_differences": [
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          -1.0,
+          -1.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "capped_completion_time": {
+        "mean": 4.54,
+        "bootstrap95": [
+          1.9000000000000004,
+          7.24
+        ],
+        "paired_differences": [
+          12.2,
+          9.0,
+          0.0,
+          3.3999999999999986,
+          4.600000000000001,
+          6.399999999999999,
+          0.0,
+          9.8,
+          0.0,
+          0.0
+        ]
+      },
+      "survivors_at_endpoint": {
+        "mean": -0.7,
+        "bootstrap95": [
+          -1.6,
+          0.1
+        ],
+        "paired_differences": [
+          -3.0,
+          -1.0,
+          -2.0,
+          0.0,
+          -3.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ]
+      },
+      "losses_before_endpoint": {
+        "mean": 0.7,
+        "bootstrap95": [
+          -0.2,
+          1.6
+        ],
+        "paired_differences": [
+          3.0,
+          1.0,
+          2.0,
+          0.0,
+          3.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0
+        ]
+      },
+      "losses_after_completion": {
+        "mean": -0.3,
+        "bootstrap95": [
+          -0.6,
+          0.0
+        ],
+        "paired_differences": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "messages": {
+        "mean": -80.2,
+        "bootstrap95": [
+          -217.805,
+          49.22000000000008
+        ],
+        "paired_differences": [
+          -380.0,
+          -206.0,
+          -510.0,
+          -42.0,
+          -52.0,
+          50.0,
+          -36.0,
+          210.0,
+          102.0,
+          62.0
+        ]
+      }
+    }
+  }
+]

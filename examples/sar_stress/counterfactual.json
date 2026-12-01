@@ -1,0 +1,1141 @@
+{
+  "kind": "Policy participation intervention, not learned preference or altruism evidence",
+  "horizon_seconds": 40,
+  "interventions": 18,
+  "simulator_rollouts": 21,
+  "estimand": "Full local policy minus stationary velocity/empty-intent policy for exactly one agent; other agents retain their adaptive policies",
+  "private_score": "Evaluator-defined own rescue credit minus cost_per_meter * path length; coefficients illustrative and not fitted. This is not the controller reward or an accepted unique definition of altruism.",
+  "outcome_scope": "Whole common 40-second horizon, including motion after completion. This differs intentionally from mission-end survivor metrics.",
+  "comparison": "Paired initial tasks and exogenous draws, but trajectories, exposure and teammate responses may differ causally",
+  "limits": [
+    "Staying still is one named baseline, not the best selfish alternative",
+    "The idle agent remains physically present and can contribute to a nearby coalition; it is not removed",
+    "Delta team rescues includes the focal agent; recipient-specific benefit is not isolated",
+    "Costs omit physical energy, wear and actual human/operator preferences",
+    "Positive team effect plus negative declared score is operational costly participation only, not biological or psychological altruism",
+    "Three development seeds; do not generalize prevalence or choose a cost to manufacture altruism"
+  ],
+  "source_hashes": {
+    "experiments_counterfactual.py": "24175f07d920385c7bd458b8461a634728c368ba96245b70c5fac971accaf5c9",
+    "src/uavsim/swarm.py": "d34e7a92d247516f1b2835913846eb42f50a2a94e2d448c96a1113d3a6d73e1c",
+    "src/uavsim/policies.py": "bd7bd5f6cfeda0b187a250cc8b9bb4d6606f8ba3adfebc61eed356343e297dc5"
+  },
+  "rows": [
+    {
+      "seed": 2060,
+      "agent": 0,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 3,
+      "delta_agent_credit": 3.0,
+      "delta_agent_distance": 54.82607075953491,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 3.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 2.451739292404651,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -2.4826070759534913,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 5,
+        "distance": 282.0070224096667,
+        "messages": 922,
+        "delivered": 869,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2060,
+      "agent": 1,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 6,
+      "delta_agent_credit": 3.0,
+      "delta_agent_distance": 55.042144857320174,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 3.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 2.4495785514267983,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -2.5042144857320174,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 5,
+        "total": 12,
+        "survivors": 3,
+        "distance": 133.00476114052984,
+        "messages": 582,
+        "delivered": 550,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2060,
+      "agent": 2,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 1,
+      "delta_agent_credit": 2.5,
+      "delta_agent_distance": 58.05817438024441,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.919418256197556,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -3.305817438024441,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 10,
+        "total": 12,
+        "survivors": 5,
+        "distance": 275.98953024154656,
+        "messages": 988,
+        "delivered": 936,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2060,
+      "agent": 3,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 2,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 4.143657807180549,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.041436578071805494,
+          "costly_team_help_under_this_score": true
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -0.41436578071805497,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 9,
+        "total": 12,
+        "survivors": 5,
+        "distance": 275.96482364288096,
+        "messages": 1030,
+        "delivered": 970,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2060,
+      "agent": 4,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 1,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 4.008396380854352,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.04008396380854352,
+          "costly_team_help_under_this_score": true
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -0.4008396380854352,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 10,
+        "total": 12,
+        "survivors": 6,
+        "distance": 288.30802148131033,
+        "messages": 944,
+        "delivered": 901,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2060,
+      "agent": 5,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2060,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 5,
+      "delta_agent_credit": 2.5,
+      "delta_agent_distance": 55.45237755876123,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.9454762244123875,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -3.0452377558761228,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 11,
+        "total": 12,
+        "survivors": 4,
+        "distance": 231.53082174389561,
+        "messages": 486,
+        "delivered": 463,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 4,
+        "distance": 142.4478053822849,
+        "messages": 410,
+        "delivered": 389,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 0,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": -1,
+      "delta_agent_credit": 2.5,
+      "delta_agent_distance": 60.48270029061226,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.8951729970938773,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -3.548270029061226,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 176.43514001335254,
+        "messages": 576,
+        "delivered": 539,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 1,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": -2,
+      "delta_agent_credit": 2.5,
+      "delta_agent_distance": 57.66978938776754,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.9233021061223248,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -3.266978938776754,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 9,
+        "total": 12,
+        "survivors": 4,
+        "distance": 228.01115021245587,
+        "messages": 792,
+        "delivered": 752,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 2,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 1,
+      "delta_agent_credit": 1.0,
+      "delta_agent_distance": 59.27987677291748,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 1.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 0.40720123227082516,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -4.927987677291749,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 4,
+        "distance": 192.25188998025607,
+        "messages": 802,
+        "delivered": 759,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 3,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 1,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 7.859666178585722,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.07859666178585722,
+          "costly_team_help_under_this_score": true
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -0.7859666178585722,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 4,
+        "distance": 173.8494434520759,
+        "messages": 500,
+        "delivered": 473,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 4,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 1,
+      "delta_agent_credit": 1.0,
+      "delta_agent_distance": 61.82769682154435,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 1.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 0.38172303178455647,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -5.182769682154436,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 3,
+        "distance": 182.33007602915842,
+        "messages": 604,
+        "delivered": 567,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2061,
+      "agent": 5,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2061,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": -1,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 10.990369184560576,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.10990369184560576,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -1.0990369184560576,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 7,
+        "total": 12,
+        "survivors": 4,
+        "distance": 258.1100986359879,
+        "messages": 558,
+        "delivered": 530,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 225.05424510618258,
+        "messages": 630,
+        "delivered": 592,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 0,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 0,
+      "delta_agent_credit": 2.0,
+      "delta_agent_distance": 37.348729941922116,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.626512700580779,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -1.7348729941922119,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 5,
+        "distance": 257.3384099076013,
+        "messages": 706,
+        "delivered": 674,
+        "collisions": 0
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 1,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 2,
+      "delta_agent_credit": 2.5,
+      "delta_agent_distance": 48.079088662017035,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 2.0192091133798296,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -2.3079088662017035,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 4,
+        "distance": 151.81340465220964,
+        "messages": 470,
+        "delivered": 451,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 2,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": -1,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 5.837994456094841,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.058379944560948416,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -0.5837994456094842,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 9,
+        "total": 12,
+        "survivors": 3,
+        "distance": 236.76604066794377,
+        "messages": 830,
+        "delivered": 794,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 3,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 0,
+      "delta_agent_credit": 0.0,
+      "delta_agent_distance": 5.9024404212550685,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 0.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": -0.05902440421255069,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -0.5902440421255069,
+          "costly_team_help_under_this_score": false
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 194.92384273617517,
+        "messages": 680,
+        "delivered": 654,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 4,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 8,
+      "delta_agent_credit": 2.0,
+      "delta_agent_distance": 58.239327769329385,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 2.0,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 1.4176067223067061,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -3.8239327769329385,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 0,
+        "total": 12,
+        "survivors": 4,
+        "distance": 41.26769120811188,
+        "messages": 444,
+        "delivered": 430,
+        "collisions": 2
+      }
+    },
+    {
+      "seed": 2062,
+      "agent": 5,
+      "config": {
+        "agents": 6,
+        "tasks": 12,
+        "seed": 2062,
+        "duration": 40,
+        "dt": 0.2,
+        "size": 30.0,
+        "sensor_range": 6,
+        "radio_range": 18.0,
+        "radio_delay": 0.4,
+        "packet_loss": 0.05,
+        "communication": true,
+        "coalition": 2,
+        "dwell": 2.0,
+        "heterogeneous": false,
+        "loss_agent": -1,
+        "loss_time": 18.0,
+        "hazard_rate": 0.02,
+        "scene": "open"
+      },
+      "delta_team_rescues": 2,
+      "delta_agent_credit": 1.5,
+      "delta_agent_distance": 61.6836517356381,
+      "cost_sensitivity": [
+        {
+          "cost_per_meter": 0.0,
+          "delta_declared_private_score": 1.5,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.01,
+          "delta_declared_private_score": 0.883163482643619,
+          "costly_team_help_under_this_score": false
+        },
+        {
+          "cost_per_meter": 0.1,
+          "delta_declared_private_score": -4.66836517356381,
+          "costly_team_help_under_this_score": true
+        }
+      ],
+      "baseline_team": {
+        "rescued": 8,
+        "total": 12,
+        "survivors": 4,
+        "distance": 217.09123298625656,
+        "messages": 506,
+        "delivered": 487,
+        "collisions": 2
+      },
+      "counterfactual_team": {
+        "rescued": 6,
+        "total": 12,
+        "survivors": 4,
+        "distance": 159.96356909392358,
+        "messages": 334,
+        "delivered": 325,
+        "collisions": 2
+      }
+    }
+  ]
+}

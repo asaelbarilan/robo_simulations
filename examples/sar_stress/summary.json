@@ -1,0 +1,306 @@
+[
+  {
+    "communication": false,
+    "loss_agent": -1,
+    "hazard_rate": 0.0,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9833333333333332,
+      "completed": 0.8,
+      "capped_completion_time": 33.68,
+      "survivors_at_endpoint": 5.8,
+      "losses_before_endpoint": 0.2,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": -1,
+    "hazard_rate": 0.0,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.675,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 5.6,
+      "losses_before_endpoint": 0.4,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      1,
+      11
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": -1,
+    "hazard_rate": 0.02,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9666666666666666,
+      "completed": 0.6,
+      "capped_completion_time": 37.58,
+      "survivors_at_endpoint": 5.0,
+      "losses_before_endpoint": 1.0,
+      "losses_after_completion": 0.4,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": -1,
+    "hazard_rate": 0.02,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.6416666666666666,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 5.0,
+      "losses_before_endpoint": 1.0,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      1,
+      11
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": 0,
+    "hazard_rate": 0.0,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9833333333333332,
+      "completed": 0.8,
+      "capped_completion_time": 34.56,
+      "survivors_at_endpoint": 4.8,
+      "losses_before_endpoint": 1.2,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": 0,
+    "hazard_rate": 0.0,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.5583333333333333,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 4.6,
+      "losses_before_endpoint": 1.4,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      1,
+      9
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": 0,
+    "hazard_rate": 0.02,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9666666666666666,
+      "completed": 0.6,
+      "capped_completion_time": 38.379999999999995,
+      "survivors_at_endpoint": 4.0,
+      "losses_before_endpoint": 2.0,
+      "losses_after_completion": 0.3,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": false,
+    "loss_agent": 0,
+    "hazard_rate": 0.02,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.5083333333333333,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 4.0,
+      "losses_before_endpoint": 2.0,
+      "losses_after_completion": 0.0,
+      "messages": 0.0
+    },
+    "rescued_range": [
+      1,
+      9
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": -1,
+    "hazard_rate": 0.0,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.975,
+      "completed": 0.8,
+      "capped_completion_time": 34.88,
+      "survivors_at_endpoint": 5.4,
+      "losses_before_endpoint": 0.6,
+      "losses_after_completion": 0.0,
+      "messages": 1044.0
+    },
+    "rescued_range": [
+      10,
+      12
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": -1,
+    "hazard_rate": 0.0,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.825,
+      "completed": 0.1,
+      "capped_completion_time": 39.94,
+      "survivors_at_endpoint": 5.0,
+      "losses_before_endpoint": 1.0,
+      "losses_after_completion": 0.0,
+      "messages": 899.4
+    },
+    "rescued_range": [
+      7,
+      12
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": -1,
+    "hazard_rate": 0.02,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9833333333333332,
+      "completed": 0.8,
+      "capped_completion_time": 35.4,
+      "survivors_at_endpoint": 5.0,
+      "losses_before_endpoint": 1.0,
+      "losses_after_completion": 0.2,
+      "messages": 958.6
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": -1,
+    "hazard_rate": 0.02,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.7666666666666667,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 4.4,
+      "losses_before_endpoint": 1.6,
+      "losses_after_completion": 0.0,
+      "messages": 830.4
+    },
+    "rescued_range": [
+      7,
+      11
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": 0,
+    "hazard_rate": 0.0,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9666666666666666,
+      "completed": 0.6,
+      "capped_completion_time": 36.04,
+      "survivors_at_endpoint": 4.9,
+      "losses_before_endpoint": 1.1,
+      "losses_after_completion": 0.2,
+      "messages": 849.4
+    },
+    "rescued_range": [
+      11,
+      12
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": 0,
+    "hazard_rate": 0.0,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.675,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 4.0,
+      "losses_before_endpoint": 2.0,
+      "losses_after_completion": 0.0,
+      "messages": 715.2
+    },
+    "rescued_range": [
+      6,
+      11
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": 0,
+    "hazard_rate": 0.02,
+    "coalition": 1,
+    "means": {
+      "rescued_fraction": 0.9583333333333334,
+      "completed": 0.6,
+      "capped_completion_time": 35.459999999999994,
+      "survivors_at_endpoint": 4.0,
+      "losses_before_endpoint": 2.0,
+      "losses_after_completion": 0.3,
+      "messages": 753.8
+    },
+    "rescued_range": [
+      10,
+      12
+    ]
+  },
+  {
+    "communication": true,
+    "loss_agent": 0,
+    "hazard_rate": 0.02,
+    "coalition": 2,
+    "means": {
+      "rescued_fraction": 0.6416666666666668,
+      "completed": 0.0,
+      "capped_completion_time": 40.0,
+      "survivors_at_endpoint": 3.3,
+      "losses_before_endpoint": 2.7,
+      "losses_after_completion": 0.0,
+      "messages": 673.6
+    },
+    "rescued_range": [
+      6,
+      11
+    ]
+  }
+]
