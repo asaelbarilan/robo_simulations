@@ -1,0 +1,422 @@
+[
+  {
+    "scale": 0.01,
+    "self_overlap": true,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": -0.0005579862730578089,
+        "fixed_asset_exposure": 0.9681750174388526,
+        "raw_exposure": 0.08569483869195338,
+        "minimum_pair_distance": 0.00982442875872358,
+        "path_length": -0.0007720258774916999
+      },
+      {
+        "mean_uncertainty": -0.0004633884063356408,
+        "fixed_asset_exposure": -3.4941087378588804,
+        "raw_exposure": -0.1619369276417757,
+        "minimum_pair_distance": 0.045569513020359,
+        "path_length": -0.07744862961680887
+      },
+      {
+        "mean_uncertainty": 0.0007029681393331266,
+        "fixed_asset_exposure": -0.12261618288175669,
+        "raw_exposure": -0.005121888238289074,
+        "minimum_pair_distance": 0.016457302605820123,
+        "path_length": -0.019599050177500743
+      },
+      {
+        "mean_uncertainty": -0.0025465092230360087,
+        "fixed_asset_exposure": 3.2424908389151597,
+        "raw_exposure": 0.19598258688112224,
+        "minimum_pair_distance": 0.02378933986490786,
+        "path_length": -0.006118718655242716
+      },
+      {
+        "mean_uncertainty": -0.0002370480123751184,
+        "fixed_asset_exposure": -0.6664852834234694,
+        "raw_exposure": -0.016955838700777548,
+        "minimum_pair_distance": 0.02202340570207284,
+        "path_length": 0.0011731311850127213
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.00062039275509429,
+      "fixed_asset_exposure": -0.014508869562018845,
+      "raw_exposure": 0.019532554198446662,
+      "minimum_pair_distance": 0.02353279799037668,
+      "path_length": -0.020553058628406264
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.0025465092230360087,
+        0.0007029681393331266
+      ],
+      "fixed_asset_exposure": [
+        -3.4941087378588804,
+        3.2424908389151597
+      ],
+      "raw_exposure": [
+        -0.1619369276417757,
+        0.19598258688112224
+      ],
+      "minimum_pair_distance": [
+        0.00982442875872358,
+        0.045569513020359
+      ],
+      "path_length": [
+        -0.07744862961680887,
+        0.0011731311850127213
+      ]
+    }
+  },
+  {
+    "scale": 0.01,
+    "self_overlap": false,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": -0.0017710768258464293,
+        "fixed_asset_exposure": 3.0357385027481314,
+        "raw_exposure": 0.22295840582386361,
+        "minimum_pair_distance": 0.014984552129488904,
+        "path_length": -0.0007477096492980451
+      },
+      {
+        "mean_uncertainty": -0.000857625439012466,
+        "fixed_asset_exposure": 1.382950994313262,
+        "raw_exposure": 0.0506536658341048,
+        "minimum_pair_distance": 0.10701287086057854,
+        "path_length": 0.005209662552092098
+      },
+      {
+        "mean_uncertainty": 0.0008626893631329402,
+        "fixed_asset_exposure": -0.42300174139501223,
+        "raw_exposure": -0.025792636061158447,
+        "minimum_pair_distance": 0.015842580662453698,
+        "path_length": -0.01140200347422926
+      },
+      {
+        "mean_uncertainty": -5.083944266404128e-05,
+        "fixed_asset_exposure": 0.8204696493912707,
+        "raw_exposure": 0.08213487655007867,
+        "minimum_pair_distance": 0.05236396541400126,
+        "path_length": -0.02746742972874472
+      },
+      {
+        "mean_uncertainty": -2.2554653984707684e-05,
+        "fixed_asset_exposure": 0.03036753386015789,
+        "raw_exposure": 0.0018208157523531554,
+        "minimum_pair_distance": 0.022632036050761695,
+        "path_length": 0.007796565079772222
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.00036788139967494084,
+      "fixed_asset_exposure": 0.969304987783562,
+      "raw_exposure": 0.06635502557984836,
+      "minimum_pair_distance": 0.04256720102345682,
+      "path_length": -0.005322183044081541
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.0017710768258464293,
+        0.0008626893631329402
+      ],
+      "fixed_asset_exposure": [
+        -0.42300174139501223,
+        3.0357385027481314
+      ],
+      "raw_exposure": [
+        -0.025792636061158447,
+        0.22295840582386361
+      ],
+      "minimum_pair_distance": [
+        0.014984552129488904,
+        0.10701287086057854
+      ],
+      "path_length": [
+        -0.02746742972874472,
+        0.007796565079772222
+      ]
+    }
+  },
+  {
+    "scale": 0.1,
+    "self_overlap": true,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": 0.0002701352827477743,
+        "fixed_asset_exposure": 0.10432352581415216,
+        "raw_exposure": 0.0071497681202377095,
+        "minimum_pair_distance": 0.0064021721169447154,
+        "path_length": -0.0015617894303048274
+      },
+      {
+        "mean_uncertainty": -0.0029503189347042102,
+        "fixed_asset_exposure": 1.9226053929642717,
+        "raw_exposure": 0.10105615089539821,
+        "minimum_pair_distance": 0.011615559793869579,
+        "path_length": -0.009958320109284102
+      },
+      {
+        "mean_uncertainty": 0.00037400669129905584,
+        "fixed_asset_exposure": -0.009523976767980002,
+        "raw_exposure": 0.002014186129040141,
+        "minimum_pair_distance": 0.0033090229296453,
+        "path_length": 0.0092998638460422
+      },
+      {
+        "mean_uncertainty": -0.004101698747556726,
+        "fixed_asset_exposure": 2.1493112816479254,
+        "raw_exposure": 0.09835050592000982,
+        "minimum_pair_distance": 0.021313794014760953,
+        "path_length": -0.00629537263133173
+      },
+      {
+        "mean_uncertainty": -0.006904354262981527,
+        "fixed_asset_exposure": 1.1950473249631557,
+        "raw_exposure": 0.09603227226491651,
+        "minimum_pair_distance": 0.035799117360658494,
+        "path_length": -0.04952516968175047
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.0026624459942391266,
+      "fixed_asset_exposure": 1.072352709724305,
+      "raw_exposure": 0.060920576665920476,
+      "minimum_pair_distance": 0.015687933243175807,
+      "path_length": -0.011608157601325785
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.006904354262981527,
+        0.00037400669129905584
+      ],
+      "fixed_asset_exposure": [
+        -0.009523976767980002,
+        2.1493112816479254
+      ],
+      "raw_exposure": [
+        0.002014186129040141,
+        0.10105615089539821
+      ],
+      "minimum_pair_distance": [
+        0.0033090229296453,
+        0.035799117360658494
+      ],
+      "path_length": [
+        -0.04952516968175047,
+        0.0092998638460422
+      ]
+    }
+  },
+  {
+    "scale": 0.1,
+    "self_overlap": false,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": -0.00013880647161246262,
+        "fixed_asset_exposure": 0.6321292479713918,
+        "raw_exposure": 0.04212453619740231,
+        "minimum_pair_distance": -0.0012159478258655376,
+        "path_length": -0.00695225557067225
+      },
+      {
+        "mean_uncertainty": -0.0017691459023628786,
+        "fixed_asset_exposure": 2.035313286362282,
+        "raw_exposure": 0.1146206013501736,
+        "minimum_pair_distance": 0.02237406056647745,
+        "path_length": -0.004584454378155911
+      },
+      {
+        "mean_uncertainty": 0.0002758747756193003,
+        "fixed_asset_exposure": -0.2659201014590167,
+        "raw_exposure": -0.017893163691557135,
+        "minimum_pair_distance": 0.005261856113641827,
+        "path_length": -0.011429234852570858
+      },
+      {
+        "mean_uncertainty": -0.0049320278233334625,
+        "fixed_asset_exposure": 3.1439360013299336,
+        "raw_exposure": 0.1093780186963702,
+        "minimum_pair_distance": -0.05969166257985706,
+        "path_length": 0.08618296116755175
+      },
+      {
+        "mean_uncertainty": -0.001679899626048642,
+        "fixed_asset_exposure": 0.835172467525723,
+        "raw_exposure": 0.048130347771906834,
+        "minimum_pair_distance": 0.03223600798166082,
+        "path_length": 0.031197622095547217
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.001648801009547629,
+      "fixed_asset_exposure": 1.2761261803460626,
+      "raw_exposure": 0.059272068064859164,
+      "minimum_pair_distance": -0.00020713714878849986,
+      "path_length": 0.01888292769233999
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.0049320278233334625,
+        0.0002758747756193003
+      ],
+      "fixed_asset_exposure": [
+        -0.2659201014590167,
+        3.1439360013299336
+      ],
+      "raw_exposure": [
+        -0.017893163691557135,
+        0.1146206013501736
+      ],
+      "minimum_pair_distance": [
+        -0.05969166257985706,
+        0.03223600798166082
+      ],
+      "path_length": [
+        -0.011429234852570858,
+        0.08618296116755175
+      ]
+    }
+  },
+  {
+    "scale": 1.0,
+    "self_overlap": true,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": -0.0013129199803555425,
+        "fixed_asset_exposure": 0.44119348129071057,
+        "raw_exposure": 0.04165348315931361,
+        "minimum_pair_distance": 0.04649058550874732,
+        "path_length": 0.09998259210964022
+      },
+      {
+        "mean_uncertainty": -0.004305109434032062,
+        "fixed_asset_exposure": 3.294584359760364,
+        "raw_exposure": 0.11982338468777076,
+        "minimum_pair_distance": -0.0514498112323333,
+        "path_length": 0.22206967210732032
+      },
+      {
+        "mean_uncertainty": 0.0010720044416331342,
+        "fixed_asset_exposure": 0.27831491214794823,
+        "raw_exposure": 0.001877721110171926,
+        "minimum_pair_distance": -0.05927404859794655,
+        "path_length": -0.01014110973995308
+      },
+      {
+        "mean_uncertainty": 0.0020312105561530736,
+        "fixed_asset_exposure": 0.2906379176973388,
+        "raw_exposure": -0.02343122508016382,
+        "minimum_pair_distance": -0.04093593997121889,
+        "path_length": 0.6016725110555114
+      },
+      {
+        "mean_uncertainty": -0.006330050535198861,
+        "fixed_asset_exposure": 1.8654196587926748,
+        "raw_exposure": 0.13573886455257256,
+        "minimum_pair_distance": 0.04951709296143057,
+        "path_length": -0.05114011414300812
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.0017689729903600515,
+      "fixed_asset_exposure": 1.2340300659378074,
+      "raw_exposure": 0.05513244568593301,
+      "minimum_pair_distance": -0.011130424266264169,
+      "path_length": 0.17248871027790216
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.006330050535198861,
+        0.0020312105561530736
+      ],
+      "fixed_asset_exposure": [
+        0.27831491214794823,
+        3.294584359760364
+      ],
+      "raw_exposure": [
+        -0.02343122508016382,
+        0.13573886455257256
+      ],
+      "minimum_pair_distance": [
+        -0.05927404859794655,
+        0.04951709296143057
+      ],
+      "path_length": [
+        -0.05114011414300812,
+        0.6016725110555114
+      ]
+    }
+  },
+  {
+    "scale": 1.0,
+    "self_overlap": false,
+    "paired_social_minus_private": [
+      {
+        "mean_uncertainty": -0.00027582547243165667,
+        "fixed_asset_exposure": -0.2035233146377351,
+        "raw_exposure": -0.01341702827248703,
+        "minimum_pair_distance": 0.0841750012642799,
+        "path_length": -0.06079351848089409
+      },
+      {
+        "mean_uncertainty": 0.00043268347137337404,
+        "fixed_asset_exposure": -0.09509857294763435,
+        "raw_exposure": 0.02834604989114542,
+        "minimum_pair_distance": 0.05347976701652932,
+        "path_length": -0.15848938745568386
+      },
+      {
+        "mean_uncertainty": -0.000976087195587505,
+        "fixed_asset_exposure": -0.7830786296999293,
+        "raw_exposure": -0.024588730007811144,
+        "minimum_pair_distance": -0.08528067186868615,
+        "path_length": -0.021574720670228587
+      },
+      {
+        "mean_uncertainty": -0.0028419018320028355,
+        "fixed_asset_exposure": -0.05353710729447414,
+        "raw_exposure": 0.03259538242944604,
+        "minimum_pair_distance": 0.021055857024115276,
+        "path_length": -0.17373026328130692
+      },
+      {
+        "mean_uncertainty": -0.008735580968020074,
+        "fixed_asset_exposure": 0.16122921481694164,
+        "raw_exposure": 0.16763645771312952,
+        "minimum_pair_distance": 0.14372863160794763,
+        "path_length": 0.08917979863522163
+      }
+    ],
+    "mean_difference": {
+      "mean_uncertainty": -0.0024793423993337395,
+      "fixed_asset_exposure": -0.19480168195256625,
+      "raw_exposure": 0.03811442635068456,
+      "minimum_pair_distance": 0.043431717008837196,
+      "path_length": -0.06508161825057837
+    },
+    "observed_range": {
+      "mean_uncertainty": [
+        -0.008735580968020074,
+        0.00043268347137337404
+      ],
+      "fixed_asset_exposure": [
+        -0.7830786296999293,
+        0.16122921481694164
+      ],
+      "raw_exposure": [
+        -0.024588730007811144,
+        0.16763645771312952
+      ],
+      "minimum_pair_distance": [
+        -0.08528067186868615,
+        0.14372863160794763
+      ],
+      "path_length": [
+        -0.17373026328130692,
+        0.08917979863522163
+      ]
+    }
+  }
+]

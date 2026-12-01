@@ -1,0 +1,48 @@
+{
+  "status": "complete",
+  "kind": "Shared-information projected-planner sensitivity; not author reproduction",
+  "seeds": [
+    1060,
+    1061,
+    1062,
+    1063,
+    1064
+  ],
+  "steps": 15,
+  "iterations": 4,
+  "scales": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "self_overlap": [
+    true,
+    false
+  ],
+  "modes": [
+    "private",
+    "social"
+  ],
+  "fixed_evaluation_asset_values": [
+    40.0,
+    40.0,
+    15.0,
+    15.0
+  ],
+  "choices": [
+    "Global lambda scaling changes private risk penalty but preserves social value ratios.",
+    "Evaluation asset values fixed across all scales; do not compare changing weighted objectives as outcomes.",
+    "alpha=beta=.1; grid=40x40 midpoint; literal signed information surrogate.",
+    "Self-overlap inclusion versus exclusion is an explicit formula interpretation ablation.",
+    "Four ascent iterations per agent by default, one sequential sweep; random feasible straight-path initialization.",
+    "Hazard is exposure, not a sampled probability of irreversible failure.",
+    "No messages removed, no UAV dynamics, no RL or physical demonstration in these runs.",
+    "Development seeds; no inferential significance claim; report all tested conditions."
+  ],
+  "source_hashes": {
+    "src/uavsim/exploration.py": "6572b2869042ecb6fe3ab55ce21d11a8f5f2e71f98800845d2795de3134173b8",
+    "experiments_projected.py": "902b2ad74e2935f88996daa0ce44e9b835de77dd1cf7a1dca4afc9ff0b7a2987"
+  },
+  "runs": 60,
+  "elapsed_seconds": 429.7923621999944
+}

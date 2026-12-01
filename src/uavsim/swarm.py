@@ -199,6 +199,29 @@ class World:
                     survivors=int(self.alive.sum()), distance=float(self.distance.sum()), messages=self.sent,
                     delivered=self.delivered, collisions=sum(e['kind']=='loss' and 'collision' in e['reason'] for e in self.events))
 
+    def mission_metrics(self):
+        """Separate mission-end losses from continued post-completion motion.
+
+        Completion time is null for unfinished missions; it is never silently
+        replaced by the horizon as if completion had occurred. A capped time
+        is reported separately for all-scenario comparisons.
+        """
+        completed=all(task['done'] for task in self.tasks)
+        rescue_times=[e['time'] for e in self.events if e['kind']=='rescue']
+        completion=max(rescue_times) if completed and rescue_times else None
+        endpoint=completion if completion is not None else self.time
+        losses=[e for e in self.events if e['kind']=='loss']
+        mission_losses=[e for e in losses if e['time']<=endpoint+1e-8]
+        by_cause={reason:sum(e['reason']==reason for e in mission_losses)
+                  for reason in sorted({e['reason'] for e in mission_losses})}
+        return dict(completed=completed,completion_time=completion,
+                    evaluation_endpoint=endpoint,capped_completion_time=completion if completion is not None else self.cfg.duration,
+                    survivors_at_endpoint=self.cfg.agents-len(mission_losses),
+                    losses_before_endpoint=len(mission_losses),
+                    losses_after_completion=len(losses)-len(mission_losses),
+                    losses_by_cause=by_cause,
+                    rescued_fraction=sum(t['done'] for t in self.tasks)/self.cfg.tasks)
+
 
 def rollout(config, policy_factory, record=False):
     world = World(config)

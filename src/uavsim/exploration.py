@@ -186,7 +186,8 @@ class ExplorationModel:
             diagnostics.append(dict(agent=i,initial_score=before,final_score=score(plans[i]),accepted=accepted))
         return plans, diagnostics
 
-    def rollout(self, mode, seed=0, steps=15):
+    def rollout(self, mode, seed=0, steps=15, optimizer='candidate', iterations=4):
+        if optimizer not in ('candidate','projected'): raise ValueError(optimizer)
         if len(self.values) != 4:
             raise ValueError('This published-position demonstration uses four agents')
         rng = np.random.default_rng(seed)
@@ -195,7 +196,11 @@ class ExplorationModel:
         paths, choices = [positions.copy()], []
         exposures = np.zeros(4)
         for _ in range(steps):
-            plans, selected = self.plan_round(positions, history, mode, rng.uniform(0,2*np.pi,4))
+            angles=rng.uniform(0,2*np.pi,4)
+            if optimizer=='candidate':
+                plans, selected = self.plan_round(positions, history, mode, angles)
+            else:
+                plans, selected = self.projected_round(positions, history, mode, angles, iterations)
             history = np.vstack([history, positions])
             positions = plans[:,1].copy()
             # Measured executed exposure uses executed history, never future plans.
@@ -204,6 +209,6 @@ class ExplorationModel:
             paths.append(positions.copy())
             choices.append(selected)
         coverage = self.kernel(self.grid, np.vstack([history,positions])).sum(axis=1)
-        return dict(mode=mode, seed=seed, steps=steps, paths=np.asarray(paths).tolist(),
+        return dict(mode=mode, seed=seed, steps=steps, optimizer=optimizer, paths=np.asarray(paths).tolist(),
                     choices=choices, mean_uncertainty=float(np.exp(-coverage).mean()),
                     exposure=exposures.tolist(), value_weighted_exposure=float(self.values@exposures))

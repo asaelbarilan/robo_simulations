@@ -7,6 +7,23 @@ from uavsim.policies import LocalRescuer
 
 
 class SwarmTests(unittest.TestCase):
+    def test_mission_metrics_separate_post_completion_loss(self):
+        w=World(Config(agents=2,tasks=1,loss_agent=-1,dwell=.2))
+        before=w.mission_metrics()
+        self.assertFalse(before['completed'])
+        self.assertIsNone(before['completion_time'])
+        w.pos[:]=[[10,10,3],[11,10,3]]
+        w.tasks[0]['position']=[10.5,10,3]
+        w.step({})
+        self.assertTrue(w.tasks[0]['done'])
+        w.step({})
+        w.disable(1,'post-completion test loss')
+        measured=w.mission_metrics()
+        self.assertAlmostEqual(measured['completion_time'],.2)
+        self.assertEqual(measured['survivors_at_endpoint'],2)
+        self.assertEqual(measured['losses_after_completion'],1)
+        self.assertEqual(w.metrics()['survivors'],1)
+
     def test_hidden_failure_is_indistinguishable_until_observation(self):
         """No-message histories cannot reveal an unobserved teammate's failure.
 

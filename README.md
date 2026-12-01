@@ -102,6 +102,21 @@ five initial-planning seeds checked social versus scaled-welfare updates. These
 are optimizer checks, not repeated-horizon performance results or the original
 paper's figures. The CLI experiment above still uses finite candidates.
 
+[Projected-planner sensitivity results](examples/projected_sensitivity/index.html)
+contain 60 repeated-horizon runs crossing global value scale, self-overlap and
+private/social utility. Reproduce with `python experiments_projected.py`, then
+`python render_projected_report.py`. Mean coverage improved slightly in all six
+paired settings, while fixed-asset exposure increased in four and decreased in two.
+These small development-seed results support a parameter-dependent tradeoff, not
+a general risk-reduction claim or a reproduction of the authors' experiments.
+
+For SAR, `world.mission_metrics()` separates completion/deadline losses from
+post-completion losses; unfinished completion times remain `None`. The original
+`metrics()` retains full-horizon metrics for compatibility. `LocalRescuer`'s
+social weight acts on received reservation claims, so it has no effect in a
+no-radio episode starting with empty peer memory. Those runs do not test learned
+altruism; they use local sensing and preprogrammed search conventions.
+
 [Exploratory results](docs/EXPERIMENTS.md), [raw runs](examples/experiments/runs.csv)
 and [demo event log](examples/demo/trace.json) are included. Experiments use matched
 development seeds 1060–1069. Original held-out paper seeds 1–40 are not used.
