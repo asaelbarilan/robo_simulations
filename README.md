@@ -5,6 +5,28 @@ local communication, cooperative search and rescue, agent failures and replay.
 Extracted from the existing UAV architecture simulator, with its 36 native
 single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
 
+## Aerial ball relay pilot
+
+The [ball-game report](examples/ball_relay_v1/index.html) adds a distinct task
+family: three native 3D drones, a ballistic ball, catches and a goal ring. It is a
+passing drill, not full football. Independent tabular policy-gradient learners
+choose advance/pass/shoot/hold; off-ball hover, aiming and gripper primitives are
+fixed. Eighteen models compare individual, fixed-social and team reward under
+movement budgets that do or do not permit solo completion.
+
+Greedy evaluation and stochastic sampling give substantially different results.
+The report includes both, policy concentration, random and scripted references,
+and the dedicated-pass-action ablation. Do not interpret a successful greedy
+replay as convergence or learned social preferences. See the
+[protocol and limitations](docs/ball_relay_protocol.md).
+
+```bash
+python scripts/ball_pilot.py --out examples/ball_relay_v1
+python scripts/ball_policy_audit.py examples/ball_relay_v1
+python scripts/ball_report.py examples/ball_relay_v1
+python -m uavsim.ball_replay examples/ball_relay_v1/ball_budget6_alpha0.5_seed111.json outputs/ball_replay
+```
+
 ## Learned service-game pilot (December 2026)
 
 The new [service pilot](examples/service_pilot_v1/index.html) trains independent

@@ -1,0 +1,14 @@
+{
+  "models": 18,
+  "primary_rollouts_checked": 3600,
+  "source_hashes_verified": true,
+  "checkpoints_finite": true,
+  "reward_and_range_invariants": "passed",
+  "regression_tests": 36,
+  "policy_gradient": "epsilon-mixture score checked by finite differences",
+  "source_hashes": {
+    "ball_relay.py": "d0ef60c74b159d83e1ccb42e77ce667bfd068ff9d2283b41acecd7f82198811f",
+    "ball_learning.py": "c82b2212709cca3748aad2e8a74c3521ab8dacce0e2eb71a545a3b9f5ae2ff44"
+  },
+  "core_kinematics_sha256": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d"
+}

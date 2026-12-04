@@ -1,0 +1,127 @@
+{
+  "status": "complete",
+  "models": 18,
+  "rows": [
+    {
+      "budget": 6,
+      "alpha": 0,
+      "training_replications": 3,
+      "greedy_goals": 0.6933333333333334,
+      "greedy_seed_range": [
+        0.66,
+        0.71
+      ],
+      "stochastic_goals": 0.38000000000000006,
+      "initial_confidence": 0.25146739812506924,
+      "no_pass_goals": 0.0,
+      "material": 6.722446543687999,
+      "participants": 1.6933333333333334
+    },
+    {
+      "budget": 6,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "greedy_goals": 1.0,
+      "greedy_seed_range": [
+        1.0,
+        1.0
+      ],
+      "stochastic_goals": 0.49,
+      "initial_confidence": 0.32886796828460957,
+      "no_pass_goals": 0.0,
+      "material": 9.740067288874652,
+      "participants": 2.0
+    },
+    {
+      "budget": 6,
+      "alpha": 1,
+      "training_replications": 3,
+      "greedy_goals": 1.0,
+      "greedy_seed_range": [
+        1.0,
+        1.0
+      ],
+      "stochastic_goals": 0.62,
+      "initial_confidence": 0.4113170241096429,
+      "no_pass_goals": 0.0,
+      "material": 9.641961867541607,
+      "participants": 2.7733333333333334
+    },
+    {
+      "budget": 18,
+      "alpha": 0,
+      "training_replications": 3,
+      "greedy_goals": 0.9199999999999999,
+      "greedy_seed_range": [
+        0.76,
+        1.0
+      ],
+      "stochastic_goals": 0.3633333333333333,
+      "initial_confidence": 0.25858566215503825,
+      "no_pass_goals": 0.8866666666666667,
+      "material": 8.86520314118934,
+      "participants": 1.0733333333333333
+    },
+    {
+      "budget": 18,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "greedy_goals": 1.0,
+      "greedy_seed_range": [
+        1.0,
+        1.0
+      ],
+      "stochastic_goals": 0.48666666666666664,
+      "initial_confidence": 0.32433276648142956,
+      "no_pass_goals": 0.6933333333333334,
+      "material": 9.734073856590378,
+      "participants": 2.0
+    },
+    {
+      "budget": 18,
+      "alpha": 1,
+      "training_replications": 3,
+      "greedy_goals": 1.0,
+      "greedy_seed_range": [
+        1.0,
+        1.0
+      ],
+      "stochastic_goals": 0.5933333333333333,
+      "initial_confidence": 0.4057353639481547,
+      "no_pass_goals": 0.61,
+      "material": 9.667600662962519,
+      "participants": 3.0
+    }
+  ],
+  "references": {
+    "6": {
+      "relay": {
+        "goal_rate": 1.0,
+        "material": 9.700000000000003
+      },
+      "solo": {
+        "goal_rate": 0.0,
+        "material": -0.2800000000000001
+      },
+      "uniform_random": {
+        "goal_rate": 0.34,
+        "material": 3.164306084074038
+      }
+    },
+    "18": {
+      "relay": {
+        "goal_rate": 1.0,
+        "material": 9.700000000000003
+      },
+      "solo": {
+        "goal_rate": 1.0,
+        "material": 9.540264578670728
+      },
+      "uniform_random": {
+        "goal_rate": 0.35,
+        "material": 3.2656943002898426
+      }
+    }
+  },
+  "caveat": "Fixed alpha; learned carrier options only. Greedy and stochastic evaluation differ substantially; no convergence claim."
+}
