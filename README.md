@@ -224,3 +224,23 @@ python scripts/charging_replay.py --out examples/charging_v1/replay_scripted_n6_
 ```
 
 No result from a scripted threshold controller is labeled learned altruism.
+
+
+### Offline learning of a social reward coefficient
+
+`examples/reward_design_v1/index.html` reports six outer-learning runs and42
+final policies. The outer objective explicitly maximizes team material return;
+this is reward-design optimization, not spontaneous altruism. Fixed personal,
+social and team baselines include600- and2200-episode budgets. The learned
+coefficient had no mean advantage over the2200-episode direct-team baseline in
+these two contexts; three outer seeds do not establish equivalence.
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/reward_design_pilot.py --out examples/reward_design_v1
+python scripts/reward_design_report.py examples/reward_design_v1
+python scripts/reward_design_audit.py examples/reward_design_v1
+python scripts/reward_design_replay.py examples/reward_design_v1
+```
+
+See `docs/reward_design_protocol.md` for validation cost and inference limits.

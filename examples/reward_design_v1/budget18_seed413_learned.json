@@ -1,0 +1,7608 @@
+{
+  "protocol": {
+    "seeds": [
+      411,
+      412,
+      413
+    ],
+    "budgets": [
+      6,
+      18
+    ],
+    "outer_steps": 4,
+    "inner_episodes": 200,
+    "final_episodes": 600,
+    "total_training_episodes_design": 2200,
+    "extra_validation_episodes_design": 160,
+    "test_seeds": [
+      1030000,
+      1030001,
+      1030002,
+      1030003,
+      1030004,
+      1030005,
+      1030006,
+      1030007,
+      1030008,
+      1030009,
+      1030010,
+      1030011,
+      1030012,
+      1030013,
+      1030014,
+      1030015,
+      1030016,
+      1030017,
+      1030018,
+      1030019,
+      1030020,
+      1030021,
+      1030022,
+      1030023,
+      1030024,
+      1030025,
+      1030026,
+      1030027,
+      1030028,
+      1030029,
+      1030030,
+      1030031,
+      1030032,
+      1030033,
+      1030034,
+      1030035,
+      1030036,
+      1030037,
+      1030038,
+      1030039,
+      1030040,
+      1030041,
+      1030042,
+      1030043,
+      1030044,
+      1030045,
+      1030046,
+      1030047,
+      1030048,
+      1030049
+    ],
+    "initial_alpha": 0.5,
+    "delta": 0.25,
+    "rate": 0.2,
+    "outer_fitness": "mean team material return / 10",
+    "source_hashes": {
+      "reward_design.py": "5d05033e9905551545cd201b1cdf6f46bf00dd70aaa7bf20939909dba45b17b4",
+      "ball_relay.py": "d0ef60c74b159d83e1ccb42e77ce667bfd068ff9d2283b41acecd7f82198811f",
+      "ball_learning.py": "c82b2212709cca3748aad2e8a74c3521ab8dacce0e2eb71a545a3b9f5ae2ff44",
+      "ball_optimization.py": "b2e604cd1665a1ce9036af57fd9e0519a96ad9ebe744d4c792a1a6fb2fd03d62",
+      "kinematics.py": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d"
+    }
+  },
+  "config": {
+    "movement_budget": 18,
+    "duration": 24.0,
+    "dt": 0.1,
+    "decision_seconds": 1.0,
+    "sensor_range": 8.0,
+    "launch_speed": 10.0,
+    "gravity": 9.81,
+    "catch_radius": 0.65,
+    "goal_radius": 1.0,
+    "goal_credit": 10.0,
+    "motion_cost": 0.03,
+    "launch_cost": 0.1,
+    "passing_enabled": true
+  },
+  "seed": 413,
+  "condition": "learned",
+  "alpha": 0.4780593273287881,
+  "episodes": 600,
+  "curve": [
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.25999882719360734,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15999882719360736,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.27996486267695386,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15999995945419127,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.15999882719360736,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000000364884,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.319999959405731,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.61099548896923,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.21996490322276252,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.31999995805245723,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.620066493825236,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000010554408,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.520982439503065,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.52000466659872,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915522,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.460004505645639,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915522,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2199649032227626,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.2599999594541913,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915525,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000598370609,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.26,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.580000010567023,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520000598371464,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.620000315858148,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.58098130719402,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.25999882719360723,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.521015190667516,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291553,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.58001730886356,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687956,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.660003333289396,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915522,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000305291126,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.490999838668147,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.521015190667518,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.520047495521611,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000598370609,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.500517975799315,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520035096825698,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.2199987866477986,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.64001730814839,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.40101523261506,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.580500646964259,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.52101519202079,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.520047493627027,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.46278579431655,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.530869672288693,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000010554408,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.25999882719360734,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.58001730886356,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599988271936073,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.610999838661488,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000305291128,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.58000913597908,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.580017308149245,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.581015190619057,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.581015190619057,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.54709538249757,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.62006657320004,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.522695925121136,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687954,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560017329574922,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915527,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.62026456773882,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.520000000716054,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915525,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.580982439454605,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291553,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000305291126,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.440501266046258,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000010554408,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680000225603953,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687956,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.580501244619697,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520000598371492,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.7400001112577,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687954,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.52101519202079,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.64001730814839,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915522,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416947413,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680130478087177,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560500646989013,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.550999838661495,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680006525699344,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.604996670423823,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000305291128,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.443769789722987,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.500981307244215,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066493730255,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.581015190619057,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.7400001112577,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.500049135490482,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.500501266021505,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.46278890137241,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.580000598395333,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.60013498911128,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.58000913597908,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.21996490322276263,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.560501244645277,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2799648626769539,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.56050066765175,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291552,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687954,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.62026456773882,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.501016405372994,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740000003846358,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520982439503065,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.620009146533487,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520500646988983,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.460017328835912,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560017927920807,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.580000599085778,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.15996607602915522,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.560264568103703,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.521015190619059,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.56001730814842,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.440500667650927,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.25999882719360745,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520982440856338,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.580501244619697,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291552,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066491077838,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.7400001112577,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.580501244619697,
+      "passes": 2
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.21996490322276258,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416947413,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291553,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687954,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.56000031622303,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.620009146533489,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.440017308889141,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640008830687956,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.62026456773882,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.21996603548334656,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.620255747605272,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680006315173115,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291552,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2199649032227626,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680006525699344,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416819036,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560518573454724,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.520130483472078,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560500667650896,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.700000000000001,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416819036,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416947413,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.64050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680006525699344,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740003218180743,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.560500667650896,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.620255747605272,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680130478087177,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680006525699344,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.7400001112577,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066570452642,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.62026456773882,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.620066493825236,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.460000020687522,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.58000913597908,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.560501266021504,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.560017308888284,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.56000914689837,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066493730255,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.58050064624909,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416947413,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599660760291553,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740093087375998,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.460049137518405,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.680000225603953,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.500501266046228,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.441015192070928,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.58000913597908,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.1,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680066493730255,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416947413,
+      "passes": 0
+    },
+    {
+      "goal": false,
+      "team_return": -0.2,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.640000010554408,
+      "passes": 2
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": false,
+      "team_return": -0.1599988271936074,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.680134827779435,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096416819036,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.74000321818074,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.660096420660796,
+      "passes": 0
+    },
+    {
+      "goal": true,
+      "team_return": 9.740066490982857,
+      "passes": 1
+    }
+  ],
+  "evaluations": {
+    "stochastic": [
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030000,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 7.499999999999989,
+        "material": [
+          0.0,
+          0.0,
+          9.660003222164672
+        ],
+        "team_return": 9.660003222164672,
+        "distance": [
+          0.0,
+          0.0,
+          7.999892594510958
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030001,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 5.4999999999999964,
+        "material": [
+          -0.1,
+          9.840003218180742,
+          0.0
+        ],
+        "team_return": 9.740003218180743,
+        "distance": [
+          0.0,
+          1.9998927273086247,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030002,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          9.840093087375998,
+          0.0,
+          -0.21999988489594258
+        ],
+        "team_return": 9.620093202480055,
+        "distance": [
+          1.9968970874667316,
+          0.0,
+          3.9999961631980834
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          1
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030003,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 6.499999999999993,
+        "material": [
+          0.0,
+          0.0,
+          9.660096309536073
+        ],
+        "team_return": 9.660096309536073,
+        "distance": [
+          0.0,
+          0.0,
+          7.9967896821309195
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030004,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048032
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030005,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 5.599999999999996,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048096
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030006,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973437
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030007,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.5,
+        "material": [
+          0.0,
+          -0.1,
+          9.840093087375998
+        ],
+        "team_return": 9.740093087375998,
+        "distance": [
+          0.0,
+          0.0,
+          1.9968970874667322
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030008,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 0,
+        "time": 5.4999999999999964,
+        "material": [
+          9.660096420660796,
+          0.0,
+          0.0
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          7.996785977973443,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          0,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030009,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 5.4999999999999964,
+        "material": [
+          9.84000321818074,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.74000321818074,
+        "distance": [
+          1.9998927273086242,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030010,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973441
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030011,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048074
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030012,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 5.4999999999999964,
+        "material": [
+          -0.1,
+          0.0,
+          9.840003218180742
+        ],
+        "team_return": 9.740003218180743,
+        "distance": [
+          0.0,
+          0.0,
+          1.9998927273086213
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030013,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973441
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030014,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048094
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030015,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 5.599999999999996,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.997783633904805,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030016,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048112
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030017,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973444
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030018,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048114,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030019,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.5,
+        "material": [
+          0.0,
+          -0.1,
+          9.840093087375998
+        ],
+        "team_return": 9.740093087375998,
+        "distance": [
+          0.0,
+          0.0,
+          1.9968970874667302
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030020,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048074,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030021,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.15999992053021475,
+          9.840066490982856
+        ],
+        "team_return": 9.680066570452642,
+        "distance": [
+          0.0,
+          1.9999973510071611,
+          1.9977836339048105
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030022,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.997783633904805,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030023,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 6.499999999999993,
+        "material": [
+          0.0,
+          0.0,
+          9.660096416947413
+        ],
+        "team_return": 9.660096416947413,
+        "distance": [
+          0.0,
+          0.0,
+          7.996786101752888
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030024,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 6.199999999999994,
+        "material": [
+          -0.1,
+          -0.1,
+          9.9
+        ],
+        "team_return": 9.700000000000001,
+        "distance": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          1,
+          0
+        ],
+        "completed_passes": 2
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030025,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 6.499999999999993,
+        "material": [
+          0.0,
+          0.0,
+          9.660003333417773
+        ],
+        "team_return": 9.660003333417773,
+        "distance": [
+          0.0,
+          0.0,
+          7.9998888860742206
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030026,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048034
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030027,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048098,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030028,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 5.4999999999999964,
+        "material": [
+          -0.1,
+          0.0,
+          9.840003218180742
+        ],
+        "team_return": 9.740003218180743,
+        "distance": [
+          0.0,
+          0.0,
+          1.999892727308619
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030029,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 6.499999999999993,
+        "material": [
+          0.0,
+          0.0,
+          9.660096309536073
+        ],
+        "team_return": 9.660096309536073,
+        "distance": [
+          0.0,
+          0.0,
+          7.99678968213092
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030030,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048058,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030031,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048038
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030032,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1599999205302148,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.680066570452642,
+        "distance": [
+          1.9999973510071611,
+          1.9977836339048078,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030033,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048127
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030034,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 5.599999999999996,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.997783633904804
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030035,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973438
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030036,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.15999992053021472,
+          0.0
+        ],
+        "team_return": 9.680066570452642,
+        "distance": [
+          1.9977836339048094,
+          1.999997351007159,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030037,
+        "goal": false,
+        "reason": "ball_on_floor",
+        "scorer": null,
+        "initial_owner": 0,
+        "time": 1.8000000000000005,
+        "material": [
+          -0.1,
+          0.0,
+          0.0
+        ],
+        "team_return": -0.1,
+        "distance": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          0,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030038,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048092,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030039,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048087
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030040,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048076,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030041,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.997783633904804
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030042,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.997783633904811,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030043,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 6.299999999999994,
+        "material": [
+          -0.1,
+          9.780006525699344,
+          0.0
+        ],
+        "team_return": 9.680006525699344,
+        "distance": [
+          0.0,
+          3.999782476688546,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030044,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048065,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030045,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.9967859779734445
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030046,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 5.599999999999996,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.997783633904806,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030047,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048078
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030048,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048058
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030049,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973434
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      }
+    ],
+    "greedy": [
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030000,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.99678597797344
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030001,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048072,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030002,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973433
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030003,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.99678597797344
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030004,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048032
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030005,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048096
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030006,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973437
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030007,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.5,
+        "material": [
+          0.0,
+          -0.1,
+          9.840093087375998
+        ],
+        "team_return": 9.740093087375998,
+        "distance": [
+          0.0,
+          0.0,
+          1.9968970874667322
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030008,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048067,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030009,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.997783633904811,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030010,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973441
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030011,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048074
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030012,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048047
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030013,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973441
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030014,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048094
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030015,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.997783633904805,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030016,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048112
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030017,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973444
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030018,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048114,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030019,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.5,
+        "material": [
+          0.0,
+          -0.1,
+          9.840093087375998
+        ],
+        "team_return": 9.740093087375998,
+        "distance": [
+          0.0,
+          0.0,
+          1.9968970874667302
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030020,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048074,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030021,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048105
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030022,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.997783633904805,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030023,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973441
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030024,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.997783633904806,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030025,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973444
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030026,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048034
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030027,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048098,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030028,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048036
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030029,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973433
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030030,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048058,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030031,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048038
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030032,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048078,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030033,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048127
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030034,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.997783633904804
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030035,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973438
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030036,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048094,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030037,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048123,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030038,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048092,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030039,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          0.0,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048087
+        ],
+        "launches": [
+          1,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030040,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048076,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030041,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.997783633904804
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030042,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.997783633904811,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030043,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.9977836339048063,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030044,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 0,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          9.840066490982856,
+          -0.1,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          1.9977836339048065,
+          0.0,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030045,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.9967859779734445
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030046,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 1,
+        "initial_owner": 0,
+        "time": 4.6,
+        "material": [
+          -0.1,
+          9.840066490982856,
+          0.0
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          1.997783633904806,
+          0.0
+        ],
+        "launches": [
+          1,
+          1,
+          0
+        ],
+        "pass_attempts": [
+          1,
+          0,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030047,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048078
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030048,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 1,
+        "time": 4.6,
+        "material": [
+          0.0,
+          -0.1,
+          9.840066490982856
+        ],
+        "team_return": 9.740066490982857,
+        "distance": [
+          0.0,
+          0.0,
+          1.9977836339048058
+        ],
+        "launches": [
+          0,
+          1,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          1,
+          0
+        ],
+        "completed_passes": 1
+      },
+      {
+        "config": {
+          "movement_budget": 18,
+          "duration": 24.0,
+          "dt": 0.1,
+          "decision_seconds": 1.0,
+          "sensor_range": 8.0,
+          "launch_speed": 10.0,
+          "gravity": 9.81,
+          "catch_radius": 0.65,
+          "goal_radius": 1.0,
+          "goal_credit": 10.0,
+          "motion_cost": 0.03,
+          "launch_cost": 0.1,
+          "passing_enabled": true
+        },
+        "seed": 1030049,
+        "goal": true,
+        "reason": "goal",
+        "scorer": 2,
+        "initial_owner": 2,
+        "time": 5.4999999999999964,
+        "material": [
+          0.0,
+          0.0,
+          9.660096420660796
+        ],
+        "team_return": 9.660096420660796,
+        "distance": [
+          0.0,
+          0.0,
+          7.996785977973434
+        ],
+        "launches": [
+          0,
+          0,
+          1
+        ],
+        "pass_attempts": [
+          0,
+          0,
+          0
+        ],
+        "completed_passes": 0
+      }
+    ]
+  }
+}

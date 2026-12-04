@@ -1,0 +1,542 @@
+{
+  "designs": [
+    {
+      "budget": 18,
+      "seed": 411,
+      "alpha": 0.49369927251930645,
+      "trajectory": [
+        0.5,
+        0.49806012337519284,
+        0.4752345314126304,
+        0.4349977813847476,
+        0.49369927251930645
+      ]
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "alpha": 0.6932563155506568,
+      "trajectory": [
+        0.5,
+        0.5772921751904134,
+        0.6737744457509427,
+        0.6742133664461465,
+        0.6932563155506568
+      ]
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "alpha": 0.4780593273287881,
+      "trajectory": [
+        0.5,
+        0.49884467873275645,
+        0.3807636933322933,
+        0.4790465928812958,
+        0.4780593273287881
+      ]
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "alpha": 0.4950085305481881,
+      "trajectory": [
+        0.5,
+        0.5368019007690639,
+        0.5355288064095398,
+        0.4752818925205537,
+        0.4950085305481881
+      ]
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "alpha": 0.5728489319151198,
+      "trajectory": [
+        0.5,
+        0.5382438566151858,
+        0.5369276900498828,
+        0.5548888887602842,
+        0.5728489319151198
+      ]
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "alpha": 0.5323275482879779,
+      "trajectory": [
+        0.5,
+        0.49807734420321503,
+        0.45736021569817936,
+        0.49480599914220597,
+        0.5323275482879779
+      ]
+    }
+  ],
+  "per_seed": [
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.6600962252786,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.699294757049651,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.717675935148405,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 9.657694544083002,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 8.870883118673843,
+      "stochastic_success": 0.92,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.718838910583282,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.72965026718304,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.44809339425335,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.669015800454709,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 411,
+      "condition": "learned",
+      "alpha": 0.49369927251930645,
+      "episodes": 600,
+      "stochastic_return": 9.670873809438712,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.680889702800258,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.479687149712415,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.680889702800258,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.527251456911822,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 9.656496793425307,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 5.578051326808791,
+      "stochastic_success": 0.58,
+      "greedy_return": 5.192844750702732,
+      "greedy_success": 0.54
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.70602463076501,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.724843352120823,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.260779509993812,
+      "stochastic_success": 0.96,
+      "greedy_return": 9.725618351561799,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 412,
+      "condition": "learned",
+      "alpha": 0.6932563155506568,
+      "episodes": 600,
+      "stochastic_return": 9.713822502869107,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.658897124476928,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.319665240538761,
+      "stochastic_success": 0.96,
+      "greedy_return": 9.719275336554846,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 9.66009629186205,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 8.869279413895313,
+      "stochastic_success": 0.92,
+      "greedy_return": 9.660096420660796,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.704453573430817,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.72965026718304,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.463497769301751,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.706895357048358,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 18,
+      "seed": 413,
+      "condition": "learned",
+      "alpha": 0.4780593273287881,
+      "episodes": 600,
+      "stochastic_return": 9.514463224549784,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.719275336554846,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.73646482709437,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.721676351945158,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 5.997636164174597,
+      "stochastic_success": 0.62,
+      "greedy_return": 4.426430585852114,
+      "greedy_success": 0.46
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 5.986435558292697,
+      "stochastic_success": 0.62,
+      "greedy_return": 6.984848937363382,
+      "greedy_success": 0.72
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.710437337537872,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.72965026718304,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.261191367702844,
+      "stochastic_success": 0.96,
+      "greedy_return": 9.712992393869708,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 411,
+      "condition": "learned",
+      "alpha": 0.4950085305481881,
+      "episodes": 600,
+      "stochastic_return": 9.721676351945158,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.737661762665025,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.532065194041424,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 5.015630578932036,
+      "stochastic_success": 0.52,
+      "greedy_return": 5.213638032842193,
+      "greedy_success": 0.54
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 5.791236015591556,
+      "stochastic_success": 0.6,
+      "greedy_return": 4.426430585852114,
+      "greedy_success": 0.46
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.704453806218735,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.715225266573487,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.456576879218735,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.725618351561799,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 412,
+      "condition": "learned",
+      "alpha": 0.5728489319151198,
+      "episodes": 600,
+      "stochastic_return": 9.53405479379125,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed0.5_2200",
+      "alpha": 0.5,
+      "episodes": 2200,
+      "stochastic_return": 9.732870911745204,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed0.5_600",
+      "alpha": 0.5,
+      "episodes": 600,
+      "stochastic_return": 9.525654803761785,
+      "stochastic_success": 0.98,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed0_2200",
+      "alpha": 0.0,
+      "episodes": 2200,
+      "stochastic_return": 5.802838227522435,
+      "stochastic_success": 0.6,
+      "greedy_return": 5.213638032842193,
+      "greedy_success": 0.54
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed0_600",
+      "alpha": 0.0,
+      "episodes": 600,
+      "stochastic_return": 4.412035471751781,
+      "stochastic_success": 0.46,
+      "greedy_return": 2.4584183515112685,
+      "greedy_success": 0.26
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed1_2200",
+      "alpha": 1.0,
+      "episodes": 2200,
+      "stochastic_return": 9.695216818427388,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.700000000000001,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "fixed1_600",
+      "alpha": 1.0,
+      "episodes": 600,
+      "stochastic_return": 9.649762359508076,
+      "stochastic_success": 1.0,
+      "greedy_return": 9.68320016754377,
+      "greedy_success": 1.0
+    },
+    {
+      "budget": 6,
+      "seed": 413,
+      "condition": "learned",
+      "alpha": 0.5323275482879779,
+      "episodes": 600,
+      "stochastic_return": 9.32926444339918,
+      "stochastic_success": 0.96,
+      "greedy_return": 9.740068618694309,
+      "greedy_success": 1.0
+    }
+  ],
+  "interpretation": "Offline team-fitness reward design; not autonomous altruism or a novel method",
+  "status": "complete"
+}
