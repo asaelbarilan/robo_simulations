@@ -5,6 +5,35 @@ local communication, cooperative search and rescue, agent failures and replay.
 Extracted from the existing UAV architecture simulator, with its 36 native
 single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
 
+## Learned service-game pilot (December 2026)
+
+The new [service pilot](examples/service_pilot_v1/index.html) trains independent
+tabular Q policies in four conditions of one maintenance-task family: service
+benefits others, oneself, a neighbor, or is unnecessary. It uses the existing
+3D kinematics and native camera. High-level choices are learned; flight control,
+separated lanes and ideal station-lamp sensing are fixed. Social reward weights
+are specified, **not learned**. No radio messages are exchanged; social training
+does use others' rewards. This is not a visual policy or an aerodynamic simulator.
+
+```bash
+python scripts/service_pilot.py --out examples/service_pilot_v1
+python scripts/service_report.py examples/service_pilot_v1
+python scripts/service_failure_stress.py examples/service_pilot_v1 examples/service_failure_v1
+python scripts/service_deviations.py examples/service_pilot_v1 examples/service_pilot_v1/unilateral_deviations.json
+python -m uavsim.service_replay examples/service_pilot_v1/public_n6_alpha0.5_seed71.json outputs/service_replay
+```
+
+Install the package first as described below. See the [predeclared pilot protocol](docs/service_pilot_protocol.md),
+[failure protocol](docs/service_failure_protocol.md) and [deviation diagnostic](docs/service_deviation_protocol.md).
+The report explicitly marks partial versus complete results. A completed pilot
+contains 108 models (four conditions × three population sizes × three objectives
+× three training seeds), raw evaluation records and saved Q tables. Error bars
+are training-seed ranges, not confidence intervals. An exact centralized reference
+is checked against the native trajectories for the supported default setting.
+The separate failure test evaluates frozen policies; they were not trained on loss.
+These experiments do not establish novelty, stable altruism, real-world drone
+performance, or safety of general AI.
+
 ![Six-drone search and rescue](examples/demo/swarm.gif)
 
 ## Run

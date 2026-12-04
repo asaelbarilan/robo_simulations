@@ -1,0 +1,6 @@
+# Preserve the source-byte hashes recorded by the learned-service experiments.
+src/uavsim/service_game.py text eol=lf
+src/uavsim/service_reference.py text eol=lf
+src/uavsim/service_replay.py text eol=lf
+src/uavsim/core/kinematics.py text eol=lf
+scripts/service_*.py text eol=lf

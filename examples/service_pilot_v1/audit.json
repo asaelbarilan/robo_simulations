@@ -1,0 +1,20 @@
+{
+  "models": 108,
+  "evaluations_checked": 4320,
+  "source_sha256_matches": true,
+  "checkpoints_finite": true,
+  "accounting": "passed",
+  "native_macro_reference": "12 task/population cases tested",
+  "deviation_native_validation": 216,
+  "regression_tests": 25,
+  "resume_mismatch_guard": "rejected as expected",
+  "python": "3.12.3 (tags/v3.12.3:f6650f9, Apr  9 2024, 14:05:25) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.2.6",
+  "Pillow": "11.0.0",
+  "source_files": {
+    "src/uavsim/service_game.py": "9ad462fcfcad14933cc719820ec51eb101093fe7a01c7f4355e9b4a37b08618c",
+    "src/uavsim/core/kinematics.py": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d",
+    "src/uavsim/service_reference.py": "85f55276d7857632d54f42847293810acd471a4cb6cd34f81c95915f5e42ff91",
+    "scripts/service_pilot.py": "8687137bb822330aed87da7983840f7ee8ba78977ec7bf43823b1cc13ca73442"
+  }
+}

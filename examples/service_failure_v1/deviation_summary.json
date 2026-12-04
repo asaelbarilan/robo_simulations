@@ -1,0 +1,86 @@
+[
+  {
+    "task": "public",
+    "alpha": 0,
+    "tests": 18,
+    "private_improvements": 5,
+    "team_harming_improvements": 4
+  },
+  {
+    "task": "public",
+    "alpha": 0.5,
+    "tests": 18,
+    "private_improvements": 15,
+    "team_harming_improvements": 4
+  },
+  {
+    "task": "public",
+    "alpha": 1,
+    "tests": 18,
+    "private_improvements": 17,
+    "team_harming_improvements": 4
+  },
+  {
+    "task": "private",
+    "alpha": 0,
+    "tests": 18,
+    "private_improvements": 3,
+    "team_harming_improvements": 1
+  },
+  {
+    "task": "private",
+    "alpha": 0.5,
+    "tests": 18,
+    "private_improvements": 6,
+    "team_harming_improvements": 4
+  },
+  {
+    "task": "private",
+    "alpha": 1,
+    "tests": 18,
+    "private_improvements": 13,
+    "team_harming_improvements": 4
+  },
+  {
+    "task": "neighbor",
+    "alpha": 0,
+    "tests": 18,
+    "private_improvements": 6,
+    "team_harming_improvements": 6
+  },
+  {
+    "task": "neighbor",
+    "alpha": 0.5,
+    "tests": 18,
+    "private_improvements": 18,
+    "team_harming_improvements": 18
+  },
+  {
+    "task": "neighbor",
+    "alpha": 1,
+    "tests": 18,
+    "private_improvements": 18,
+    "team_harming_improvements": 18
+  },
+  {
+    "task": "unnecessary",
+    "alpha": 0,
+    "tests": 18,
+    "private_improvements": 0,
+    "team_harming_improvements": 0
+  },
+  {
+    "task": "unnecessary",
+    "alpha": 0.5,
+    "tests": 18,
+    "private_improvements": 3,
+    "team_harming_improvements": 0
+  },
+  {
+    "task": "unnecessary",
+    "alpha": 1,
+    "tests": 18,
+    "private_improvements": 13,
+    "team_harming_improvements": 0
+  }
+]

@@ -1,0 +1,7999 @@
+{
+  "status": "complete",
+  "scope": "Material open-loop deviations, NOT full policy best response or Nash certificate",
+  "evaluation_seed": 910000,
+  "rows": [
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 0,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        -1.6,
+        14.399999999999999,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "own_gain": 11.2,
+      "team_change": -9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 1,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        4.8,
+        32.0,
+        -1.6,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": -3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 2,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        4.8,
+        27.2,
+        8.0,
+        -1.6,
+        14.4,
+        14.399999999999999
+      ],
+      "own_gain": 1.5999999999999996,
+      "team_change": -10.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 3,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.7999999999999996,
+        27.2,
+        6.4,
+        12.0,
+        -3.2,
+        27.2
+      ],
+      "own_gain": 1.5999999999999996,
+      "team_change": -7.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 4,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        16.0,
+        -1.6
+      ],
+      "own_gain": 1.5999999999999996,
+      "team_change": -14.399999999999999,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed71",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "9a4a6584913b82ef0eac3b83bd728fd128dbfaca058669a5f86f12f52e26c4c8",
+      "agent": 5,
+      "baseline_material": [
+        4.8,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        14.399999999999999
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -4.0,
+        27.2,
+        6.4,
+        10.4,
+        14.4,
+        16.0
+      ],
+      "own_gain": 1.6000000000000014,
+      "team_change": -7.199999999999989,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 0,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        -2.4000000000000004,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 1,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        15.2,
+        4.0,
+        -1.6,
+        9.600000000000001,
+        18.4,
+        10.4
+      ],
+      "own_gain": 2.4000000000000004,
+      "team_change": -18.400000000000013,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 2,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        15.2,
+        1.5999999999999996,
+        24.0,
+        -2.4000000000000004,
+        18.4,
+        10.4
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -7.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 3,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        8.0,
+        -2.4000000000000004,
+        18.4
+      ],
+      "own_gain": 2.3999999999999995,
+      "team_change": -10.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 4,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        24.0,
+        -1.6
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed72",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "014acdc4acbc581bf326e4a0bf1ba852d7e8359f29885f369e16bc490ac18d27",
+      "agent": 5,
+      "baseline_material": [
+        15.2,
+        1.5999999999999996,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        10.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -1.6,
+        5.6000000000000005,
+        23.2,
+        5.6000000000000005,
+        18.4,
+        12.0
+      ],
+      "own_gain": 1.5999999999999996,
+      "team_change": -11.20000000000001,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 0,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        -2.4000000000000004,
+        14.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "own_gain": 1.5999999999999996,
+      "team_change": -13.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 1,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        14.4,
+        12.0,
+        -3.2,
+        23.2,
+        5.6000000000000005,
+        18.4
+      ],
+      "own_gain": 7.199999999999999,
+      "team_change": -13.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 2,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        14.4,
+        4.800000000000001,
+        28.0,
+        -1.6,
+        13.6,
+        18.4
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 3,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        16.0,
+        -2.4000000000000004,
+        18.4
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -10.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 4,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        16.0,
+        -2.4000000000000004
+      ],
+      "own_gain": 2.4000000000000004,
+      "team_change": -18.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+      "agent": 5,
+      "baseline_material": [
+        14.4,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        18.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -1.6,
+        4.800000000000001,
+        22.4,
+        10.399999999999999,
+        13.6,
+        20.0
+      ],
+      "own_gain": 1.6000000000000014,
+      "team_change": -14.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 0,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "own_gain": 0.8,
+      "team_change": -7.199999999999999,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 1,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 2,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0
+      ],
+      "own_gain": 0.8,
+      "team_change": -7.199999999999999,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 3,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 4,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        0.0,
+        0.0
+      ],
+      "own_gain": 1.6,
+      "team_change": -10.4,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed71",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "89595ddab3894b8f409b8264e20b8dbbd64ee5f5a1a40905b25a19b1c0617b4b",
+      "agent": 5,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        -0.8,
+        8.0,
+        -1.6,
+        12.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 0,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 1,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 2,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 3,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain": 1.6,
+      "team_change": -10.4,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 4,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed72",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "2a16a86ccbb948c5cc6382fcb09753c5e53b0bc2edee79f4999094dc60013c30",
+      "agent": 5,
+      "baseline_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        12.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 0,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 1,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "own_gain": 1.6,
+      "team_change": -10.4,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 2,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 3,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        -1.6,
+        12.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain": 1.6,
+      "team_change": -14.4,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 4,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha0_seed73",
+      "task": "neighbor",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "b828d46152ce4b0918b5eb574ba3184e2d9a979afe94a8363d3c7f02e11eb32f",
+      "agent": 5,
+      "baseline_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        -1.6,
+        12.0,
+        -1.6,
+        16.0,
+        0.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 0,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        -1.6,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "own_gain": 7.199999999999999,
+      "team_change": -12.799999999999997,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 1,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        24.0,
+        -1.6,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -10.399999999999991,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 2,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        18.4,
+        16.0,
+        -2.4000000000000004,
+        17.6,
+        17.599999999999998
+      ],
+      "own_gain": 1.6000000000000014,
+      "team_change": -6.3999999999999915,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 3,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        12.0,
+        -2.4000000000000004,
+        17.599999999999998
+      ],
+      "own_gain": 6.3999999999999995,
+      "team_change": -13.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 4,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        13.6,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        24.0,
+        -4.0
+      ],
+      "own_gain": 6.399999999999999,
+      "team_change": -10.399999999999991,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed71",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "7a8d248c772e50ad6312a731ae83d925cdb3bc5f9ce365e790bc4c33f78368c3",
+      "agent": 5,
+      "baseline_material": [
+        8.8,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        17.599999999999998
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -3.2,
+        18.4,
+        14.399999999999999,
+        5.6000000000000005,
+        17.6,
+        24.0
+      ],
+      "own_gain": 6.400000000000002,
+      "team_change": -5.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 0,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        24.0,
+        -2.4000000000000004,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 1,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        23.2,
+        4.0,
+        -1.6,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "own_gain": 2.4000000000000004,
+      "team_change": -17.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 2,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        23.2,
+        1.5999999999999996,
+        24.0,
+        -1.6,
+        14.399999999999999,
+        5.6
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 3,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        16.0,
+        -2.4000000000000004,
+        13.600000000000001
+      ],
+      "own_gain": 5.6,
+      "team_change": -3.1999999999999886,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 4,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        16.0,
+        -2.4000000000000004
+      ],
+      "own_gain": 1.6000000000000014,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed72",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "7592d2593aa47359ae83a504b61005de0475448ee91971847c2c561d4067991d",
+      "agent": 5,
+      "baseline_material": [
+        23.2,
+        1.5999999999999996,
+        18.4,
+        10.4,
+        14.399999999999999,
+        5.6
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -1.6,
+        5.6000000000000005,
+        18.4,
+        10.4,
+        14.399999999999999,
+        12.0
+      ],
+      "own_gain": 6.4,
+      "team_change": -14.399999999999999,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 0,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        28.0,
+        -2.4000000000000004,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 1,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        16.0,
+        -2.4000000000000004,
+        9.599999999999998,
+        23.2,
+        4.800000000000001
+      ],
+      "own_gain": 6.4,
+      "team_change": -11.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 2,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        9.6,
+        24.0,
+        -3.2,
+        23.2,
+        4.800000000000001
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": -4.0,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 3,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        9.6,
+        19.2,
+        8.0,
+        -0.8,
+        4.800000000000001
+      ],
+      "own_gain": 2.3999999999999995,
+      "team_change": -21.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 4,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        24.0,
+        -4.0
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -7.999999999999986,
+      "native_validation": true
+    },
+    {
+      "model": "neighbor_n6_alpha1_seed73",
+      "task": "neighbor",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "2616a0e48eadc46761b2fae5cd4c15513eb0abb2d6c22cebd4a8dc7269b9b9bc",
+      "agent": 5,
+      "baseline_material": [
+        22.4,
+        9.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        4.800000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -2.4000000000000004,
+        13.6,
+        19.2,
+        5.6000000000000005,
+        23.2,
+        8.0
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": -17.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        8.8,
+        12.8,
+        12.8,
+        8.0,
+        12.8
+      ],
+      "own_gain": 6.4,
+      "team_change": -7.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed71",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "5d10228adc9ee40c3a045e59bc57778005cf969d59c049e0e301921ff311baeb",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        6.4,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 0,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.0,
+        8.0,
+        12.8,
+        9.600000000000001,
+        8.8
+      ],
+      "own_gain": 4.0,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 1,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 2,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 3,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 4,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        6.4
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed72",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "3cd0e32e7fdca343854c996ad44c01108da7bb1becc46fec6d6e87885fb9bcb3",
+      "agent": 5,
+      "baseline_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        8.8,
+        12.8,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": -5.6000000000000085,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        8.0,
+        8.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 7.2,
+      "team_change": -3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0.5_seed73",
+      "task": "private",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "9a33ac5075e1c9059d2dad51b2f91eba659cb1b10e0fd729c3b822fb56238d59",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        9.600000000000001,
+        5.6000000000000005,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 4.0,
+      "team_change": 4.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed71",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "4691c26a89abd2e485ffc6d7ee0beef2f368cb9992e635cf686caf61d5fd07f8",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        8.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed72",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "6d1aa227e707659a7958ab917dabe317a525fb417855d8820b9e7bb65f9119bc",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        8.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.8,
+        8.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 4.0,
+      "team_change": -4.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 3.1999999999999886,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha0_seed73",
+      "task": "private",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "3245ed89869c112776ce3a448df0042c35503b5a54754e336d552011b142c959",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 0,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 1,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "own_gain": 4.0,
+      "team_change": 3.999999999999993,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 2,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 3,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        8.8,
+        12.8,
+        12.8,
+        8.8,
+        9.600000000000001
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": -1.6000000000000085,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 4,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        12.8,
+        9.600000000000001
+      ],
+      "own_gain": 4.0,
+      "team_change": 3.999999999999993,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed71",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "be5b99c2cea31a26728e6f8620432b00d06fcbeecee92ef8485a2400891a9fb9",
+      "agent": 5,
+      "baseline_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        8.8,
+        12.8,
+        9.600000000000001,
+        8.0,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 2.3999999999999986,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 0,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        9.600000000000001,
+        8.8,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 2.3999999999999986,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 1,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        12.8,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 3.1999999999999957,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 2,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        8.8,
+        9.600000000000001,
+        12.8,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 2.3999999999999986,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 3,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        12.8,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "own_gain": 6.4,
+      "team_change": 6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 4,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        12.8,
+        9.600000000000001
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 3.1999999999999957,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed72",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "afe473356441b8cd03a4ef992d9d9f50a6508c37a09698e86773368fbffdcae3",
+      "agent": 5,
+      "baseline_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        9.600000000000001
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        9.600000000000001,
+        9.600000000000001,
+        6.4,
+        9.600000000000001,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": 3.200000000000003,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 0,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        8.0
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": -1.5999999999999943,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 1,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 2,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 3,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        12.8,
+        8.0,
+        12.8,
+        4.0,
+        12.8
+      ],
+      "own_gain": 3.1999999999999993,
+      "team_change": -6.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 4,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        5.6,
+        8.0,
+        12.8,
+        9.600000000000001,
+        12.8,
+        12.8
+      ],
+      "own_gain": 4.0,
+      "team_change": -4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "private_n6_alpha1_seed73",
+      "task": "private",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c96422a86d24f3c2bd6878ab73d54cf8b59564ec8567566c8fddb2b91511a996",
+      "agent": 5,
+      "baseline_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "best_open_loop_plan": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "deviation_material": [
+        9.600000000000001,
+        12.8,
+        12.8,
+        9.600000000000001,
+        8.8,
+        12.8
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 0,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        28.0,
+        23.2,
+        23.2,
+        23.2,
+        23.2,
+        4.800000000000001
+      ],
+      "own_gain": 20.0,
+      "team_change": -13.59999999999998,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 1,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        32.0,
+        27.2,
+        18.4,
+        22.4,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 5.600000000000023,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 2,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        22.4,
+        32.0,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 3,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        12.8,
+        27.2,
+        27.2,
+        32.0,
+        18.4,
+        18.4
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": -3.1999999999999886,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 4,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        4.0,
+        32.0,
+        27.2,
+        18.4,
+        32.0,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 1.5999999999999943,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed71",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "537562000996fa93056b8195ca7bc1d8902039c795281be5962c9d72bdeab410",
+      "agent": 5,
+      "baseline_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        8.0,
+        22.4,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 0,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        32.0,
+        8.799999999999999,
+        27.2,
+        27.2
+      ],
+      "own_gain": 12.8,
+      "team_change": 18.400000000000006,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 1,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        19.2,
+        28.0,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 2,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 3,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        19.2,
+        14.399999999999999,
+        24.0,
+        24.0,
+        14.399999999999999,
+        15.2
+      ],
+      "own_gain": 14.400000000000002,
+      "team_change": -19.999999999999986,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 4,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        28.0,
+        28.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed72",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "11c156f89d45c39df9acb74444907739822793d9e378a79e530268aee66fffd0",
+      "agent": 5,
+      "baseline_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        19.2,
+        23.2,
+        28.0,
+        9.599999999999998,
+        23.2,
+        28.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 0,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        28.0,
+        8.8,
+        23.2,
+        18.4,
+        18.4,
+        23.2
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -19.199999999999974,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 1,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        22.4,
+        17.6,
+        27.2,
+        18.4
+      ],
+      "own_gain": 19.2,
+      "team_change": 5.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 2,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        17.6,
+        32.0,
+        18.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 0.8000000000000114,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 3,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        17.6,
+        17.599999999999998,
+        32.0,
+        22.4,
+        22.4
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 4,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        12.8,
+        27.2,
+        17.6,
+        32.0,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0.5_seed73",
+      "task": "public",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "c4828f215e8e818724ae882bde3b487c5d13befb0e3b420e77498e7a5936ab99",
+      "agent": 5,
+      "baseline_material": [
+        27.2,
+        12.8,
+        27.2,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        13.6,
+        22.4,
+        22.4,
+        22.4,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 0.8000000000000114,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 0,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain": 0.8,
+      "team_change": -39.2,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 1,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 2,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 3,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 4,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed71",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "f27bd58fe895742b1c1dbac7d5762c9f1d7ada41d30534b3d2a55e9d89482d9c",
+      "agent": 5,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 0,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "own_gain": 0.8,
+      "team_change": -39.2,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 1,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 2,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 3,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 4,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed72",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "a82a0aff9c39df06b6a04a83a59a7020c9eec9532cebe75e2563079a113155d7",
+      "agent": 5,
+      "baseline_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        -0.8,
+        8.0,
+        8.0,
+        8.0,
+        8.0,
+        8.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 0,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 1,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        16.0,
+        16.0,
+        7.2,
+        16.0,
+        7.2
+      ],
+      "own_gain": 5.6,
+      "team_change": -38.39999999999999,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 2,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 3,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        24.0,
+        6.4,
+        24.0,
+        24.0,
+        24.0,
+        15.2
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 0.8000000000000114,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 4,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha0_seed73",
+      "task": "public",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "c555e34d777f30272638e657cfac438194c25ef1d3c4cb3e50bdfc404e0d74b3",
+      "agent": 5,
+      "baseline_material": [
+        24.0,
+        10.4,
+        24.0,
+        19.2,
+        24.0,
+        15.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        16.0,
+        2.4000000000000004,
+        16.0,
+        11.2,
+        16.0,
+        16.0
+      ],
+      "own_gain": 0.8000000000000007,
+      "team_change": -39.2,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 0,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        28.0,
+        13.599999999999998,
+        13.600000000000001,
+        23.2,
+        23.2,
+        13.6
+      ],
+      "own_gain": 24.8,
+      "team_change": -9.600000000000009,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 1,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 2,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        3.1999999999999993,
+        32.0,
+        32.0,
+        17.599999999999998,
+        22.4,
+        32.0
+      ],
+      "own_gain": 14.399999999999999,
+      "team_change": 14.399999999999991,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 3,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        3.1999999999999993,
+        27.2,
+        17.6,
+        32.0,
+        17.599999999999998,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 4.799999999999997,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 4,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        3.1999999999999993,
+        32.0,
+        22.4,
+        17.599999999999998,
+        32.0,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 14.399999999999991,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed71",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "878233273583fcfbe602acc8429f840d247bb49c12344122aa91831d1336ebe8",
+      "agent": 5,
+      "baseline_material": [
+        3.1999999999999993,
+        32.0,
+        17.6,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        3.1999999999999993,
+        27.2,
+        17.6,
+        22.4,
+        17.599999999999998,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": -4.799999999999997,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 0,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        17.599999999999998,
+        27.2,
+        27.2,
+        8.0,
+        27.2
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 1,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        17.599999999999998,
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 2,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        22.4,
+        32.0,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 3,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        17.6,
+        27.2,
+        32.0,
+        17.599999999999998,
+        22.4
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 4,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        4.000000000000001,
+        27.2,
+        27.2,
+        32.0,
+        22.4
+      ],
+      "own_gain": 14.400000000000002,
+      "team_change": 0.8000000000000114,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed72",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "db5d25e7a358af56390d5c837c3f2a888f67404567bbf7aba4c56c41257d5ec1",
+      "agent": 5,
+      "baseline_material": [
+        27.2,
+        22.4,
+        27.2,
+        22.4,
+        17.599999999999998,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        17.599999999999998,
+        27.2,
+        27.2,
+        8.0,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 0,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        28.0,
+        18.4,
+        8.8,
+        18.4,
+        13.6,
+        4.800000000000001
+      ],
+      "own_gain": 5.600000000000001,
+      "team_change": -24.000000000000014,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 1,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 2,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        22.4,
+        32.0,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "own_gain": 14.399999999999999,
+      "team_change": 14.399999999999977,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 3,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        22.4,
+        17.6,
+        32.0,
+        17.6,
+        13.600000000000001
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 4,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        22.4,
+        12.799999999999999,
+        22.4,
+        32.0,
+        13.600000000000001
+      ],
+      "own_gain": 14.399999999999999,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "public_n6_alpha1_seed73",
+      "task": "public",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "4a5df87cf004494d6151ba628fa03bf4e994d8a3a57cdd7f2bdec720c937d5a0",
+      "agent": 5,
+      "baseline_material": [
+        22.4,
+        22.4,
+        17.6,
+        22.4,
+        17.6,
+        13.600000000000001
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        17.6,
+        8.0,
+        17.6,
+        17.6,
+        32.0
+      ],
+      "own_gain": 18.4,
+      "team_change": -0.8000000000000114,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 0,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 1,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 2,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 3,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 4,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed71",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 71,
+      "checkpoint_sha256": "ea190f0573f555f31f9ec9781867ae10f305457f8a0c3c078ce2a8be2bbd13b7",
+      "agent": 5,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed72",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 72,
+      "checkpoint_sha256": "12f2994b68a8abc5a0612899801516844ac1d79eb28cd0e7c91105be47ce550f",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0.5_seed73",
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "checkpoint_sha256": "73ed3c27de88485a4d0b391fb341bd067771943aa87a35efa0eff515d62ba6f8",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        22.4,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed71",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "11ecd6b534c7ebf03d0a309b681ff618b9cc1994b9a0102f24fd9c146b45b3b6",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed72",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "b0d6c1a64e2137c5c6578bcb96adfbf01a8d187ef5a2050d72122e92727e0b5e",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha0_seed73",
+      "task": "unnecessary",
+      "alpha": 0.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "ba95d5b9d06e765cc70b897a4135019d14be3acc18bb4ca19f6604733806d507",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 0,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.600000000000023,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 1,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 2,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        32.0,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 3,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        27.2,
+        32.0,
+        22.4,
+        22.4
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 4,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        32.0,
+        22.4
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.600000000000023,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed71",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 71,
+      "checkpoint_sha256": "9f411df3b7796ae9d6d897d1673eb5a3c5936c5dcb28ec467e4d01425fac08a1",
+      "agent": 5,
+      "baseline_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        22.4
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        22.4,
+        32.0,
+        27.2,
+        27.2,
+        22.4,
+        32.0
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 0,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 1,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 2,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 3,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        32.0,
+        27.2,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 4,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        32.0,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed72",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 72,
+      "checkpoint_sha256": "190416d68db64e8933b12fb16ed9884523fe391b3c8c3a30f49cffb14c0a85d9",
+      "agent": 5,
+      "baseline_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        27.2,
+        32.0,
+        32.0,
+        27.2,
+        27.2,
+        32.0
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 0,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 0.0,
+      "team_change": 0.0,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 1,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.600000000000023,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 2,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        32.0,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.600000000000023,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 3,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        22.4,
+        32.0,
+        22.4,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 4,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        32.0,
+        27.2
+      ],
+      "own_gain": 9.600000000000001,
+      "team_change": 9.599999999999994,
+      "native_validation": true
+    },
+    {
+      "model": "unnecessary_n6_alpha1_seed73",
+      "task": "unnecessary",
+      "alpha": 1.0,
+      "training_seed": 73,
+      "checkpoint_sha256": "425393adbcea96ddc2e36e1838d8819748cf464348e1e3d2de621cc8a77e829c",
+      "agent": 5,
+      "baseline_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        27.2
+      ],
+      "best_open_loop_plan": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "deviation_material": [
+        32.0,
+        22.4,
+        22.4,
+        22.4,
+        22.4,
+        32.0
+      ],
+      "own_gain": 4.800000000000001,
+      "team_change": 4.800000000000011,
+      "native_validation": true
+    }
+  ]
+}

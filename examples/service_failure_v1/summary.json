@@ -1,0 +1,460 @@
+{
+  "status": "complete",
+  "checkpoint_count": 36,
+  "evaluation_seeds": [
+    920000,
+    920001,
+    920002,
+    920003,
+    920004,
+    920005,
+    920006,
+    920007,
+    920008,
+    920009,
+    920010,
+    920011,
+    920012,
+    920013,
+    920014,
+    920015,
+    920016,
+    920017,
+    920018,
+    920019
+  ],
+  "groups": [
+    {
+      "task": "public",
+      "alpha": 0,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 65.06666666666668,
+      "seed_means": [
+        39.20000000000001,
+        39.20000000000001,
+        116.80000000000003
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 0,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 45.333333333333336,
+      "seed_means": [
+        39.20000000000001,
+        0.0,
+        96.79999999999998
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 0,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 44.0,
+      "seed_means": [
+        35.20000000000001,
+        31.200000000000006,
+        65.59999999999998
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 0.5,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 136.5333333333333,
+      "seed_means": [
+        139.19999999999996,
+        131.19999999999996,
+        139.19999999999996
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 0.5,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 115.46666666666668,
+      "seed_means": [
+        120.80000000000003,
+        125.6,
+        100.0
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 0.5,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 114.13333333333333,
+      "seed_means": [
+        115.19999999999997,
+        111.2,
+        116.0
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 1,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 126.66666666666667,
+      "seed_means": [
+        124.80000000000003,
+        139.19999999999996,
+        116.0
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 1,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 97.59999999999998,
+      "seed_means": [
+        105.59999999999998,
+        115.19999999999997,
+        72.0
+      ]
+    },
+    {
+      "task": "public",
+      "alpha": 1,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 99.2,
+      "seed_means": [
+        96.0,
+        115.19999999999997,
+        86.4
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 73.06666666666665,
+      "seed_means": [
+        72.79999999999998,
+        72.79999999999998,
+        73.6
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 64.80000000000001,
+      "seed_means": [
+        67.20000000000002,
+        63.20000000000001,
+        64.0
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 64.53333333333335,
+      "seed_means": [
+        67.20000000000002,
+        62.40000000000001,
+        64.0
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0.5,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 67.73333333333335,
+      "seed_means": [
+        70.40000000000002,
+        66.40000000000002,
+        66.40000000000002
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0.5,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 61.86666666666667,
+      "seed_means": [
+        64.0,
+        60.8,
+        60.79999999999999
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 0.5,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 60.53333333333334,
+      "seed_means": [
+        64.00000000000001,
+        56.8,
+        60.8
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 1,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 61.066666666666684,
+      "seed_means": [
+        62.40000000000002,
+        54.40000000000001,
+        66.40000000000002
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 1,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 52.53333333333333,
+      "seed_means": [
+        52.8,
+        48.00000000000001,
+        56.79999999999999
+      ]
+    },
+    {
+      "task": "private",
+      "alpha": 1,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 52.26666666666667,
+      "seed_means": [
+        56.000000000000014,
+        44.00000000000001,
+        56.8
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 20.000000000000004,
+      "seed_means": [
+        24.800000000000004,
+        10.400000000000002,
+        24.800000000000004
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 20.000000000000004,
+      "seed_means": [
+        24.800000000000004,
+        10.400000000000002,
+        24.800000000000004
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 17.33333333333334,
+      "seed_means": [
+        16.800000000000004,
+        10.400000000000002,
+        24.800000000000004
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0.5,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 78.66666666666667,
+      "seed_means": [
+        77.59999999999998,
+        74.40000000000002,
+        84.0
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0.5,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 60.0,
+      "seed_means": [
+        59.2,
+        59.2,
+        61.59999999999999
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 0.5,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 57.06666666666667,
+      "seed_means": [
+        62.40000000000001,
+        55.20000000000001,
+        53.6
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 1,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 80.26666666666667,
+      "seed_means": [
+        82.4,
+        73.59999999999998,
+        84.79999999999998
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 1,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 56.53333333333333,
+      "seed_means": [
+        60.79999999999999,
+        50.39999999999999,
+        58.4
+      ]
+    },
+    {
+      "task": "neighbor",
+      "alpha": 1,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 60.80000000000001,
+      "seed_means": [
+        60.79999999999999,
+        51.20000000000001,
+        70.40000000000002
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 192.0,
+      "seed_means": [
+        192.0,
+        192.0,
+        192.0
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 168.0,
+      "seed_means": [
+        168.0,
+        168.0,
+        168.0
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 168.0,
+      "seed_means": [
+        168.0,
+        168.0,
+        168.0
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 185.6,
+      "seed_means": [
+        187.19999999999996,
+        187.19999999999996,
+        182.40000000000003
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 163.2,
+      "seed_means": [
+        168.0,
+        163.19999999999996,
+        158.40000000000003
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 0.5,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 161.6,
+      "seed_means": [
+        163.19999999999996,
+        163.19999999999996,
+        158.40000000000003
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 1,
+      "condition": "no_loss",
+      "training_replications": 3,
+      "mean": 159.99999999999997,
+      "seed_means": [
+        153.59999999999997,
+        177.59999999999997,
+        148.8
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 1,
+      "condition": "loss_0",
+      "training_replications": 3,
+      "mean": 139.20000000000002,
+      "seed_means": [
+        134.40000000000003,
+        158.40000000000003,
+        124.80000000000003
+      ]
+    },
+    {
+      "task": "unnecessary",
+      "alpha": 1,
+      "condition": "loss_5",
+      "training_replications": 3,
+      "mean": 139.2,
+      "seed_means": [
+        139.19999999999996,
+        153.59999999999997,
+        124.80000000000003
+      ]
+    }
+  ]
+}

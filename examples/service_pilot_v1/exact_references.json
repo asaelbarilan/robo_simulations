@@ -1,0 +1,4778 @@
+{
+  "neighbor_n3": {
+    "optimal_macro_return": 53.60000000000001,
+    "native_rollout": {
+      "material": [
+        17.6,
+        22.4,
+        13.6
+      ],
+      "team_return": 53.6,
+      "jobs": 15,
+      "services": 8,
+      "distance": [
+        57.583030322902104,
+        47.90632985700107,
+        58.82172290080853
+      ],
+      "survivors": 3,
+      "config": {
+        "agents": 3,
+        "task": "neighbor",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          false
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          0.0
+        ],
+        "power": [
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "neighbor_n6": {
+    "optimal_macro_return": 107.20000000000002,
+    "native_rollout": {
+      "material": [
+        17.6,
+        22.4,
+        13.6,
+        17.6,
+        22.4,
+        13.6
+      ],
+      "team_return": 107.19999999999999,
+      "jobs": 30,
+      "services": 16,
+      "distance": [
+        57.583030322902104,
+        47.90632985700107,
+        58.82172290080853,
+        57.55135339038854,
+        48.55723825876444,
+        58.99532528578343
+      ],
+      "survivors": 6,
+      "config": {
+        "agents": 6,
+        "task": "neighbor",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          0.0,
+          -0.8,
+          4.0,
+          0.0
+        ],
+        "power": [
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "neighbor_n10": {
+    "optimal_macro_return": 173.60000000000002,
+    "native_rollout": {
+      "material": [
+        17.6,
+        17.6,
+        17.599999999999998,
+        13.6,
+        17.6,
+        22.4,
+        13.6,
+        17.6,
+        22.4,
+        13.6
+      ],
+      "team_return": 173.60000000000002,
+      "jobs": 49,
+      "services": 28,
+      "distance": [
+        57.583030322902104,
+        57.68402645595245,
+        58.82172284757646,
+        69.15717385196862,
+        57.03605761631522,
+        48.4363625868217,
+        58.885485522453685,
+        57.4945821564594,
+        47.76960453961628,
+        58.77500951589355
+      ],
+      "survivors": 10,
+      "config": {
+        "agents": 10,
+        "task": "neighbor",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          4.0,
+          0.0,
+          -0.8,
+          4.0,
+          0.0,
+          -0.8,
+          4.0,
+          0.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          0,
+          0,
+          2,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "service": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true,
+          false
+        ],
+        "produced": [
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false,
+          true
+        ],
+        "material": [
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0
+        ],
+        "power": [
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          false,
+          false,
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          1,
+          0,
+          2,
+          2,
+          1,
+          0,
+          2,
+          1
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "service": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "produced": [
+          true,
+          true,
+          false,
+          true,
+          true,
+          true,
+          false,
+          true,
+          true,
+          false
+        ],
+        "material": [
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          -0.8,
+          4.0,
+          4.0,
+          -0.8
+        ],
+        "power": [
+          2,
+          1,
+          0,
+          2,
+          1,
+          1,
+          0,
+          2,
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  "private_n3": {
+    "optimal_macro_return": 38.400000000000006,
+    "native_rollout": {
+      "material": [
+        12.8,
+        12.8,
+        12.8
+      ],
+      "team_return": 38.400000000000006,
+      "jobs": 12,
+      "services": 12,
+      "distance": [
+        78.70095556097068,
+        78.80195172075678,
+        78.44645553419923
+      ],
+      "survivors": 3,
+      "config": {
+        "agents": 3,
+        "task": "private",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "private_n6": {
+    "optimal_macro_return": 76.80000000000001,
+    "native_rollout": {
+      "material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "team_return": 76.8,
+      "jobs": 24,
+      "services": 24,
+      "distance": [
+        78.70095556097068,
+        78.80195172075678,
+        78.44645553419923,
+        78.66927862845712,
+        78.1539828543838,
+        78.27389680391194
+      ],
+      "survivors": 6,
+      "config": {
+        "agents": 6,
+        "task": "private",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "private_n10": {
+    "optimal_macro_return": 128.0,
+    "native_rollout": {
+      "material": [
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8,
+        12.8
+      ],
+      "team_return": 128.0,
+      "jobs": 40,
+      "services": 40,
+      "distance": [
+        78.70095556097068,
+        78.80195172075678,
+        78.44645553419923,
+        78.66927862845712,
+        78.1539828543838,
+        78.27389680391194,
+        78.38300917247587,
+        78.61250739452798,
+        78.93849076786815,
+        78.4929812290926
+      ],
+      "survivors": 10,
+      "config": {
+        "agents": 10,
+        "task": "private",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "service": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "produced": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "material": [
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8,
+          -0.8
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "public_n3": {
+    "optimal_macro_return": 60.800000000000004,
+    "native_rollout": {
+      "material": [
+        -3.2,
+        32.0,
+        32.0
+      ],
+      "team_return": 60.8,
+      "jobs": 16,
+      "services": 4,
+      "distance": [
+        78.70095556097068,
+        5.670479060039412,
+        6.026909404844792
+      ],
+      "survivors": 3,
+      "config": {
+        "agents": 3,
+        "task": "public",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "public_n6": {
+    "optimal_macro_return": 156.8,
+    "native_rollout": {
+      "material": [
+        -3.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "team_return": 156.8,
+      "jobs": 40,
+      "services": 4,
+      "distance": [
+        78.70095556097068,
+        5.670479060039412,
+        6.026909404844792,
+        5.803397736918651,
+        6.321387461802788,
+        6.20051178986005
+      ],
+      "survivors": 6,
+      "config": {
+        "agents": 6,
+        "task": "public",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "public_n10": {
+    "optimal_macro_return": 284.8,
+    "native_rollout": {
+      "material": [
+        -3.2,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "team_return": 284.8,
+      "jobs": 72,
+      "services": 4,
+      "distance": [
+        78.70095556097068,
+        5.670479060039412,
+        6.026909404844792,
+        5.803397736918651,
+        6.321387461802788,
+        6.20051178986005,
+        6.090672026504773,
+        5.860302604933846,
+        5.5337537426546355,
+        5.980196019918965
+      ],
+      "survivors": 10,
+      "config": {
+        "agents": 10,
+        "task": "public",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          -0.8,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          0.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "unnecessary_n3": {
+    "optimal_macro_return": 96.0,
+    "native_rollout": {
+      "material": [
+        32.0,
+        32.0,
+        32.0
+      ],
+      "team_return": 96.0,
+      "jobs": 24,
+      "services": 0,
+      "distance": [
+        5.771654633618304,
+        5.670479060039412,
+        6.026909404844792
+      ],
+      "survivors": 3,
+      "config": {
+        "agents": 3,
+        "task": "unnecessary",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "unnecessary_n6": {
+    "optimal_macro_return": 192.0,
+    "native_rollout": {
+      "material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "team_return": 192.0,
+      "jobs": 48,
+      "services": 0,
+      "distance": [
+        5.771654633618304,
+        5.670479060039412,
+        6.026909404844792,
+        5.803397736918651,
+        6.321387461802788,
+        6.20051178986005
+      ],
+      "survivors": 6,
+      "config": {
+        "agents": 6,
+        "task": "unnecessary",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  "unnecessary_n10": {
+    "optimal_macro_return": 320.0,
+    "native_rollout": {
+      "material": [
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0,
+        32.0
+      ],
+      "team_return": 320.0,
+      "jobs": 80,
+      "services": 0,
+      "distance": [
+        5.771654633618304,
+        5.670479060039412,
+        6.026909404844792,
+        5.803397736918651,
+        6.321387461802788,
+        6.20051178986005,
+        6.090672026504773,
+        5.860302604933846,
+        5.5337537426546355,
+        5.980196019918965
+      ],
+      "survivors": 10,
+      "config": {
+        "agents": 10,
+        "task": "unnecessary",
+        "rounds": 8,
+        "seconds_per_round": 12.0,
+        "dt": 0.5,
+        "service_cost": 0.8,
+        "job_value": 4.0,
+        "service_enabled": true,
+        "loss_round": -1,
+        "loss_agent": 0
+      },
+      "seed": 910000
+    },
+    "actions": [
+      {
+        "round": 0,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 1,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 2,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 3,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 4,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 5,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 6,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "round": 7,
+        "actions": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "service": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "produced": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "material": [
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0,
+          4.0
+        ],
+        "power": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    ]
+  }
+}

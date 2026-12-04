@@ -1,0 +1,3095 @@
+{
+  "checkpoint_sha256": "d7084069afbc7c0cc56bc41a649b5390f51bcf399766036fd680d6409eef443e",
+  "rows": [
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "condition": "no_loss",
+      "mean": 84.0,
+      "runs": [
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.074652054937346,
+            68.29406052406354,
+            36.65395516826251,
+            48.25116998311931,
+            58.907584325480705,
+            48.43905368459013
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920000,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.485789133524648,
+            67.84100229293111,
+            35.999366993446884,
+            48.456935110524086,
+            59.05653443133395,
+            48.427389650095044
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920001,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.63373492494656,
+            68.15843832984842,
+            36.137349707895666,
+            47.92782051262283,
+            58.9266173950241,
+            48.420219877423264
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920002,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.44007687507002,
+            67.51344192866836,
+            36.260512854531186,
+            48.33483685401123,
+            58.35811191473177,
+            48.20022778965862
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920003,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.82272448575864,
+            67.61368356501839,
+            36.058716272460885,
+            47.83890631356171,
+            58.61328914668619,
+            48.04717057153452
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920004,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.60384417508118,
+            68.24068382829866,
+            35.94539131718692,
+            48.1160939381473,
+            58.91233084647347,
+            48.249071166451586
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920005,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.0598953470043,
+            68.13320469903535,
+            36.65750132971502,
+            48.58462699918961,
+            58.3983459207146,
+            48.41346989523714
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920006,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.818146946181017,
+            67.60420359721269,
+            36.59685270491761,
+            48.408985064837495,
+            58.702172559226874,
+            48.2879888050333
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920007,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.74702743390945,
+            68.28976737583696,
+            35.9727642686652,
+            48.64371997829144,
+            58.492977684808544,
+            48.50815144449378
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920008,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.612318615591718,
+            68.24831281829644,
+            35.84816580711106,
+            48.391872776970104,
+            58.927147123676356,
+            48.566835240261746
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920009,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.45086604262893,
+            67.78051235722786,
+            36.30983132195476,
+            48.26019142522803,
+            58.6642843560635,
+            48.24419896837805
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920010,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.130855658449164,
+            67.54655134241054,
+            36.091527832670124,
+            48.284640423604,
+            58.57958386168064,
+            48.453017071637305
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920011,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.611928131257585,
+            67.88512060904718,
+            36.305232983189555,
+            48.189173182174756,
+            59.089299259007056,
+            47.979873832581674
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920012,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.199335925759158,
+            67.92981991414617,
+            36.320364044365036,
+            47.78755536050902,
+            58.49600220059239,
+            48.28379944795639
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920013,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.653463288901207,
+            67.94041409032553,
+            35.924356572721535,
+            47.805423003630764,
+            58.85503364655866,
+            48.58276465177046
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920014,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.16586391880368,
+            68.26542851948204,
+            36.399279861502734,
+            48.19809806696857,
+            58.735087987455294,
+            48.14304493745724
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920015,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.721359997105786,
+            67.7927380713615,
+            36.33979699259409,
+            48.68878545812382,
+            59.180364866370475,
+            48.08760036551568
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920016,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            27.08622359001182,
+            68.2979255820828,
+            36.542851696513154,
+            47.81212000926092,
+            59.13769453720814,
+            48.72070904575648
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920017,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.74064852550832,
+            68.14964221397952,
+            35.89904940185261,
+            48.413017976092064,
+            58.55867875572189,
+            48.11094001710319
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920018,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            14.4,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 84.0,
+          "jobs": 24,
+          "services": 15,
+          "distance": [
+            26.952342412061718,
+            67.75983241198512,
+            36.08506503195764,
+            48.14558549870209,
+            58.575356015654954,
+            47.83127214949595
+          ],
+          "survivors": 6,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": -1,
+            "loss_agent": 0
+          },
+          "seed": 920019,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            4,
+            2,
+            6,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "condition": "loss_0",
+      "mean": 61.59999999999999,
+      "runs": [
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.51568930222653,
+            47.17613517905346,
+            36.65395516826251,
+            48.25116998311931,
+            58.907584325480705,
+            48.43905368459013
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920000,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.926826380813832,
+            46.72307694792103,
+            35.999366993446884,
+            48.456935110524086,
+            59.05653443133395,
+            48.427389650095044
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920001,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.074772172235747,
+            47.040512984838344,
+            36.137349707895666,
+            47.92782051262283,
+            58.9266173950241,
+            48.420219877423264
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920002,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.881114122359207,
+            46.39551658365829,
+            36.260512854531186,
+            48.33483685401123,
+            58.35811191473177,
+            48.20022778965862
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920003,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.26376173304783,
+            46.49575822000832,
+            36.058716272460885,
+            47.83890631356171,
+            58.61328914668619,
+            48.04717057153452
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920004,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            17.044881422370363,
+            47.122758483288585,
+            35.94539131718692,
+            48.1160939381473,
+            58.91233084647347,
+            48.249071166451586
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920005,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.500932594293488,
+            47.015279354025274,
+            36.65750132971502,
+            48.58462699918961,
+            58.3983459207146,
+            48.41346989523714
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920006,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.259184193470205,
+            46.48627825220262,
+            36.59685270491761,
+            48.408985064837495,
+            58.702172559226874,
+            48.2879888050333
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920007,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.18806468119864,
+            47.17184203082688,
+            35.9727642686652,
+            48.64371997829144,
+            58.492977684808544,
+            48.50815144449378
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920008,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            17.053355862880906,
+            47.13038747328636,
+            35.84816580711106,
+            48.391872776970104,
+            58.927147123676356,
+            48.566835240261746
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920009,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.891903289918115,
+            46.662587012217784,
+            36.30983132195476,
+            48.26019142522803,
+            58.6642843560635,
+            48.24419896837805
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920010,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.57189290573835,
+            46.42862599740047,
+            36.091527832670124,
+            48.284640423604,
+            58.57958386168064,
+            48.453017071637305
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920011,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            17.052965378546773,
+            46.7671952640371,
+            36.305232983189555,
+            48.189173182174756,
+            59.089299259007056,
+            47.979873832581674
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920012,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.640373173048342,
+            46.81189456913609,
+            36.320364044365036,
+            47.78755536050902,
+            58.49600220059239,
+            48.28379944795639
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920013,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.094500536190395,
+            46.82248874531546,
+            35.924356572721535,
+            47.805423003630764,
+            58.85503364655866,
+            48.58276465177046
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920014,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.606901166092864,
+            47.147503174471964,
+            36.399279861502734,
+            48.19809806696857,
+            58.735087987455294,
+            48.14304493745724
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920015,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.16239724439497,
+            46.674812726351426,
+            36.33979699259409,
+            48.68878545812382,
+            59.180364866370475,
+            48.08760036551568
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920016,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.527260837301004,
+            47.18000023707272,
+            36.542851696513154,
+            47.81212000926092,
+            59.13769453720814,
+            48.72070904575648
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920017,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.181685772797504,
+            47.03171686896945,
+            35.89904940185261,
+            48.413017976092064,
+            58.55867875572189,
+            48.11094001710319
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920018,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "material": [
+            -0.8,
+            5.6000000000000005,
+            14.4,
+            10.399999999999999,
+            13.6,
+            18.4
+          ],
+          "team_return": 61.6,
+          "jobs": 18,
+          "services": 13,
+          "distance": [
+            16.393379659350902,
+            46.64190706697504,
+            36.08506503195764,
+            48.14558549870209,
+            58.575356015654954,
+            47.83127214949595
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 0
+          },
+          "seed": 920019,
+          "services_by_agent": [
+            1,
+            3,
+            2,
+            2,
+            3,
+            2
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            4,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "model": "neighbor_n6_alpha0.5_seed73",
+      "task": "neighbor",
+      "alpha": 0.5,
+      "training_seed": 73,
+      "condition": "loss_5",
+      "mean": 53.6,
+      "runs": [
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.074652054937346,
+            68.29406052406354,
+            36.65395516826251,
+            48.25116998311931,
+            58.907584325480705,
+            6.2032029143634855
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920000,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.485789133524648,
+            67.84100229293111,
+            35.999366993446884,
+            48.456935110524086,
+            59.05653443133395,
+            6.191538879868405
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920001,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.63373492494656,
+            68.15843832984842,
+            36.137349707895666,
+            47.92782051262283,
+            58.9266173950241,
+            6.184369107196625
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920002,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.44007687507002,
+            67.51344192866836,
+            36.260512854531186,
+            48.33483685401123,
+            58.35811191473177,
+            5.96437701943198
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920003,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.82272448575864,
+            67.61368356501839,
+            36.058716272460885,
+            47.83890631356171,
+            58.61328914668619,
+            5.811319801307885
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920004,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.60384417508118,
+            68.24068382829866,
+            35.94539131718692,
+            48.1160939381473,
+            58.91233084647347,
+            6.013220396224943
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920005,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.0598953470043,
+            68.13320469903535,
+            36.65750132971502,
+            48.58462699918961,
+            58.3983459207146,
+            6.1776191250105
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920006,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.818146946181017,
+            67.60420359721269,
+            36.59685270491761,
+            48.408985064837495,
+            58.702172559226874,
+            6.052138034806664
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920007,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.74702743390945,
+            68.28976737583696,
+            35.9727642686652,
+            48.64371997829144,
+            58.492977684808544,
+            6.272300674267136
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920008,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.612318615591718,
+            68.24831281829644,
+            35.84816580711106,
+            48.391872776970104,
+            58.927147123676356,
+            6.330984470035107
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920009,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.45086604262893,
+            67.78051235722786,
+            36.30983132195476,
+            48.26019142522803,
+            58.6642843560635,
+            6.008348198151408
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920010,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.130855658449164,
+            67.54655134241054,
+            36.091527832670124,
+            48.284640423604,
+            58.57958386168064,
+            6.217166301410662
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920011,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.611928131257585,
+            67.88512060904718,
+            36.305232983189555,
+            48.189173182174756,
+            59.089299259007056,
+            5.744023062355035
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920012,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.199335925759158,
+            67.92981991414617,
+            36.320364044365036,
+            47.78755536050902,
+            58.49600220059239,
+            6.047948677729751
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920013,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.653463288901207,
+            67.94041409032553,
+            35.924356572721535,
+            47.805423003630764,
+            58.85503364655866,
+            6.3469138815438235
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920014,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.16586391880368,
+            68.26542851948204,
+            36.399279861502734,
+            48.19809806696857,
+            58.735087987455294,
+            5.907194167230603
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920015,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.721359997105786,
+            67.7927380713615,
+            36.33979699259409,
+            48.68878545812382,
+            59.180364866370475,
+            5.851749595289036
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920016,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            27.08622359001182,
+            68.2979255820828,
+            36.542851696513154,
+            47.81212000926092,
+            59.13769453720814,
+            6.484858275529838
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920017,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.74064852550832,
+            68.14964221397952,
+            35.89904940185261,
+            48.413017976092064,
+            58.55867875572189,
+            5.8750892468765485
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920018,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        },
+        {
+          "material": [
+            -1.6,
+            4.800000000000001,
+            22.4,
+            10.399999999999999,
+            13.6,
+            4.0
+          ],
+          "team_return": 53.6,
+          "jobs": 16,
+          "services": 13,
+          "distance": [
+            26.952342412061718,
+            67.75983241198512,
+            36.08506503195764,
+            48.14558549870209,
+            58.575356015654954,
+            5.595421379269313
+          ],
+          "survivors": 5,
+          "config": {
+            "agents": 6,
+            "task": "neighbor",
+            "rounds": 8,
+            "seconds_per_round": 12.0,
+            "dt": 0.5,
+            "service_cost": 0.8,
+            "job_value": 4.0,
+            "service_enabled": true,
+            "loss_round": 2,
+            "loss_agent": 5
+          },
+          "seed": 920019,
+          "services_by_agent": [
+            2,
+            4,
+            2,
+            2,
+            3,
+            0
+          ],
+          "jobs_by_agent": [
+            0,
+            2,
+            6,
+            3,
+            4,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}

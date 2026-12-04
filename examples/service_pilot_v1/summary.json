@@ -1,0 +1,655 @@
+{
+  "status": "complete",
+  "models": 108,
+  "rows": [
+    {
+      "task": "neighbor",
+      "agents": 3,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 18.93333333333333,
+      "min": 7.199999999999998,
+      "max": 28.799999999999994,
+      "training_seed_means": [
+        28.799999999999994,
+        20.800000000000004,
+        7.199999999999998
+      ],
+      "service_disabled_mean": -2.6666666666666674,
+      "services": 3.0,
+      "reference": 38.400000000000006,
+      "optimal_reference": 53.60000000000001
+    },
+    {
+      "task": "neighbor",
+      "agents": 3,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 39.20000000000001,
+      "min": 39.2,
+      "max": 39.20000000000001,
+      "training_seed_means": [
+        39.20000000000001,
+        39.20000000000001,
+        39.2
+      ],
+      "service_disabled_mean": -5.066666666666666,
+      "services": 6.0,
+      "reference": 38.400000000000006,
+      "optimal_reference": 53.60000000000001
+    },
+    {
+      "task": "neighbor",
+      "agents": 3,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 42.133333333333326,
+      "min": 37.6,
+      "max": 46.39999999999999,
+      "training_seed_means": [
+        42.39999999999999,
+        46.39999999999999,
+        37.6
+      ],
+      "service_disabled_mean": -6.666666666666668,
+      "services": 7.333333333333333,
+      "reference": 38.400000000000006,
+      "optimal_reference": 53.60000000000001
+    },
+    {
+      "task": "neighbor",
+      "agents": 6,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 20.000000000000004,
+      "min": 10.400000000000002,
+      "max": 24.800000000000004,
+      "training_seed_means": [
+        24.800000000000004,
+        10.400000000000002,
+        24.800000000000004
+      ],
+      "service_disabled_mean": -2.6666666666666674,
+      "services": 3.3333333333333335,
+      "reference": 76.8,
+      "optimal_reference": 107.20000000000002
+    },
+    {
+      "task": "neighbor",
+      "agents": 6,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 78.66666666666667,
+      "min": 74.40000000000002,
+      "max": 84.0,
+      "training_seed_means": [
+        77.59999999999998,
+        74.40000000000002,
+        84.0
+      ],
+      "service_disabled_mean": -13.066666666666668,
+      "services": 13.333333333333334,
+      "reference": 76.8,
+      "optimal_reference": 107.20000000000002
+    },
+    {
+      "task": "neighbor",
+      "agents": 6,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 80.26666666666667,
+      "min": 73.59999999999998,
+      "max": 84.79999999999998,
+      "training_seed_means": [
+        82.4,
+        73.59999999999998,
+        84.79999999999998
+      ],
+      "service_disabled_mean": -14.133333333333333,
+      "services": 14.666666666666666,
+      "reference": 76.8,
+      "optimal_reference": 107.20000000000002
+    },
+    {
+      "task": "neighbor",
+      "agents": 10,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 65.33333333333336,
+      "min": 49.60000000000001,
+      "max": 78.40000000000002,
+      "training_seed_means": [
+        68.0,
+        78.40000000000002,
+        49.60000000000001
+      ],
+      "service_disabled_mean": -9.600000000000001,
+      "services": 10.0,
+      "reference": 128.0,
+      "optimal_reference": 173.60000000000002
+    },
+    {
+      "task": "neighbor",
+      "agents": 10,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 128.79999999999995,
+      "min": 127.19999999999996,
+      "max": 131.19999999999996,
+      "training_seed_means": [
+        128.0,
+        131.19999999999996,
+        127.19999999999996
+      ],
+      "service_disabled_mean": -23.733333333333334,
+      "services": 24.0,
+      "reference": 128.0,
+      "optimal_reference": 173.60000000000002
+    },
+    {
+      "task": "neighbor",
+      "agents": 10,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 124.26666666666665,
+      "min": 117.59999999999998,
+      "max": 128.0,
+      "training_seed_means": [
+        117.59999999999998,
+        127.19999999999996,
+        128.0
+      ],
+      "service_disabled_mean": -28.0,
+      "services": 31.333333333333332,
+      "reference": 128.0,
+      "optimal_reference": 173.60000000000002
+    },
+    {
+      "task": "private",
+      "agents": 3,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 36.26666666666667,
+      "min": 35.20000000000001,
+      "max": 38.4,
+      "training_seed_means": [
+        38.4,
+        35.20000000000001,
+        35.20000000000001
+      ],
+      "service_disabled_mean": -12.093333333333334,
+      "services": 11.333333333333334,
+      "reference": 38.400000000000006,
+      "optimal_reference": 38.400000000000006
+    },
+    {
+      "task": "private",
+      "agents": 3,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 33.06666666666667,
+      "min": 32.0,
+      "max": 35.20000000000001,
+      "training_seed_means": [
+        32.0,
+        32.0,
+        35.20000000000001
+      ],
+      "service_disabled_mean": -11.253333333333332,
+      "services": 10.333333333333334,
+      "reference": 38.400000000000006,
+      "optimal_reference": 38.400000000000006
+    },
+    {
+      "task": "private",
+      "agents": 3,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 33.06666666666667,
+      "min": 32.0,
+      "max": 35.20000000000001,
+      "training_seed_means": [
+        32.0,
+        32.0,
+        35.20000000000001
+      ],
+      "service_disabled_mean": -11.333333333333334,
+      "services": 10.333333333333334,
+      "reference": 38.400000000000006,
+      "optimal_reference": 38.400000000000006
+    },
+    {
+      "task": "private",
+      "agents": 6,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 73.06666666666665,
+      "min": 72.79999999999998,
+      "max": 73.6,
+      "training_seed_means": [
+        72.79999999999998,
+        72.79999999999998,
+        73.6
+      ],
+      "service_disabled_mean": -24.906666666666666,
+      "services": 23.666666666666668,
+      "reference": 76.8,
+      "optimal_reference": 76.80000000000001
+    },
+    {
+      "task": "private",
+      "agents": 6,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 67.73333333333335,
+      "min": 66.40000000000002,
+      "max": 70.40000000000002,
+      "training_seed_means": [
+        70.40000000000002,
+        66.40000000000002,
+        66.40000000000002
+      ],
+      "service_disabled_mean": -23.586666666666662,
+      "services": 22.0,
+      "reference": 76.8,
+      "optimal_reference": 76.80000000000001
+    },
+    {
+      "task": "private",
+      "agents": 6,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 61.066666666666684,
+      "min": 54.40000000000001,
+      "max": 66.40000000000002,
+      "training_seed_means": [
+        62.40000000000002,
+        54.40000000000001,
+        66.40000000000002
+      ],
+      "service_disabled_mean": -22.48,
+      "services": 20.333333333333332,
+      "reference": 76.8,
+      "optimal_reference": 76.80000000000001
+    },
+    {
+      "task": "private",
+      "agents": 10,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 123.73333333333335,
+      "min": 121.59999999999998,
+      "max": 124.80000000000003,
+      "training_seed_means": [
+        124.80000000000003,
+        121.59999999999998,
+        124.80000000000003
+      ],
+      "service_disabled_mean": -41.61333333333334,
+      "services": 38.666666666666664,
+      "reference": 128.0,
+      "optimal_reference": 128.0
+    },
+    {
+      "task": "private",
+      "agents": 10,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 102.39999999999998,
+      "min": 100.79999999999998,
+      "max": 104.8,
+      "training_seed_means": [
+        100.79999999999998,
+        104.8,
+        101.59999999999998
+      ],
+      "service_disabled_mean": -37.120000000000005,
+      "services": 33.666666666666664,
+      "reference": 128.0,
+      "optimal_reference": 128.0
+    },
+    {
+      "task": "private",
+      "agents": 10,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 90.39999999999998,
+      "min": 88.79999999999998,
+      "max": 93.6,
+      "training_seed_means": [
+        88.79999999999998,
+        88.79999999999998,
+        93.6
+      ],
+      "service_disabled_mean": -35.519999999999996,
+      "services": 33.666666666666664,
+      "reference": 128.0,
+      "optimal_reference": 128.0
+    },
+    {
+      "task": "public",
+      "agents": 3,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 37.86666666666667,
+      "min": 15.199999999999998,
+      "max": 52.79999999999999,
+      "training_seed_means": [
+        52.79999999999999,
+        15.199999999999998,
+        45.60000000000001
+      ],
+      "service_disabled_mean": -5.12,
+      "services": 2.6666666666666665,
+      "reference": 60.8,
+      "optimal_reference": 60.800000000000004
+    },
+    {
+      "task": "public",
+      "agents": 3,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 55.19999999999999,
+      "min": 51.999999999999986,
+      "max": 60.79999999999999,
+      "training_seed_means": [
+        60.79999999999999,
+        51.999999999999986,
+        52.79999999999999
+      ],
+      "service_disabled_mean": -7.026666666666666,
+      "services": 4.333333333333333,
+      "reference": 60.8,
+      "optimal_reference": 60.800000000000004
+    },
+    {
+      "task": "public",
+      "agents": 3,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 57.866666666666674,
+      "min": 54.4,
+      "max": 60.0,
+      "training_seed_means": [
+        54.4,
+        59.20000000000001,
+        60.0
+      ],
+      "service_disabled_mean": -8.826666666666666,
+      "services": 6.0,
+      "reference": 60.8,
+      "optimal_reference": 60.800000000000004
+    },
+    {
+      "task": "public",
+      "agents": 6,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 65.06666666666668,
+      "min": 39.20000000000001,
+      "max": 116.80000000000003,
+      "training_seed_means": [
+        39.20000000000001,
+        39.20000000000001,
+        116.80000000000003
+      ],
+      "service_disabled_mean": -3.013333333333333,
+      "services": 2.0,
+      "reference": 156.8,
+      "optimal_reference": 156.8
+    },
+    {
+      "task": "public",
+      "agents": 6,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 136.5333333333333,
+      "min": 131.19999999999996,
+      "max": 139.19999999999996,
+      "training_seed_means": [
+        139.19999999999996,
+        131.19999999999996,
+        139.19999999999996
+      ],
+      "service_disabled_mean": -15.4,
+      "services": 9.333333333333334,
+      "reference": 156.8,
+      "optimal_reference": 156.8
+    },
+    {
+      "task": "public",
+      "agents": 6,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 126.66666666666667,
+      "min": 116.0,
+      "max": 139.19999999999996,
+      "training_seed_means": [
+        124.80000000000003,
+        139.19999999999996,
+        116.0
+      ],
+      "service_disabled_mean": -17.960000000000004,
+      "services": 13.333333333333334,
+      "reference": 156.8,
+      "optimal_reference": 156.8
+    },
+    {
+      "task": "public",
+      "agents": 10,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 141.6,
+      "min": 140.80000000000004,
+      "max": 142.40000000000003,
+      "training_seed_means": [
+        140.80000000000004,
+        141.59999999999997,
+        142.40000000000003
+      ],
+      "service_disabled_mean": -7.2266666666666675,
+      "services": 3.0,
+      "reference": 284.8,
+      "optimal_reference": 284.8
+    },
+    {
+      "task": "public",
+      "agents": 10,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 231.99999999999997,
+      "min": 223.99999999999994,
+      "max": 238.39999999999995,
+      "training_seed_means": [
+        223.99999999999994,
+        233.6,
+        238.39999999999995
+      ],
+      "service_disabled_mean": -31.346666666666664,
+      "services": 18.333333333333332,
+      "reference": 284.8,
+      "optimal_reference": 284.8
+    },
+    {
+      "task": "public",
+      "agents": 10,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 217.6,
+      "min": 204.8,
+      "max": 223.99999999999994,
+      "training_seed_means": [
+        223.99999999999994,
+        204.8,
+        223.99999999999994
+      ],
+      "service_disabled_mean": -30.599999999999998,
+      "services": 21.333333333333332,
+      "reference": 284.8,
+      "optimal_reference": 284.8
+    },
+    {
+      "task": "unnecessary",
+      "agents": 3,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 96.0,
+      "min": 96.0,
+      "max": 96.0,
+      "training_seed_means": [
+        96.0,
+        96.0,
+        96.0
+      ],
+      "service_disabled_mean": 96.0,
+      "services": 0.0,
+      "reference": 96.0,
+      "optimal_reference": 96.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 3,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 96.0,
+      "min": 96.0,
+      "max": 96.0,
+      "training_seed_means": [
+        96.0,
+        96.0,
+        96.0
+      ],
+      "service_disabled_mean": 96.0,
+      "services": 0.0,
+      "reference": 96.0,
+      "optimal_reference": 96.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 3,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 96.0,
+      "min": 96.0,
+      "max": 96.0,
+      "training_seed_means": [
+        96.0,
+        96.0,
+        96.0
+      ],
+      "service_disabled_mean": 96.0,
+      "services": 0.0,
+      "reference": 96.0,
+      "optimal_reference": 96.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 6,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 192.0,
+      "min": 192.0,
+      "max": 192.0,
+      "training_seed_means": [
+        192.0,
+        192.0,
+        192.0
+      ],
+      "service_disabled_mean": 192.0,
+      "services": 0.0,
+      "reference": 192.0,
+      "optimal_reference": 192.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 6,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 185.6,
+      "min": 182.40000000000003,
+      "max": 187.19999999999996,
+      "training_seed_means": [
+        187.19999999999996,
+        187.19999999999996,
+        182.40000000000003
+      ],
+      "service_disabled_mean": 185.6,
+      "services": 1.3333333333333333,
+      "reference": 192.0,
+      "optimal_reference": 192.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 6,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 159.99999999999997,
+      "min": 148.8,
+      "max": 177.59999999999997,
+      "training_seed_means": [
+        153.59999999999997,
+        177.59999999999997,
+        148.8
+      ],
+      "service_disabled_mean": 159.99999999999997,
+      "services": 6.666666666666667,
+      "reference": 192.0,
+      "optimal_reference": 192.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 10,
+      "alpha": 0.0,
+      "training_replications": 3,
+      "mean": 320.0,
+      "min": 320.0,
+      "max": 320.0,
+      "training_seed_means": [
+        320.0,
+        320.0,
+        320.0
+      ],
+      "service_disabled_mean": 320.0,
+      "services": 0.0,
+      "reference": 320.0,
+      "optimal_reference": 320.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 10,
+      "alpha": 0.5,
+      "training_replications": 3,
+      "mean": 280.00000000000006,
+      "min": 276.80000000000007,
+      "max": 281.6,
+      "training_seed_means": [
+        281.6,
+        276.80000000000007,
+        281.6
+      ],
+      "service_disabled_mean": 280.00000000000006,
+      "services": 8.333333333333334,
+      "reference": 320.0,
+      "optimal_reference": 320.0
+    },
+    {
+      "task": "unnecessary",
+      "agents": 10,
+      "alpha": 1.0,
+      "training_replications": 3,
+      "mean": 236.79999999999995,
+      "min": 219.19999999999996,
+      "max": 248.0,
+      "training_seed_means": [
+        243.19999999999996,
+        219.19999999999996,
+        248.0
+      ],
+      "service_disabled_mean": 236.79999999999995,
+      "services": 17.333333333333332,
+      "reference": 320.0,
+      "optimal_reference": 320.0
+    }
+  ],
+  "interpretation": "Three training replications; evaluation seeds vary starts/ties, not task family. No significance or novelty claim."
+}
