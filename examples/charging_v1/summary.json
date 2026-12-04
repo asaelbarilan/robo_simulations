@@ -1,6 +1,7 @@
 {
-  "status": "partial",
-  "models": 0,
+  "information_audit": true,
+  "status": "complete",
+  "models": 36,
   "planned": 36,
   "references": [
     {
@@ -164,7 +165,728 @@
       "survivors": 6.0
     }
   ],
-  "per_seed": [],
+  "per_seed": [
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 113.24558174224185,
+      "deliveries": 19.0,
+      "survivors": 2.32
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 121.88089490398157,
+      "deliveries": 19.96,
+      "survivors": 2.7
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 111.72567017355327,
+      "deliveries": 18.2,
+      "survivors": 2.3
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 121.01819221074045,
+      "deliveries": 19.28,
+      "survivors": 2.6
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 107.57519664929461,
+      "deliveries": 18.06,
+      "survivors": 2.14
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 114.74216565291995,
+      "deliveries": 19.06,
+      "survivors": 2.18
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 123.26548022384343,
+      "deliveries": 20.8,
+      "survivors": 2.66
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 130.69777554671995,
+      "deliveries": 22.04,
+      "survivors": 2.5
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 124.11997551508297,
+      "deliveries": 20.92,
+      "survivors": 2.68
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 135.28642755500996,
+      "deliveries": 22.78,
+      "survivors": 2.78
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 121.48133875848491,
+      "deliveries": 20.28,
+      "survivors": 2.64
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 132.45786907819792,
+      "deliveries": 21.8,
+      "survivors": 2.86
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 106.88918733853102,
+      "deliveries": 17.6,
+      "survivors": 2.0
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 108.66724562923368,
+      "deliveries": 17.7,
+      "survivors": 2.72
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 104.69371969776084,
+      "deliveries": 17.66,
+      "survivors": 1.98
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 108.50198536129865,
+      "deliveries": 17.98,
+      "survivors": 2.26
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 102.03929235976702,
+      "deliveries": 17.1,
+      "survivors": 1.92
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 113.38067159669745,
+      "deliveries": 17.86,
+      "survivors": 2.6
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 117.35510428761107,
+      "deliveries": 19.92,
+      "survivors": 2.26
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 128.48746572593998,
+      "deliveries": 20.82,
+      "survivors": 2.56
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 117.03728765307751,
+      "deliveries": 19.26,
+      "survivors": 2.4
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 129.0578863475653,
+      "deliveries": 19.32,
+      "survivors": 2.88
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 117.12898775857582,
+      "deliveries": 19.3,
+      "survivors": 2.52
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 133.89026767239176,
+      "deliveries": 21.5,
+      "survivors": 2.92
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 131.75952570063419,
+      "deliveries": 22.3,
+      "survivors": 2.52
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 142.0552541371046,
+      "deliveries": 24.36,
+      "survivors": 2.46
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 132.0303442336594,
+      "deliveries": 22.04,
+      "survivors": 2.7
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 138.23272952592316,
+      "deliveries": 22.84,
+      "survivors": 2.38
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 132.69952606488138,
+      "deliveries": 22.1,
+      "survivors": 2.74
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 144.70481006210326,
+      "deliveries": 24.38,
+      "survivors": 2.72
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 113.90681050081754,
+      "deliveries": 19.06,
+      "survivors": 2.16
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 118.72819987927741,
+      "deliveries": 19.6,
+      "survivors": 1.68
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 114.91005605219327,
+      "deliveries": 19.12,
+      "survivors": 2.32
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 120.57703606515867,
+      "deliveries": 18.96,
+      "survivors": 2.92
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 115.53772202061002,
+      "deliveries": 19.08,
+      "survivors": 2.58
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 125.03704561778014,
+      "deliveries": 19.32,
+      "survivors": 2.84
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 142.09773056479975,
+      "deliveries": 29.7,
+      "survivors": 3.06
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 156.718202844123,
+      "deliveries": 30.48,
+      "survivors": 4.1
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 141.35998179238985,
+      "deliveries": 29.5,
+      "survivors": 2.7
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 148.2318249734746,
+      "deliveries": 28.96,
+      "survivors": 3.82
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 144.4832286695147,
+      "deliveries": 29.26,
+      "survivors": 2.86
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 155.53360118506527,
+      "deliveries": 28.9,
+      "survivors": 4.32
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 163.03053864733167,
+      "deliveries": 34.78,
+      "survivors": 4.58
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 166.5704954887629,
+      "deliveries": 34.9,
+      "survivors": 5.54
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 163.97106227785622,
+      "deliveries": 34.78,
+      "survivors": 4.62
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 172.41972188243722,
+      "deliveries": 36.74,
+      "survivors": 4.94
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 166.85381661768622,
+      "deliveries": 35.42,
+      "survivors": 4.62
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 170.66271138304742,
+      "deliveries": 35.78,
+      "survivors": 5.44
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 123.93961066419108,
+      "deliveries": 26.98,
+      "survivors": 2.22
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 134.2092663793798,
+      "deliveries": 27.84,
+      "survivors": 2.76
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 133.1965814369293,
+      "deliveries": 27.8,
+      "survivors": 2.5
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 120.94105601542292,
+      "deliveries": 24.54,
+      "survivors": 3.48
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 132.16053210118798,
+      "deliveries": 27.66,
+      "survivors": 2.58
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 144.47066535563542,
+      "deliveries": 29.16,
+      "survivors": 3.48
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 176.11225913516873,
+      "deliveries": 35.02,
+      "survivors": 4.62
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 187.8669476732513,
+      "deliveries": 35.86,
+      "survivors": 4.88
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 171.91571740920776,
+      "deliveries": 35.56,
+      "survivors": 4.1
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 174.22617682544526,
+      "deliveries": 34.66,
+      "survivors": 4.44
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 178.23256799682673,
+      "deliveries": 35.9,
+      "survivors": 4.52
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.5,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 199.0008856754913,
+      "deliveries": 38.72,
+      "survivors": 4.92
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 210.56918451938293,
+      "deliveries": 43.84,
+      "survivors": 5.4
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 233.94926954974406,
+      "deliveries": 48.44,
+      "survivors": 5.36
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 200.50434297510256,
+      "deliveries": 42.26,
+      "survivors": 5.4
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 237.04799595069105,
+      "deliveries": 47.32,
+      "survivors": 5.82
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 205.99515981392494,
+      "deliveries": 42.88,
+      "survivors": 5.4
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 0.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 228.0803323867257,
+      "deliveries": 46.78,
+      "survivors": 5.46
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "stochastic",
+      "team_return": 156.26501349345236,
+      "deliveries": 32.24,
+      "survivors": 4.04
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 311,
+      "mode": "greedy",
+      "team_return": 152.75992633335,
+      "deliveries": 30.38,
+      "survivors": 4.5
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "stochastic",
+      "team_return": 167.51713773352887,
+      "deliveries": 34.02,
+      "survivors": 4.34
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 312,
+      "mode": "greedy",
+      "team_return": 170.03227786546358,
+      "deliveries": 33.18,
+      "survivors": 4.94
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "stochastic",
+      "team_return": 158.29492346011273,
+      "deliveries": 32.76,
+      "survivors": 3.98
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "alpha": 1.0,
+      "seed": 313,
+      "mode": "greedy",
+      "team_return": 162.2854068554024,
+      "deliveries": 32.06,
+      "survivors": 4.32
+    }
+  ],
   "interventions": [
     {
       "ports": 1,

@@ -31,7 +31,9 @@ def main():
             costly_team_gain=sum(r['costly_team_gain'] for r in rr),
             mutual_gain=sum(r['own_change']>1e-8 and r['others_change']>1e-8 for r in rr),
             others_changed=sum(abs(r['others_change'])>1e-8 for r in rr)))
-    summary=dict(status='complete' if len(models)==36 else 'partial',models=len(models),planned=36,references=refs,per_seed=learned,interventions=interventions)
+    info_path=root/'information_audit.json'
+    info=json.loads(info_path.read_text()) if info_path.exists() else None
+    summary=dict(information_audit=info is not None,status='complete' if len(models)==36 else 'partial',models=len(models),planned=36,references=refs,per_seed=learned,interventions=interventions)
     (root/'summary.json').write_text(json.dumps(summary,indent=2),encoding='utf8')
     fig,axes=plt.subplots(1,2,figsize=(11,4.5))
     policies=['0.25','0.4','0.6','0.9','priority']
@@ -41,6 +43,17 @@ def main():
             ax.bar(np.arange(5)+offset,[r['team_return'] for r in rr],.36,label=label)
         ax.set_xticks(range(5),['25%','40%','60%','90%','Priority']);ax.set_ylabel('Team material return');ax.set_title(f'{n} drones: scripted controls');ax.legend()
     fig.tight_layout();fig.savefig(root/'references.png',dpi=170);plt.close(fig)
+    if len(models)==36:
+        fig,axes=plt.subplots(2,2,figsize=(11,8),sharey=True)
+        for ax,(n,ports) in zip(axes.flat,[(3,1),(3,3),(6,1),(6,6)]):
+            for i,alpha in enumerate((0,.5,1)):
+                rr=[r['team_return'] for r in learned if r['agents']==n and r['ports']==ports and r['alpha']==alpha and r['mode']=='stochastic']
+                ax.bar(i,np.mean(rr),color=['#3685b6','#de9d32','#6c9e65'][i]);ax.scatter([i]*3,rr,color='#203449',zorder=3)
+            ref=next(r['team_return'] for r in refs if r['agents']==n and r['ports']==ports and r['policy']=='0.25')
+            ax.axhline(ref,color='#777',linestyle='--',label='Scripted25% threshold')
+            ax.set_xticks(range(3),['Individual','Social .5','Team']);ax.set_title(f'{n} drones / {ports} ports')
+            ax.set_ylabel('Sampled-policy team material return');ax.legend(fontsize=8)
+        fig.tight_layout();fig.savefig(root/'learned.png',dpi=170);plt.close(fig)
     pic=base64.b64encode((root/'references.png').read_bytes()).decode()
     parts=['<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>משלוחים ומשאב טעינה משותף</title><style>body{font:19px/1.8 Arial;max-width:1050px;margin:auto;padding:20px;background:#f4f7fb;color:#17263b}section{background:white;padding:24px;border-radius:12px;margin:20px 0}img,video{width:100%}a{color:#145b9e}h1,h2{line-height:1.4}@media(prefers-color-scheme:dark){body{background:#101a2a;color:#edf5ff}section{background:#1c2b40}a{color:#9bd1ff}}</style><h1>משלוחים וטעינה משותפת בתלת־ממד</h1>',
         '<p>הרחפנים מבצעים משלוחים וחוזרים לאזור המתנה. טעינה תופסת עמדה מוגבלת; המתנה ונסיעה צורכות אנרגיה. ההחלטות הן לצאת למשלוח, לבקש טעינה או להמתין. מסלולי הטיסה ובקר הטיסה קבועים. המודל משתמש בסביבה המקורית, אך האנרגיה מופשטת ואין מודל התנגשויות.</p>',
@@ -59,6 +72,22 @@ def main():
                     rr=[r for r in learned if r['agents']==n and r['ports']==ports and r['alpha']==alpha and r['mode']=='stochastic']
                     values.append(f'{np.mean([r["team_return"] for r in rr]):.1f}')
                 parts.append(f'<p>{n} רחפנים, {ports} עמדות: תועלת בדגימת המדיניות {" / ".join(values)} בסדר אישי / חברתי / קבוצתי. יש להשוות גם לבקרים הפשוטים ולשונות בין האימונים בקובץ המספרי.</p>')
+                for field,label in [('deliveries','מספר משלוחים'),('survivors','רחפנים פעילים בסיום')]:
+                    vals=[np.mean([r[field] for r in learned if r['agents']==n and r['ports']==ports and r['alpha']==alpha and r['mode']=='stochastic']) for alpha in (0,.5,1)]
+                    parts.append('<p>'+label+': '+' / '.join(f'{v:.2f}' for v in vals)+' באותו סדר. אלו ממוצעים, לא ספירה מהרצה יחידה.</p>')
+    if len(models)==36:
+        pic2=base64.b64encode((root/'learned.png').read_bytes()).decode()
+        parts.append('<img alt="ביצועי מדיניות שנלמדו בשלושה זרעי אימון לעומת בקר סף" src="data:image/png;base64,'+pic2+'">')
+        parts.append('<p>תוצאה נמוכה של מדיניות עם תגמול קבוצתי אינה אומרת שהמטרה הקבוצתית עצמה מעדיפה בזבוז. היא יכולה לנבוע מאימון, שיוך קרדיט ומידע חסר. אין כאן הוכחת התכנסות. בחינת מדיניות בקרה פשוטה היא חלק מהפרשנות, ולא רק ההשוואה בין שלוש מטרות.</p>')
+    if info is not None:
+        parts.append('<h2>הסרת נורות סוללה במדיניות קפואה</h2><p>נבדקו20 עולמות חדשים לכל מודל, עם ובלי נורת סוללה חלשה אצל שותפים. המיקום ונורת זמינות המטען נשארו. זו בדיקת שינוי מידע לאחר האימון, לא אימון מחדש ולא הוכחה שתקשורת הכרחית.</p>')
+        for n in (3,6):
+            for ports in (1,n):
+                values=[]
+                for alpha in (0,.5,1):
+                    rr=[r['hidden_minus_visible'] for r in info['rows'] if r['agents']==n and r['ports']==ports and r['alpha']==alpha]
+                    values.append(f'{np.mean(rr):+.2f}')
+                parts.append(f'<p>{n} רחפנים, {ports} עמדות: שינוי התועלת לאחר הסרת הנורות '+ ' / '.join(values)+' בסדר אישי / חברתי / קבוצתי. סימן שלילי פירושו ירידה בתפוקה.</p>')
     parts.append('</section><section><h2>סרטון מהסביבה</h2>')
     for directory in sorted(root.glob('replay_*')):
         if (directory/'index.html').exists():parts.append(f'<p><a href="{directory.name}/index.html">{directory.name}</a></p>')
