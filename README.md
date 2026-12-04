@@ -188,3 +188,21 @@ motion; their scores are not interchangeable with the grid-world results.
 Tests cover information boundaries, delayed one-hop communication, coalition and
 skill requirements, one-time rescue credit, disabled agents, swept collisions,
 determinism, action order, dynamics and reset/render of all 36 native scenes.
+
+
+### Ball optimizer diagnostic (V2)
+
+The original ball pilot is preserved. `docs/ball_optimizer_protocol.md` specifies
+an optimizer-only comparison with 36 fresh training runs and greedy plus sampled
+policy evaluation. Social weights remain fixed. Run from this repository with
+`PYTHONPATH=src`:
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/ball_optimizer_pilot.py --out examples/ball_optimizer_v2
+python scripts/ball_optimizer_report.py examples/ball_optimizer_v2
+python scripts/ball_optimizer_audit.py examples/ball_optimizer_v2
+```
+
+This is a diagnostic at one learning rate per optimizer, not a claim of
+convergence, a tuned algorithm comparison, or learned social preferences.
