@@ -1,0 +1,186 @@
+{
+  "status": "partial",
+  "models": 0,
+  "planned": 36,
+  "references": [
+    {
+      "agents": 3,
+      "ports": 1,
+      "policy": "0.25",
+      "team_return": 116.51991802280267,
+      "deliveries": 19.76,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "policy": "0.4",
+      "team_return": 104.47940035757738,
+      "deliveries": 17.74,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "policy": "0.6",
+      "team_return": 94.50932821846796,
+      "deliveries": 15.94,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "policy": "0.9",
+      "team_return": 72.172681347621,
+      "deliveries": 12.2,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 1,
+      "policy": "priority",
+      "team_return": 102.41753627560588,
+      "deliveries": 16.58,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "policy": "0.25",
+      "team_return": 122.5414779494147,
+      "deliveries": 20.94,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "policy": "0.4",
+      "team_return": 113.57362722262411,
+      "deliveries": 19.48,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "policy": "0.6",
+      "team_return": 109.7119301390051,
+      "deliveries": 18.82,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "policy": "0.9",
+      "team_return": 91.99167121387643,
+      "deliveries": 15.8,
+      "survivors": 3.0
+    },
+    {
+      "agents": 3,
+      "ports": 3,
+      "policy": "priority",
+      "team_return": 113.57362722262411,
+      "deliveries": 19.48,
+      "survivors": 3.0
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "policy": "0.25",
+      "team_return": 132.4028428902013,
+      "deliveries": 26.96,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "policy": "0.4",
+      "team_return": 104.74424515309308,
+      "deliveries": 20.96,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "policy": "0.6",
+      "team_return": 81.96146619680367,
+      "deliveries": 16.6,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "policy": "0.9",
+      "team_return": 53.97467496538826,
+      "deliveries": 11.1,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 1,
+      "policy": "priority",
+      "team_return": 109.71303851598401,
+      "deliveries": 14.42,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "policy": "0.25",
+      "team_return": 197.89915769527693,
+      "deliveries": 40.8,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "policy": "0.4",
+      "team_return": 187.11419863306375,
+      "deliveries": 38.76,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "policy": "0.6",
+      "team_return": 177.98825650184207,
+      "deliveries": 36.68,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "policy": "0.9",
+      "team_return": 160.00126774562597,
+      "deliveries": 33.08,
+      "survivors": 6.0
+    },
+    {
+      "agents": 6,
+      "ports": 6,
+      "policy": "priority",
+      "team_return": 187.11419863306375,
+      "deliveries": 38.76,
+      "survivors": 6.0
+    }
+  ],
+  "per_seed": [],
+  "interventions": [
+    {
+      "ports": 1,
+      "pairs": 120,
+      "costly_help": 8,
+      "costly_team_gain": 8,
+      "mutual_gain": 82,
+      "others_changed": 99
+    },
+    {
+      "ports": 6,
+      "pairs": 120,
+      "costly_help": 0,
+      "costly_team_gain": 0,
+      "mutual_gain": 0,
+      "others_changed": 0
+    }
+  ]
+}

@@ -206,3 +206,21 @@ python scripts/ball_optimizer_audit.py examples/ball_optimizer_v2
 
 This is a diagnostic at one learning rate per optimizer, not a claim of
 convergence, a tuned algorithm comparison, or learned social preferences.
+
+
+### Shared charging and delivery (third task family)
+
+`examples/charging_v1/index.html` contains scripted controls, a unilateral
+charging-duration audit, and native 3D videos with six drones. The 36-model
+learning pilot is separate from these scripted findings; the report states its
+completion count. See `docs/charging_protocol.md` for information assumptions,
+fixed admission priority, dedicated-dock control and battery-model limitations.
+
+```powershell
+$env:PYTHONPATH='src'
+python scripts/charging_pilot.py --out examples/charging_v1
+python scripts/charging_report.py examples/charging_v1
+python scripts/charging_replay.py --out examples/charging_v1/replay_scripted_n6_p1
+```
+
+No result from a scripted threshold controller is labeled learned altruism.

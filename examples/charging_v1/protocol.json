@@ -1,0 +1,82 @@
+{
+  "episodes": 600,
+  "training_seeds": [
+    311,
+    312,
+    313
+  ],
+  "evaluation_seeds": [
+    1010000,
+    1010001,
+    1010002,
+    1010003,
+    1010004,
+    1010005,
+    1010006,
+    1010007,
+    1010008,
+    1010009,
+    1010010,
+    1010011,
+    1010012,
+    1010013,
+    1010014,
+    1010015,
+    1010016,
+    1010017,
+    1010018,
+    1010019,
+    1010020,
+    1010021,
+    1010022,
+    1010023,
+    1010024,
+    1010025,
+    1010026,
+    1010027,
+    1010028,
+    1010029,
+    1010030,
+    1010031,
+    1010032,
+    1010033,
+    1010034,
+    1010035,
+    1010036,
+    1010037,
+    1010038,
+    1010039,
+    1010040,
+    1010041,
+    1010042,
+    1010043,
+    1010044,
+    1010045,
+    1010046,
+    1010047,
+    1010048,
+    1010049
+  ],
+  "agents": [
+    3,
+    6
+  ],
+  "ports": [
+    "one",
+    "per_agent"
+  ],
+  "alphas": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "source_hashes": {
+    "charging_game.py": "67db7b2d3870ad93ca3e083dbf5bcdf3b6689858fb9e1fb34b57639eeee89acd",
+    "charging_learning.py": "835813f66ca317e41411aa1b2491d046163388fb57eba118e5ec8ed55c2cbd48",
+    "ball_learning.py": "c82b2212709cca3748aad2e8a74c3521ab8dacce0e2eb71a545a3b9f5ae2ff44",
+    "ball_optimization.py": "b2e604cd1665a1ce9036af57fd9e0519a96ad9ebe744d4c792a1a6fb2fd03d62",
+    "kinematics.py": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d"
+  },
+  "algorithm": "independent tabular Monte Carlo policy gradient, Adam .03",
+  "alpha_learned": false
+}
