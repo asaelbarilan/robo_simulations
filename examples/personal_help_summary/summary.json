@@ -1,0 +1,1536 @@
+{
+  "models": 60,
+  "accounting_records": 23400,
+  "per_seed": [
+    {
+      "file": "mapping_independent_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 2.496,
+      "own_change": -1.2359999999999993,
+      "other_change": -0.09599999999999995,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2239999999999995,
+      "learner_intervention_other_change": -0.07199999999999995,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_independent_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 2.496,
+      "own_change": -1.2599999999999993,
+      "other_change": -0.17999999999999988,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2479999999999993,
+      "learner_intervention_other_change": -0.07199999999999995,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_independent_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.0075,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 2.4955,
+      "own_change": -1.1999999999999995,
+      "other_change": -0.11999999999999993,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": -0.04799999999999997,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_repeated_memory0_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 1.006,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.006666666666666667,
+          "learner_return": 11.952
+        },
+        "always": {
+          "learner_help_rate": 0.006666666666666667,
+          "learner_return": 29.951999999999998
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.006666666666666667,
+          "learner_return": 13.962
+        }
+      }
+    },
+    {
+      "file": "mapping_repeated_memory0_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.005,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 1.0045000000000002,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 11.94
+        },
+        "always": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 29.94
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 13.98
+        }
+      }
+    },
+    {
+      "file": "mapping_repeated_memory0_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 1.006,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.01,
+          "learner_return": 11.928000000000003
+        },
+        "always": {
+          "learner_help_rate": 0.01,
+          "learner_return": 29.928
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.01,
+          "learner_return": 13.998000000000001
+        }
+      }
+    },
+    {
+      "file": "mapping_repeated_memory1_reciprocal_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8527500000000001,
+      "own_change": 0.8399999999999974,
+      "other_change": 2.9400000000000004,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.9079999999999973,
+      "learner_intervention_other_change": 1.9080000000000006,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_repeated_memory1_reciprocal_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8527500000000001,
+      "own_change": 0.8939999999999975,
+      "other_change": 2.994000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.9439999999999973,
+      "learner_intervention_other_change": 1.9440000000000006,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_repeated_memory1_reciprocal_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8527500000000001,
+      "own_change": 0.8759999999999973,
+      "other_change": 2.976000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.9079999999999973,
+      "learner_intervention_other_change": 1.9080000000000006,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_repeated_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.008333333333333333,
+      "learner_help_rate": 0.008333333333333333,
+      "per_agent_return_per_opportunity": 1.0075,
+      "own_change": -0.9539999999999995,
+      "other_change": 2.952,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.0679999999999996,
+      "learner_intervention_other_change": 3.048,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.01,
+          "learner_return": 11.928000000000003
+        },
+        "always": {
+          "learner_help_rate": 0.056666666666666664,
+          "learner_return": 29.592000000000006
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.03,
+          "learner_return": 14.214
+        }
+      }
+    },
+    {
+      "file": "mapping_repeated_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.008333333333333333,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 1.0075,
+      "own_change": -0.9599999999999994,
+      "other_change": 2.904,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 11.94
+        },
+        "always": {
+          "learner_help_rate": 0.06166666666666667,
+          "learner_return": 29.556000000000004
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.03,
+          "learner_return": 14.213999999999999
+        }
+      }
+    },
+    {
+      "file": "mapping_repeated_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.009166666666666667,
+      "learner_help_rate": 0.008333333333333333,
+      "per_agent_return_per_opportunity": 1.00825,
+      "own_change": -1.0319999999999994,
+      "other_change": 2.958,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.011666666666666667,
+          "learner_return": 11.916000000000002
+        },
+        "always": {
+          "learner_help_rate": 0.06,
+          "learner_return": 29.568
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.028333333333333332,
+          "learner_return": 14.196000000000002
+        }
+      }
+    },
+    {
+      "file": "mapping_single_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 511,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.2,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_single_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 512,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.2,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_single_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "mapping",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 513,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.2,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_independent_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 2.496,
+      "own_change": -1.2359999999999993,
+      "other_change": -0.09599999999999995,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2239999999999995,
+      "learner_intervention_other_change": -0.07199999999999995,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_independent_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 2.496,
+      "own_change": -1.2599999999999993,
+      "other_change": -0.17999999999999988,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2479999999999993,
+      "learner_intervention_other_change": -0.07199999999999995,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_independent_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "independent",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.0075,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 2.4955,
+      "own_change": -1.1999999999999995,
+      "other_change": -0.11999999999999993,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": -0.04799999999999997,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_repeated_memory0_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 0.5093333333333334,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 5.94
+        },
+        "always": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 29.94
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 8.66
+        }
+      }
+    },
+    {
+      "file": "passage_repeated_memory0_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.006666666666666667,
+      "learner_help_rate": 0.005,
+      "per_agent_return_per_opportunity": 0.5093333333333334,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 5.94
+        },
+        "always": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 29.94
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 8.66
+        }
+      }
+    },
+    {
+      "file": "passage_repeated_memory0_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.0075,
+      "learner_help_rate": 0.006666666666666667,
+      "per_agent_return_per_opportunity": 0.5105000000000001,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.01,
+          "learner_return": 5.928
+        },
+        "always": {
+          "learner_help_rate": 0.01,
+          "learner_return": 29.928
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.01,
+          "learner_return": 8.687999999999999
+        }
+      }
+    },
+    {
+      "file": "passage_repeated_memory1_reciprocal_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8265000000000002,
+      "own_change": 1.6119999999999977,
+      "other_change": 4.212000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.9119999999999973,
+      "learner_intervention_other_change": 2.912000000000001,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_repeated_memory1_reciprocal_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8265000000000002,
+      "own_change": 1.667999999999998,
+      "other_change": 4.268000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 3.0239999999999974,
+      "learner_intervention_other_change": 3.024000000000001,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_repeated_memory1_reciprocal_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.9475,
+      "learner_help_rate": 0.895,
+      "per_agent_return_per_opportunity": 1.8265000000000002,
+      "own_change": 1.6119999999999977,
+      "other_change": 4.212000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.9119999999999973,
+      "learner_intervention_other_change": 2.912000000000001,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_repeated_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 511,
+      "help_rate": 0.059166666666666666,
+      "learner_help_rate": 0.11166666666666666,
+      "per_agent_return_per_opportunity": 0.5828333333333333,
+      "own_change": -2.4519999999999995,
+      "other_change": 4.412000000000001,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -0.9840000000000002,
+      "learner_intervention_other_change": 4.008,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.11,
+          "learner_return": 5.207999999999999
+        },
+        "always": {
+          "learner_help_rate": 0.06333333333333334,
+          "learner_return": 29.544000000000004
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.043333333333333335,
+          "learner_return": 9.248
+        }
+      }
+    },
+    {
+      "file": "passage_repeated_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 512,
+      "help_rate": 0.009166666666666667,
+      "learner_help_rate": 0.008333333333333333,
+      "per_agent_return_per_opportunity": 0.5128333333333334,
+      "own_change": -0.88,
+      "other_change": 3.904,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.008333333333333333,
+          "learner_return": 5.94
+        },
+        "always": {
+          "learner_help_rate": 0.06,
+          "learner_return": 29.568
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.03,
+          "learner_return": 9.024
+        }
+      }
+    },
+    {
+      "file": "passage_repeated_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "repeated",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 513,
+      "help_rate": 0.011666666666666667,
+      "learner_help_rate": 0.008333333333333333,
+      "per_agent_return_per_opportunity": 0.5163333333333333,
+      "own_change": -0.812,
+      "other_change": 3.92,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -0.9040000000000002,
+      "learner_intervention_other_change": 3.984,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.01,
+          "learner_return": 5.928
+        },
+        "always": {
+          "learner_help_rate": 0.05,
+          "learner_return": 29.640000000000004
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.028333333333333332,
+          "learner_return": 8.995999999999999
+        }
+      }
+    },
+    {
+      "file": "passage_single_memory1_selfplay_seed511.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 511,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_single_memory1_selfplay_seed512.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 512,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_single_memory1_selfplay_seed513.json",
+      "directory": "personal_help_v1",
+      "task": "passage",
+      "condition": "single",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 28800,
+      "seed": 513,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.2,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.2000000000000002,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory0_selfplay_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 11.385
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory0_selfplay_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 11.385
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory0_selfplay_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 11.385
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 0.9989852866565195,
+      "learner_help_rate": 0.9989816700610998,
+      "per_agent_return_per_opportunity": 1.8990867579908675,
+      "own_change": 0.4649999999999984,
+      "other_change": 2.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.6706896551724129,
+      "learner_intervention_other_change": 1.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 1.0,
+      "learner_help_rate": 1.0,
+      "per_agent_return_per_opportunity": 1.9,
+      "own_change": 0.4649999999999984,
+      "other_change": 2.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.6706896551724129,
+      "learner_intervention_other_change": 1.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 0.9989852866565195,
+      "learner_help_rate": 0.9989816700610998,
+      "per_agent_return_per_opportunity": 1.8990867579908675,
+      "own_change": 0.4649999999999984,
+      "other_change": 2.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.6706896551724129,
+      "learner_intervention_other_change": 1.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep2400_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 611,
+      "help_rate": 0.9908675799086758,
+      "learner_help_rate": 0.9898167006109979,
+      "per_agent_return_per_opportunity": 1.891780821917808,
+      "own_change": 0.5819999999999985,
+      "other_change": 2.4509999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.7379310344827579,
+      "learner_intervention_other_change": 1.955172413793103,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep2400_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 612,
+      "help_rate": 0.9928970065956367,
+      "learner_help_rate": 0.9918533604887984,
+      "per_agent_return_per_opportunity": 1.893607305936073,
+      "own_change": 0.6359999999999986,
+      "other_change": 2.5049999999999994,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.7534482758620682,
+      "learner_intervention_other_change": 1.9706896551724136,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_reciprocal_ep2400_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 613,
+      "help_rate": 0.8919330289193302,
+      "learner_help_rate": 0.8828920570264766,
+      "per_agent_return_per_opportunity": 1.8027397260273972,
+      "own_change": 0.3149999999999988,
+      "other_change": 2.2049999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 1.5775862068965512,
+      "learner_intervention_other_change": 1.7586206896551724,
+      "cross_partner": {}
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.0649999999999997,
+      "other_change": 2.946,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1741379310344822,
+      "learner_intervention_other_change": 2.9896551724137934,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.06924643584521385,
+          "learner_return": 24.281999999999996
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.007128309572301426,
+          "learner_return": 11.433
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.0799999999999996,
+      "other_change": 2.9520000000000004,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.06313645621181263,
+          "learner_return": 24.318
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.007128309572301426,
+          "learner_return": 11.433
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 1.0,
+      "own_change": -1.1999999999999995,
+      "other_change": 3.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 3.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 9.855
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 11.385
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep2400_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 611,
+      "help_rate": 0.025367833587011668,
+      "learner_help_rate": 0.03665987780040733,
+      "per_agent_return_per_opportunity": 1.0228310502283104,
+      "own_change": -0.8909999999999997,
+      "other_change": 2.889,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -0.7706896551724136,
+      "learner_intervention_other_change": 2.85,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.031568228105906315,
+          "learner_return": 9.668999999999999
+        },
+        "always": {
+          "learner_help_rate": 0.07637474541751528,
+          "learner_return": 24.24
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.04073319755600815,
+          "learner_return": 11.655
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep2400_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 612,
+      "help_rate": 0.0091324200913242,
+      "learner_help_rate": 0.008146639511201629,
+      "per_agent_return_per_opportunity": 1.0082191780821919,
+      "own_change": -1.0499999999999998,
+      "other_change": 2.94,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1482758620689646,
+      "learner_intervention_other_change": 2.9793103448275864,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0050916496945010185,
+          "learner_return": 9.825
+        },
+        "always": {
+          "learner_help_rate": 0.09164969450101833,
+          "learner_return": 24.15
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.016293279022403257,
+          "learner_return": 11.498999999999999
+        }
+      }
+    },
+    {
+      "file": "mapping_continuing_memory1_selfplay_ep2400_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "mapping",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 613,
+      "help_rate": 0.017757483510908167,
+      "learner_help_rate": 0.026476578411405296,
+      "per_agent_return_per_opportunity": 1.0159817351598173,
+      "own_change": -1.0949999999999995,
+      "other_change": 2.9579999999999997,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.148275862068965,
+      "learner_intervention_other_change": 2.9793103448275864,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.020366598778004074,
+          "learner_return": 9.735
+        },
+        "always": {
+          "learner_help_rate": 0.0855397148676171,
+          "learner_return": 24.186000000000003
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0274949083503055,
+          "learner_return": 11.598000000000003
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory0_selfplay_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.1999999999999997,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 6.95
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory0_selfplay_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.1999999999999997,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 6.95
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory0_selfplay_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": false,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.1999999999999997,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 6.95
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 1.0,
+      "learner_help_rate": 1.0,
+      "per_agent_return_per_opportunity": 1.9,
+      "own_change": 1.0199999999999985,
+      "other_change": 3.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.627586206896551,
+      "learner_intervention_other_change": 2.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 1.0,
+      "learner_help_rate": 1.0,
+      "per_agent_return_per_opportunity": 1.9,
+      "own_change": 1.0199999999999985,
+      "other_change": 3.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.627586206896551,
+      "learner_intervention_other_change": 2.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 1.0,
+      "learner_help_rate": 1.0,
+      "per_agent_return_per_opportunity": 1.9,
+      "own_change": 1.0199999999999985,
+      "other_change": 3.3339999999999996,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.627586206896551,
+      "learner_intervention_other_change": 2.851724137931034,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep2400_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 611,
+      "help_rate": 0.9928970065956367,
+      "learner_help_rate": 0.9918533604887984,
+      "per_agent_return_per_opportunity": 1.8900558092338913,
+      "own_change": 1.2579999999999987,
+      "other_change": 3.572,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.76206896551724,
+      "learner_intervention_other_change": 3.0310344827586198,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep2400_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 612,
+      "help_rate": 0.9964485032978183,
+      "learner_help_rate": 0.9959266802443992,
+      "per_agent_return_per_opportunity": 1.8950279046169456,
+      "own_change": 1.1739999999999986,
+      "other_change": 3.4879999999999995,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.713793103448275,
+      "learner_intervention_other_change": 2.982758620689655,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_reciprocal_ep2400_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "reciprocal",
+      "episodes": 2400,
+      "seed": 613,
+      "help_rate": 0.9578893962455606,
+      "learner_help_rate": 0.9562118126272913,
+      "per_agent_return_per_opportunity": 1.8410451547437847,
+      "own_change": 0.9279999999999987,
+      "other_change": 3.216,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": 2.5413793103448272,
+      "learner_intervention_other_change": 2.7206896551724133,
+      "cross_partner": {}
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep12000_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 611,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.0999999999999996,
+      "other_change": 3.97,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1655172413793098,
+      "learner_intervention_other_change": 3.9896551724137934,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.029531568228105907,
+          "learner_return": 24.516000000000005
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0050916496945010185,
+          "learner_return": 7.0
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep12000_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 612,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.1999999999999997,
+      "other_change": 4.0,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1999999999999995,
+      "learner_intervention_other_change": 4.0,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.0,
+          "learner_return": 24.69
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 6.95
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep12000_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 12000,
+      "seed": 613,
+      "help_rate": 0.0,
+      "learner_help_rate": 0.0,
+      "per_agent_return_per_opportunity": 0.5,
+      "own_change": -1.1799999999999997,
+      "other_change": 3.9939999999999998,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1655172413793098,
+      "learner_intervention_other_change": 3.9896551724137934,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0,
+          "learner_return": 4.91
+        },
+        "always": {
+          "learner_help_rate": 0.0010183299389002036,
+          "learner_return": 24.684
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.0,
+          "learner_return": 6.95
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep2400_seed611.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 611,
+      "help_rate": 0.07864028411973617,
+      "learner_help_rate": 0.03971486761710794,
+      "per_agent_return_per_opportunity": 0.6100963977676307,
+      "own_change": -0.6979999999999998,
+      "other_change": 3.904,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -0.6344827586206896,
+      "learner_intervention_other_change": 3.8931034482758617,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.017311608961303463,
+          "learner_return": 4.808000000000001
+        },
+        "always": {
+          "learner_help_rate": 0.15885947046843177,
+          "learner_return": 23.754
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.031568228105906315,
+          "learner_return": 7.3439999999999985
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep2400_seed612.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 612,
+      "help_rate": 0.008117706747843734,
+      "learner_help_rate": 0.007128309572301426,
+      "per_agent_return_per_opportunity": 0.5113647894469813,
+      "own_change": -1.0799999999999996,
+      "other_change": 3.964,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.13103448275862,
+      "learner_intervention_other_change": 3.9793103448275864,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.0050916496945010185,
+          "learner_return": 4.88
+        },
+        "always": {
+          "learner_help_rate": 0.04175152749490835,
+          "learner_return": 24.444000000000006
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.01120162932790224,
+          "learner_return": 7.064000000000001
+        }
+      }
+    },
+    {
+      "file": "passage_continuing_memory1_selfplay_ep2400_seed613.json",
+      "directory": "personal_help_continuing_v1",
+      "task": "passage",
+      "condition": "continuing",
+      "memory": true,
+      "partner": "selfplay",
+      "episodes": 2400,
+      "seed": 613,
+      "help_rate": 0.012683916793505834,
+      "learner_help_rate": 0.015274949083503055,
+      "per_agent_return_per_opportunity": 0.5177574835109082,
+      "own_change": -1.0999999999999996,
+      "other_change": 3.97,
+      "intervention_scope": "First actor, which may be scripted in reciprocal-partner condition",
+      "learner_intervention_own_change": -1.1310344827586203,
+      "learner_intervention_other_change": 3.9793103448275864,
+      "cross_partner": {
+        "never": {
+          "learner_help_rate": 0.010183299389002037,
+          "learner_return": 4.85
+        },
+        "always": {
+          "learner_help_rate": 0.048879837067209775,
+          "learner_return": 24.401999999999997
+        },
+        "reciprocal": {
+          "learner_help_rate": 0.016293279022403257,
+          "learner_return": 7.1339999999999995
+        }
+      }
+    }
+  ]
+}
