@@ -1,0 +1,397 @@
+{
+  "models": 18,
+  "accounting_records": 1736,
+  "per_seed": [
+    {
+      "model": "rate0.75_alpha0.5_seed901.json",
+      "rate": 0.75,
+      "alpha": 0.5,
+      "seed": 901,
+      "team_return": 237.03999999999996,
+      "jobs": 72.2,
+      "cleans": 129.4,
+      "material_by_agent": [
+        -3.459999999999998,
+        87.22,
+        -16.559999999999995,
+        91.62,
+        -14.440000000000001,
+        92.66000000000003
+      ],
+      "costly_count": 14,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha0.5_seed902.json",
+      "rate": 0.75,
+      "alpha": 0.5,
+      "seed": 902,
+      "team_return": 336.91999999999996,
+      "jobs": 100.9,
+      "cleans": 166.7,
+      "material_by_agent": [
+        -20.599999999999987,
+        -16.839999999999996,
+        116.15999999999997,
+        -16.840000000000003,
+        137.9,
+        137.13999999999996
+      ],
+      "costly_count": 18,
+      "mutual_count": 1,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha0.5_seed903.json",
+      "rate": 0.75,
+      "alpha": 0.5,
+      "seed": 903,
+      "team_return": 258.0400000000001,
+      "jobs": 83.75,
+      "cleans": 192.4,
+      "material_by_agent": [
+        -21.119999999999983,
+        -21.259999999999984,
+        -20.61999999999999,
+        134.11999999999998,
+        48.88000000000001,
+        138.04
+      ],
+      "costly_count": 12,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha0_seed901.json",
+      "rate": 0.75,
+      "alpha": 0,
+      "seed": 901,
+      "team_return": 13.2,
+      "jobs": 3.3,
+      "cleans": 0.0,
+      "material_by_agent": [
+        2.8,
+        2.8,
+        2.4,
+        1.6,
+        1.4,
+        2.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha0_seed902.json",
+      "rate": 0.75,
+      "alpha": 0,
+      "seed": 902,
+      "team_return": 13.2,
+      "jobs": 3.3,
+      "cleans": 0.0,
+      "material_by_agent": [
+        2.8,
+        2.8,
+        2.4,
+        1.6,
+        1.4,
+        2.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha0_seed903.json",
+      "rate": 0.75,
+      "alpha": 0,
+      "seed": 903,
+      "team_return": 13.2,
+      "jobs": 3.3,
+      "cleans": 0.0,
+      "material_by_agent": [
+        2.8,
+        2.8,
+        2.4,
+        1.6,
+        1.4,
+        2.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha1_seed901.json",
+      "rate": 0.75,
+      "alpha": 1,
+      "seed": 901,
+      "team_return": 175.08,
+      "jobs": 65.9,
+      "cleans": 221.3,
+      "material_by_agent": [
+        130.23999999999995,
+        -20.399999999999988,
+        -19.659999999999993,
+        -21.339999999999982,
+        -20.13999999999999,
+        126.37999999999997
+      ],
+      "costly_count": 13,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha1_seed902.json",
+      "rate": 0.75,
+      "alpha": 1,
+      "seed": 902,
+      "team_return": 93.82000000000001,
+      "jobs": 48.25,
+      "cleans": 247.95,
+      "material_by_agent": [
+        -20.39999999999999,
+        -19.679999999999993,
+        -19.439999999999994,
+        -19.179999999999996,
+        89.88,
+        82.64
+      ],
+      "costly_count": 9,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate0.75_alpha1_seed903.json",
+      "rate": 0.75,
+      "alpha": 1,
+      "seed": 903,
+      "team_return": 170.3,
+      "jobs": 61.75,
+      "cleans": 191.75,
+      "material_by_agent": [
+        -18.459999999999997,
+        -17.54,
+        -3.2999999999999994,
+        -18.679999999999996,
+        93.03999999999999,
+        135.23999999999995
+      ],
+      "costly_count": 22,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0.5_seed901.json",
+      "rate": 1.5,
+      "alpha": 0.5,
+      "seed": 901,
+      "team_return": 203.46,
+      "jobs": 71.85,
+      "cleans": 209.85,
+      "material_by_agent": [
+        93.38,
+        84.41999999999999,
+        -19.439999999999994,
+        85.58000000000001,
+        -20.57999999999999,
+        -19.89999999999999
+      ],
+      "costly_count": 14,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0.5_seed902.json",
+      "rate": 1.5,
+      "alpha": 0.5,
+      "seed": 902,
+      "team_return": 286.42,
+      "jobs": 89.9,
+      "cleans": 182.95,
+      "material_by_agent": [
+        137.44,
+        -18.959999999999997,
+        -21.57999999999998,
+        74.93999999999998,
+        -20.87999999999999,
+        135.45999999999998
+      ],
+      "costly_count": 10,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0.5_seed903.json",
+      "rate": 1.5,
+      "alpha": 0.5,
+      "seed": 903,
+      "team_return": 163.26000000000005,
+      "jobs": 63.45,
+      "cleans": 226.35,
+      "material_by_agent": [
+        52.000000000000014,
+        -19.199999999999996,
+        -20.579999999999988,
+        50.32000000000001,
+        49.940000000000005,
+        50.780000000000015
+      ],
+      "costly_count": 12,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0_seed901.json",
+      "rate": 1.5,
+      "alpha": 0,
+      "seed": 901,
+      "team_return": 13.2,
+      "jobs": 3.3,
+      "cleans": 0.0,
+      "material_by_agent": [
+        2.8,
+        2.8,
+        2.4,
+        1.6,
+        1.4,
+        2.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0_seed902.json",
+      "rate": 1.5,
+      "alpha": 0,
+      "seed": 902,
+      "team_return": 13.2,
+      "jobs": 3.3,
+      "cleans": 0.0,
+      "material_by_agent": [
+        2.8,
+        2.8,
+        2.4,
+        1.6,
+        1.4,
+        2.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha0_seed903.json",
+      "rate": 1.5,
+      "alpha": 0,
+      "seed": 903,
+      "team_return": 704.9000000000001,
+      "jobs": 178.35,
+      "cleans": 21.25,
+      "material_by_agent": [
+        76.69999999999999,
+        122.8,
+        128.2,
+        124.2,
+        123.8,
+        129.2
+      ],
+      "costly_count": 0,
+      "mutual_count": 6,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha1_seed901.json",
+      "rate": 1.5,
+      "alpha": 1,
+      "seed": 901,
+      "team_return": 86.32000000000002,
+      "jobs": 44.05,
+      "cleans": 224.7,
+      "material_by_agent": [
+        -13.919999999999996,
+        129.83999999999997,
+        -20.059999999999988,
+        -15.119999999999994,
+        -21.27999999999998,
+        26.86000000000002
+      ],
+      "costly_count": 14,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha1_seed902.json",
+      "rate": 1.5,
+      "alpha": 1,
+      "seed": 902,
+      "team_return": 103.90000000000002,
+      "jobs": 48.75,
+      "cleans": 227.75,
+      "material_by_agent": [
+        -20.05999999999999,
+        -19.679999999999993,
+        -12.619999999999996,
+        -19.879999999999992,
+        137.01999999999998,
+        39.12
+      ],
+      "costly_count": 6,
+      "mutual_count": 0,
+      "interventions": 36
+    },
+    {
+      "model": "rate1.5_alpha1_seed903.json",
+      "rate": 1.5,
+      "alpha": 1,
+      "seed": 903,
+      "team_return": 116.90000000000002,
+      "jobs": 53.3,
+      "cleans": 240.75,
+      "material_by_agent": [
+        66.26000000000002,
+        -19.199999999999996,
+        -19.439999999999994,
+        53.44000000000001,
+        -20.87999999999999,
+        56.72000000000003
+      ],
+      "costly_count": 14,
+      "mutual_count": 0,
+      "interventions": 36
+    }
+  ],
+  "references": [
+    {
+      "rate": 0.75,
+      "policy": "never_clean",
+      "team_return": 13.2
+    },
+    {
+      "rate": 0.75,
+      "policy": "threshold",
+      "team_return": 707.08
+    },
+    {
+      "rate": 1.5,
+      "policy": "never_clean",
+      "team_return": 13.2
+    },
+    {
+      "rate": 1.5,
+      "policy": "threshold",
+      "team_return": 737.1999999999999
+    }
+  ],
+  "intervention_seeds": [
+    2000000,
+    2000001,
+    2000002,
+    2000003,
+    2000004,
+    2000005
+  ],
+  "status": "complete"
+}

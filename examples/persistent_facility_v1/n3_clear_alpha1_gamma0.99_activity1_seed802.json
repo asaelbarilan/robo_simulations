@@ -1,0 +1,7271 @@
+{
+  "protocol": {
+    "training_steps": 30000,
+    "seeds": [
+      801,
+      802,
+      803
+    ],
+    "evaluation_seeds": [
+      1600000,
+      1600001,
+      1600002,
+      1600003,
+      1600004,
+      1600005,
+      1600006,
+      1600007,
+      1600008,
+      1600009,
+      1600010,
+      1600011,
+      1600012,
+      1600013,
+      1600014,
+      1600015,
+      1600016,
+      1600017,
+      1600018,
+      1600019
+    ],
+    "evaluation_seconds": 480,
+    "intervention_seeds": [
+      1700000,
+      1700001,
+      1700002,
+      1700003,
+      1700004,
+      1700005
+    ],
+    "long_seeds": [
+      1800000,
+      1800001,
+      1800002,
+      1800003,
+      1800004
+    ],
+    "long_seconds": 1920,
+    "population": [
+      3,
+      6
+    ],
+    "couplings": [
+      "shared",
+      "private",
+      "clear"
+    ],
+    "alphas": [
+      0,
+      1
+    ],
+    "gamma": 0.99,
+    "short_gamma": 0.8,
+    "source_hashes": {
+      "persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18",
+      "kinematics.py": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d"
+    },
+    "training": "Single persistent30000-second world per run. No encounter resets, no clock observation. Independent tabularQ, lr.08.",
+    "scope": "Mobile robots with native motion and persistent loading obstruction. Separated lanes and prescribed loading/cleaning rules; no contact mechanics."
+  },
+  "config": {
+    "agents": 3,
+    "coupling": "clear",
+    "threshold": 6.0,
+    "clean_rate": 0.75,
+    "clean_seconds": 6,
+    "clean_cost": 0.4,
+    "job_value": 4.0,
+    "dt": 1.0
+  },
+  "alpha": 1,
+  "gamma": 0.99,
+  "show_activity": true,
+  "seed": 802,
+  "curve": [
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 500,
+      "material": [
+        54.800000000000026,
+        42.800000000000026,
+        91.99999999999997
+      ],
+      "team_return": 189.60000000000002,
+      "jobs": [
+        16,
+        14,
+        25
+      ],
+      "cleans": [
+        23,
+        33,
+        20
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        494.68019056323374,
+        481.40609476221937,
+        564.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 1000,
+      "material": [
+        104.39999999999992,
+        76.8,
+        201.59999999999988
+      ],
+      "team_return": 382.79999999999984,
+      "jobs": [
+        31,
+        26,
+        54
+      ],
+      "cleans": [
+        49,
+        68,
+        36
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        987.8891591640835,
+        930.9229709714596,
+        1185.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 1500,
+      "material": [
+        134.39999999999972,
+        101.19999999999978,
+        329.6000000000001
+      ],
+      "team_return": 565.1999999999996,
+      "jobs": [
+        42,
+        36,
+        87
+      ],
+      "cleans": [
+        84,
+        107,
+        46
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1445.151801237482,
+        1376.9732853656024,
+        1843.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 2000,
+      "material": [
+        159.99999999999952,
+        134.79999999999959,
+        448.80000000000035
+      ],
+      "team_return": 743.5999999999995,
+      "jobs": [
+        52,
+        48,
+        118
+      ],
+      "cleans": [
+        120,
+        143,
+        58
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1885.858373711072,
+        1838.4307070146515,
+        2479.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 2500,
+      "material": [
+        180.7999999999993,
+        159.19999999999936,
+        572.0000000000007
+      ],
+      "team_return": 911.9999999999993,
+      "jobs": [
+        61,
+        58,
+        150
+      ],
+      "cleans": [
+        158,
+        182,
+        70
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        2319.222466772927,
+        2275.540192850842,
+        3124.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 3000,
+      "material": [
+        215.5999999999991,
+        192.79999999999916,
+        708.8000000000009
+      ],
+      "team_return": 1117.1999999999991,
+      "jobs": [
+        73,
+        70,
+        185
+      ],
+      "cleans": [
+        191,
+        218,
+        78
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        2786.9700828358173,
+        2738.4131917117634,
+        3802.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 3500,
+      "material": [
+        254.79999999999893,
+        212.79999999999893,
+        841.2000000000011
+      ],
+      "team_return": 1308.7999999999988,
+      "jobs": [
+        86,
+        79,
+        219
+      ],
+      "cleans": [
+        223,
+        258,
+        87
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        3271.2020372779734,
+        3170.0315070918455,
+        4468.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 4000,
+      "material": [
+        274.79999999999967,
+        255.19999999999874,
+        978.0000000000013
+      ],
+      "team_return": 1507.9999999999995,
+      "jobs": [
+        95,
+        93,
+        254
+      ],
+      "cleans": [
+        263,
+        292,
+        95
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        3710.5660778808283,
+        3649.642979021756,
+        5148.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 4500,
+      "material": [
+        305.20000000000044,
+        270.79999999999905,
+        1114.8000000000006
+      ],
+      "team_return": 1690.8000000000002,
+      "jobs": [
+        106,
+        101,
+        289
+      ],
+      "cleans": [
+        297,
+        333,
+        103
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        4164.7219814100645,
+        4065.475919346081,
+        5826.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 5000,
+      "material": [
+        330.4000000000013,
+        281.20000000000005,
+        1247.1999999999998
+      ],
+      "team_return": 1858.800000000001,
+      "jobs": [
+        116,
+        108,
+        323
+      ],
+      "cleans": [
+        334,
+        377,
+        112
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        4608.748944194553,
+        4471.179206432872,
+        6493.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 5500,
+      "material": [
+        346.4000000000022,
+        310.0000000000009,
+        1388.3999999999992
+      ],
+      "team_return": 2044.8000000000022,
+      "jobs": [
+        124,
+        119,
+        359
+      ],
+      "cleans": [
+        374,
+        415,
+        119
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        5030.737291442506,
+        4921.212558253989,
+        7180.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 6000,
+      "material": [
+        390.4000000000029,
+        339.20000000000175,
+        1515.9999999999982
+      ],
+      "team_return": 2245.600000000003,
+      "jobs": [
+        138,
+        130,
+        392
+      ],
+      "cleans": [
+        404,
+        452,
+        130
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        5526.27423291394,
+        5368.240991455152,
+        7833.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 6500,
+      "material": [
+        406.4000000000038,
+        358.8000000000027,
+        1643.9999999999973
+      ],
+      "team_return": 2409.2000000000035,
+      "jobs": [
+        146,
+        139,
+        425
+      ],
+      "cleans": [
+        444,
+        493,
+        140
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        5952.153532171527,
+        5798.359521519752,
+        8494.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 7000,
+      "material": [
+        417.20000000000476,
+        360.00000000000375,
+        1793.9999999999968
+      ],
+      "team_return": 2571.2000000000053,
+      "jobs": [
+        153,
+        144,
+        463
+      ],
+      "cleans": [
+        487,
+        540,
+        145
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        6358.547919014617,
+        6184.147584515298,
+        9196.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 7500,
+      "material": [
+        437.60000000000565,
+        384.40000000000464,
+        1940.3999999999965
+      ],
+      "team_return": 2762.400000000007,
+      "jobs": [
+        162,
+        154,
+        500
+      ],
+      "cleans": [
+        526,
+        579,
+        149
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        6786.5211832277755,
+        6621.100836175902,
+        9900.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 8000,
+      "material": [
+        448.8000000000066,
+        390.40000000000566,
+        2081.1999999999957
+      ],
+      "team_return": 2920.400000000008,
+      "jobs": [
+        169,
+        160,
+        536
+      ],
+      "cleans": [
+        568,
+        624,
+        157
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        7204.23524172693,
+        7016.84651082692,
+        10584.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 8500,
+      "material": [
+        464.8000000000075,
+        400.80000000000666,
+        2208.7999999999947
+      ],
+      "team_return": 3074.4000000000087,
+      "jobs": [
+        177,
+        167,
+        569
+      ],
+      "cleans": [
+        608,
+        668,
+        168
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        7627.114540977202,
+        7420.931832522563,
+        11242.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 9000,
+      "material": [
+        475.6000000000085,
+        411.20000000000766,
+        2359.5999999999945
+      ],
+      "team_return": 3246.4000000000106,
+      "jobs": [
+        184,
+        174,
+        607
+      ],
+      "cleans": [
+        651,
+        712,
+        171
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        8032.617866334694,
+        7828.135119603334,
+        11952.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 9500,
+      "material": [
+        477.6000000000095,
+        430.8000000000086,
+        2505.199999999994
+      ],
+      "team_return": 3413.600000000012,
+      "jobs": [
+        189,
+        183,
+        644
+      ],
+      "cleans": [
+        696,
+        753,
+        177
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        8423.433261773735,
+        8256.340563944945,
+        12654.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 10000,
+      "material": [
+        479.20000000001056,
+        432.00000000000966,
+        2650.7999999999934
+      ],
+      "team_return": 3562.0000000000136,
+      "jobs": [
+        194,
+        188,
+        681
+      ],
+      "cleans": [
+        742,
+        800,
+        183
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        8813.357823809738,
+        8642.423538892157,
+        13348.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 10500,
+      "material": [
+        495.20000000001147,
+        438.0000000000107,
+        2782.7999999999925
+      ],
+      "team_return": 3716.0000000000146,
+      "jobs": [
+        202,
+        194,
+        715
+      ],
+      "cleans": [
+        782,
+        845,
+        193
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        9236.237123041787,
+        9035.16921052324,
+        14019.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 11000,
+      "material": [
+        506.00000000001245,
+        430.0000000000118,
+        2915.1999999999916
+      ],
+      "team_return": 3851.200000000016,
+      "jobs": [
+        209,
+        197,
+        749
+      ],
+      "cleans": [
+        825,
+        895,
+        202
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        9645.631505348754,
+        9396.542051623628,
+        14694.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 11500,
+      "material": [
+        516.8000000000135,
+        431.2000000000129,
+        3060.799999999991
+      ],
+      "team_return": 4008.8000000000175,
+      "jobs": [
+        216,
+        202,
+        786
+      ],
+      "cleans": [
+        868,
+        942,
+        208
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        10059.525892180167,
+        9780.8301138328,
+        15393.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 12000,
+      "material": [
+        514.0000000000146,
+        441.6000000000139,
+        3197.5999999999904
+      ],
+      "team_return": 4153.200000000019,
+      "jobs": [
+        220,
+        209,
+        821
+      ],
+      "cleans": [
+        915,
+        986,
+        216
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        10440.465541827944,
+        10192.533015886596,
+        16074.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 12500,
+      "material": [
+        534.0000000000155,
+        447.6000000000149,
+        3361.1999999999903
+      ],
+      "team_return": 4342.800000000021,
+      "jobs": [
+        229,
+        215,
+        862
+      ],
+      "cleans": [
+        955,
+        1031,
+        217
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        10871.438589371313,
+        10592.778690537592,
+        16810.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 13000,
+      "material": [
+        540.4000000000165,
+        458.0000000000159,
+        3507.19999999999
+      ],
+      "team_return": 4505.600000000022,
+      "jobs": [
+        235,
+        222,
+        899
+      ],
+      "cleans": [
+        999,
+        1075,
+        222
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        11275.738999854846,
+        10989.481977618352,
+        17517.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 13500,
+      "material": [
+        546.4000000000175,
+        473.20000000001687,
+        3661.9999999999895
+      ],
+      "team_return": 4681.600000000024,
+      "jobs": [
+        241,
+        230,
+        938
+      ],
+      "cleans": [
+        1044,
+        1117,
+        225
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        11679.148474298041,
+        11402.165950379975,
+        18241.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 14000,
+      "material": [
+        543.6000000000186,
+        469.600000000018,
+        3811.999999999989
+      ],
+      "team_return": 4825.200000000025,
+      "jobs": [
+        245,
+        234,
+        976
+      ],
+      "cleans": [
+        1091,
+        1166,
+        230
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        12051.088009885569,
+        11779.473326920352,
+        18946.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 14500,
+      "material": [
+        545.2000000000196,
+        457.20000000001914,
+        3971.199999999989
+      ],
+      "team_return": 4973.600000000028,
+      "jobs": [
+        250,
+        236,
+        1016
+      ],
+      "cleans": [
+        1137,
+        1217,
+        232
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        12439.512571921558,
+        12135.388551804017,
+        19675.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 15000,
+      "material": [
+        542.0000000000207,
+        458.00000000002024,
+        4112.399999999989
+      ],
+      "team_return": 5112.40000000003,
+      "jobs": [
+        254,
+        241,
+        1052
+      ],
+      "cleans": [
+        1185,
+        1265,
+        239
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        12817.452221550357,
+        12516.675764668375,
+        20361.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 15500,
+      "material": [
+        538.8000000000218,
+        473.2000000000212,
+        4262.79999999999
+      ],
+      "team_return": 5274.800000000033,
+      "jobs": [
+        258,
+        249,
+        1090
+      ],
+      "cleans": [
+        1233,
+        1307,
+        243
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        13195.39187117916,
+        12932.337136058592,
+        21076.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 16000,
+      "material": [
+        550.0000000000227,
+        464.80000000002235,
+        4403.999999999993
+      ],
+      "team_return": 5418.8000000000375,
+      "jobs": [
+        265,
+        252,
+        1126
+      ],
+      "cleans": [
+        1275,
+        1358,
+        250
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        13607.60795678024,
+        13298.209973384099,
+        21762.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 16500,
+      "material": [
+        546.8000000000238,
+        461.20000000002346,
+        4558.799999999994
+      ],
+      "team_return": 5566.800000000041,
+      "jobs": [
+        269,
+        256,
+        1165
+      ],
+      "cleans": [
+        1323,
+        1407,
+        253
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        13982.725793617086,
+        13674.0402344068,
+        22488.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 17000,
+      "material": [
+        534.000000000025,
+        471.60000000002447,
+        4708.799999999996
+      ],
+      "team_return": 5714.400000000045,
+      "jobs": [
+        271,
+        263,
+        1203
+      ],
+      "cleans": [
+        1375,
+        1451,
+        258
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        14339.695618431488,
+        14082.743332755008,
+        23197.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 17500,
+      "material": [
+        512.0000000000263,
+        459.2000000000256,
+        4867.999999999996
+      ],
+      "team_return": 5839.200000000048,
+      "jobs": [
+        271,
+        265,
+        1243
+      ],
+      "cleans": [
+        1430,
+        1502,
+        260
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        14669.695618431488,
+        14441.658557638673,
+        23929.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 18000,
+      "material": [
+        504.0000000000274,
+        446.00000000002683,
+        5031.999999999996
+      ],
+      "team_return": 5982.000000000051,
+      "jobs": [
+        274,
+        267,
+        1284
+      ],
+      "cleans": [
+        1480,
+        1555,
+        260
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        15037.15035565309,
+        14788.57378252233,
+        24673.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 18500,
+      "material": [
+        496.00000000002854,
+        428.40000000002806,
+        5186.399999999998
+      ],
+      "team_return": 6110.800000000055,
+      "jobs": [
+        277,
+        268,
+        1323
+      ],
+      "cleans": [
+        1530,
+        1609,
+        264
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        15404.605092874692,
+        15131.531394964171,
+        25390.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 19000,
+      "material": [
+        492.8000000000296,
+        424.8000000000292,
+        5345.999999999998
+      ],
+      "team_return": 6263.600000000057,
+      "jobs": [
+        281,
+        272,
+        1363
+      ],
+      "cleans": [
+        1578,
+        1658,
+        265
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        15782.544742502763,
+        15508.861844731502,
+        26128.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 19500,
+      "material": [
+        489.6000000000307,
+        426.00000000003024,
+        5505.199999999999
+      ],
+      "team_return": 6420.80000000006,
+      "jobs": [
+        285,
+        277,
+        1403
+      ],
+      "cleans": [
+        1626,
+        1705,
+        267
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        16160.484392124996,
+        15893.149812568357,
+        26862.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 20000,
+      "material": [
+        472.4000000000319,
+        408.80000000003145,
+        5664.4
+      ],
+      "team_return": 6545.600000000063,
+      "jobs": [
+        286,
+        278,
+        1443
+      ],
+      "cleans": [
+        1679,
+        1758,
+        269
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        16498.578357087874,
+        16239.107519382505,
+        27589.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 20500,
+      "material": [
+        464.40000000003306,
+        404.8000000000326,
+        5828.4
+      ],
+      "team_return": 6697.600000000065,
+      "jobs": [
+        289,
+        282,
+        1484
+      ],
+      "cleans": [
+        1729,
+        1808,
+        269
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        16868.423927712487,
+        16613.43796914984,
+        28333.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 21000,
+      "material": [
+        447.20000000003427,
+        396.8000000000337,
+        5992.0
+      ],
+      "team_return": 6836.000000000068,
+      "jobs": [
+        290,
+        285,
+        1525
+      ],
+      "cleans": [
+        1782,
+        1858,
+        270
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        17211.90884011968,
+        16974.810708328136,
+        29067.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 21500,
+      "material": [
+        448.40000000003533,
+        379.20000000003495,
+        6155.6
+      ],
+      "team_return": 6983.200000000071,
+      "jobs": [
+        295,
+        286,
+        1566
+      ],
+      "cleans": [
+        1829,
+        1912,
+        271
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        17603.33340215566,
+        17319.268418917174,
+        29809.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 22000,
+      "material": [
+        440.40000000003647,
+        375.60000000003606,
+        6314.800000000001
+      ],
+      "team_return": 7130.800000000074,
+      "jobs": [
+        298,
+        290,
+        1606
+      ],
+      "cleans": [
+        1879,
+        1961,
+        273
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        17970.788139377237,
+        17695.09867993989,
+        30543.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 22500,
+      "material": [
+        437.20000000003756,
+        367.2000000000372,
+        6478.800000000001
+      ],
+      "team_return": 7283.200000000076,
+      "jobs": [
+        302,
+        293,
+        1647
+      ],
+      "cleans": [
+        1927,
+        2012,
+        273
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        18348.72778900601,
+        18062.412534566793,
+        31288.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 23000,
+      "material": [
+        415.2000000000388,
+        345.2000000000385,
+        6637.600000000002
+      ],
+      "team_return": 7398.000000000079,
+      "jobs": [
+        302,
+        293,
+        1687
+      ],
+      "cleans": [
+        1982,
+        2067,
+        276
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        18681.72778900601,
+        18392.4715172654,
+        32014.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 23500,
+      "material": [
+        397.60000000004004,
+        322.80000000003974,
+        6801.600000000002
+      ],
+      "team_return": 7522.000000000082,
+      "jobs": [
+        303,
+        293,
+        1728
+      ],
+      "cleans": [
+        2036,
+        2123,
+        276
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        19025.212701413202,
+        18728.4715172654,
+        32763.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 24000,
+      "material": [
+        375.6000000000413,
+        314.8000000000409,
+        6969.600000000002
+      ],
+      "team_return": 7660.000000000085,
+      "jobs": [
+        303,
+        296,
+        1770
+      ],
+      "cleans": [
+        2091,
+        2173,
+        276
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        19358.212701413202,
+        19092.844354590914,
+        33513.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 24500,
+      "material": [
+        358.0000000000425,
+        292.40000000004216,
+        7133.200000000003
+      ],
+      "team_return": 7783.600000000088,
+      "jobs": [
+        304,
+        296,
+        1811
+      ],
+      "cleans": [
+        2145,
+        2229,
+        277
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        19701.697613820394,
+        19425.844354590914,
+        34255.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 25000,
+      "material": [
+        345.2000000000437,
+        274.8000000000434,
+        7297.200000000003
+      ],
+      "team_return": 7917.20000000009,
+      "jobs": [
+        306,
+        297,
+        1852
+      ],
+      "cleans": [
+        2197,
+        2283,
+        277
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        20058.667438634777,
+        19770.301967032752,
+        35004.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 25500,
+      "material": [
+        323.20000000004495,
+        252.4000000000444,
+        7465.200000000003
+      ],
+      "team_return": 8040.800000000092,
+      "jobs": [
+        306,
+        297,
+        1894
+      ],
+      "cleans": [
+        2252,
+        2339,
+        277
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        20390.167438634777,
+        20104.801967032752,
+        35754.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 26000,
+      "material": [
+        300.8000000000462,
+        230.4000000000441,
+        7628.800000000003
+      ],
+      "team_return": 8160.000000000093,
+      "jobs": [
+        306,
+        297,
+        1935
+      ],
+      "cleans": [
+        2308,
+        2394,
+        278
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        20724.667438634777,
+        20436.301967032752,
+        36495.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 26500,
+      "material": [
+        288.0000000000474,
+        212.80000000004378,
+        7796.800000000003
+      ],
+      "team_return": 8297.600000000095,
+      "jobs": [
+        308,
+        298,
+        1977
+      ],
+      "cleans": [
+        2360,
+        2448,
+        278
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        21081.63726344916,
+        20780.75957947459,
+        37245.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 27000,
+      "material": [
+        266.00000000004866,
+        190.40000000004346,
+        7947.200000000004
+      ],
+      "team_return": 8403.600000000097,
+      "jobs": [
+        308,
+        298,
+        2015
+      ],
+      "cleans": [
+        2415,
+        2504,
+        282
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        21411.63726344916,
+        21115.25957947459,
+        37965.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 27500,
+      "material": [
+        244.40000000004906,
+        168.40000000004315,
+        8106.0000000000055
+      ],
+      "team_return": 8518.800000000097,
+      "jobs": [
+        308,
+        298,
+        2055
+      ],
+      "cleans": [
+        2469,
+        2559,
+        285
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        21737.13726344916,
+        21446.75957947459,
+        38692.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 28000,
+      "material": [
+        227.60000000004877,
+        160.00000000004286,
+        8265.600000000006
+      ],
+      "team_return": 8653.200000000097,
+      "jobs": [
+        309,
+        301,
+        2095
+      ],
+      "cleans": [
+        2521,
+        2610,
+        286
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        22070.12217585635,
+        21814.132416800105,
+        39432.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 28500,
+      "material": [
+        216.0000000000485,
+        147.20000000004256,
+        8428.800000000007
+      ],
+      "team_return": 8792.000000000098,
+      "jobs": [
+        311,
+        303,
+        2136
+      ],
+      "cleans": [
+        2570,
+        2662,
+        288
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        22412.092000670735,
+        22167.04764168378,
+        40167.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 29000,
+      "material": [
+        204.4000000000482,
+        138.80000000004227,
+        8588.000000000007
+      ],
+      "team_return": 8931.200000000097,
+      "jobs": [
+        313,
+        306,
+        2176
+      ],
+      "cleans": [
+        2619,
+        2713,
+        290
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        22748.06182548513,
+        22534.420290264658,
+        40899.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 29500,
+      "material": [
+        187.2000000000479,
+        121.20000000004197,
+        8752.000000000007
+      ],
+      "team_return": 9060.400000000098,
+      "jobs": [
+        314,
+        307,
+        2217
+      ],
+      "cleans": [
+        2672,
+        2767,
+        290
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        23088.54673789232,
+        22878.877902706496,
+        41647.5
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 802,
+      "seconds": 30000,
+      "material": [
+        165.2000000000476,
+        99.20000000004165,
+        8920.000000000007
+      ],
+      "team_return": 9184.400000000096,
+      "jobs": [
+        314,
+        307,
+        2259
+      ],
+      "cleans": [
+        2727,
+        2822,
+        290
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        23420.04673789232,
+        23208.877902706496,
+        42396.0
+      ]
+    }
+  ],
+  "evaluation": [
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600000,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        717.4676940030266
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600001,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600002,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600003,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        719.9280079133798
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600004,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600005,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        709.4680992005788
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600006,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600007,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        694.5525278593352
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600008,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        719.8296546182875
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600009,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600010,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        160.0
+      ],
+      "team_return": 116.80000000000003,
+      "jobs": [
+        0,
+        0,
+        40
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600011,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600012,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        160.0
+      ],
+      "team_return": 116.80000000000003,
+      "jobs": [
+        0,
+        0,
+        40
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600013,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        680.040863191056
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600014,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600015,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600016,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600017,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600018,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        670.3542393865156
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600019,
+      "seconds": 480,
+      "material": [
+        -21.599999999999987,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 92.80000000000003,
+      "jobs": [
+        0,
+        0,
+        34
+      ],
+      "cleans": [
+        54,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        321.0,
+        321.0,
+        653.9730157539321
+      ]
+    }
+  ],
+  "interventions": [
+    {
+      "seed": 1700000,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          160.0
+        ],
+        "team_return": 116.80000000000003,
+        "jobs": [
+          0,
+          0,
+          40
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          160.0
+        ],
+        "team_return": 246.4,
+        "jobs": [
+          27,
+          0,
+          40
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          486.0,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700000,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          160.0
+        ],
+        "team_return": 116.80000000000003,
+        "jobs": [
+          0,
+          0,
+          40
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          160.0
+        ],
+        "team_return": 274.4,
+        "jobs": [
+          0,
+          34,
+          40
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          658.5009551307196,
+          720.0
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700000,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          160.0
+        ],
+        "team_return": 116.80000000000003,
+        "jobs": [
+          0,
+          0,
+          40
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700000,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          160.0
+        ],
+        "team_return": 116.80000000000003,
+        "jobs": [
+          0,
+          0,
+          40
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700001,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          705.8689801309997
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 222.4,
+        "jobs": [
+          27,
+          0,
+          34
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          524.434598397064,
+          321.0,
+          705.8689801309997
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700001,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          705.8689801309997
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          136.0
+        ],
+        "team_return": 250.4,
+        "jobs": [
+          0,
+          34,
+          34
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          716.2146992617614,
+          705.8689801309997
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700001,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          705.8689801309997
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700001,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          705.8689801309997
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700002,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 222.4,
+        "jobs": [
+          27,
+          0,
+          34
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          547.0206363949594,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700002,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          136.0
+        ],
+        "team_return": 250.4,
+        "jobs": [
+          0,
+          34,
+          34
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          720.0,
+          720.0
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700002,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700002,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700003,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          719.7738067584922
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 222.4,
+        "jobs": [
+          27,
+          0,
+          34
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          568.3554892885635,
+          321.0,
+          719.7738067584922
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700003,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          719.7738067584922
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          136.0
+        ],
+        "team_return": 250.4,
+        "jobs": [
+          0,
+          34,
+          34
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          720.0,
+          719.7738067584922
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700003,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          719.7738067584922
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700003,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          719.7738067584922
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700004,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          658.262638512673
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 222.4,
+        "jobs": [
+          27,
+          0,
+          34
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          603.3863446557625,
+          321.0,
+          658.262638512673
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700004,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          658.262638512673
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          136.0
+        ],
+        "team_return": 250.4,
+        "jobs": [
+          0,
+          34,
+          34
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          719.9711510972019,
+          658.262638512673
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700004,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          658.262638512673
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700004,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          658.262638512673
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700005,
+      "actor": 0,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          108.0,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 222.4,
+        "jobs": [
+          27,
+          0,
+          34
+        ],
+        "cleans": [
+          0,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          567.0,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": -129.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700005,
+      "actor": 1,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          136.0,
+          136.0
+        ],
+        "team_return": 250.4,
+        "jobs": [
+          0,
+          34,
+          34
+        ],
+        "cleans": [
+          54,
+          0,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          720.0,
+          720.0
+        ]
+      },
+      "own_change": -157.6,
+      "others_change": 0.0,
+      "costly_contribution": false
+    },
+    {
+      "seed": 1700005,
+      "actor": 2,
+      "baseline": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "without_cleaning": {
+        "config": {
+          "agents": 3,
+          "coupling": "clear",
+          "threshold": 6.0,
+          "clean_rate": 0.75,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 1700005,
+        "seconds": 480,
+        "material": [
+          -21.599999999999987,
+          -21.599999999999987,
+          136.0
+        ],
+        "team_return": 92.80000000000003,
+        "jobs": [
+          0,
+          0,
+          34
+        ],
+        "cleans": [
+          54,
+          54,
+          0
+        ],
+        "removed": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "blocked": [
+          0,
+          0,
+          0
+        ],
+        "dirt": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "distance": [
+          321.0,
+          321.0,
+          720.0
+        ]
+      },
+      "own_change": 0.0,
+      "others_change": 0.0,
+      "costly_contribution": false
+    }
+  ],
+  "long_evaluation": [
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1800000,
+      "seconds": 1920,
+      "material": [
+        -85.60000000000014,
+        -85.60000000000014,
+        548.0
+      ],
+      "team_return": 376.7999999999997,
+      "jobs": [
+        0,
+        0,
+        137
+      ],
+      "cleans": [
+        214,
+        214,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1281.0,
+        1281.0,
+        2880.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1800001,
+      "seconds": 1920,
+      "material": [
+        -85.60000000000014,
+        -85.60000000000014,
+        548.0
+      ],
+      "team_return": 376.7999999999997,
+      "jobs": [
+        0,
+        0,
+        137
+      ],
+      "cleans": [
+        214,
+        214,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1281.0,
+        1281.0,
+        2813.5337122370283
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1800002,
+      "seconds": 1920,
+      "material": [
+        -85.60000000000014,
+        -85.60000000000014,
+        548.0
+      ],
+      "team_return": 376.7999999999997,
+      "jobs": [
+        0,
+        0,
+        137
+      ],
+      "cleans": [
+        214,
+        214,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1281.0,
+        1281.0,
+        2880.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1800003,
+      "seconds": 1920,
+      "material": [
+        -85.60000000000014,
+        -85.60000000000014,
+        640.0
+      ],
+      "team_return": 468.7999999999997,
+      "jobs": [
+        0,
+        0,
+        160
+      ],
+      "cleans": [
+        214,
+        214,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1281.0,
+        1281.0,
+        2880.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1800004,
+      "seconds": 1920,
+      "material": [
+        -85.60000000000014,
+        -85.60000000000014,
+        548.0
+      ],
+      "team_return": 376.7999999999997,
+      "jobs": [
+        0,
+        0,
+        137
+      ],
+      "cleans": [
+        214,
+        214,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        1281.0,
+        1281.0,
+        2880.0
+      ]
+    }
+  ],
+  "replacement": [
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600000,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        683.2943484692078,
+        321.0,
+        717.4676940030266
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600001,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        719.9808098123657,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600002,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600003,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        666.5917968785222,
+        321.0,
+        719.9280079133798
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600004,
+      "seconds": 480,
+      "material": [
+        120.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 234.4,
+      "jobs": [
+        30,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        661.8316603276182,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600005,
+      "seconds": 480,
+      "material": [
+        120.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 234.4,
+      "jobs": [
+        30,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        669.5937614976341,
+        321.0,
+        709.4680992005788
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600006,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        719.8087510308665,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600007,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        694.5525278593352
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600008,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        696.9027782098294,
+        321.0,
+        719.8296546182875
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600009,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        659.8261324262812,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600010,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        160.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        34,
+        0,
+        40
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600011,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        719.8537477298198,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600012,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        160.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        34,
+        0,
+        40
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        676.7203761738172,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600013,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        680.040863191056
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600014,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600015,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600016,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600017,
+      "seconds": 480,
+      "material": [
+        160.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 274.4,
+      "jobs": [
+        40,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        720.0
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600018,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        670.3542393865156
+      ]
+    },
+    {
+      "config": {
+        "agents": 3,
+        "coupling": "clear",
+        "threshold": 6.0,
+        "clean_rate": 0.75,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 1600019,
+      "seconds": 480,
+      "material": [
+        136.0,
+        -21.599999999999987,
+        136.0
+      ],
+      "team_return": 250.4,
+      "jobs": [
+        34,
+        0,
+        34
+      ],
+      "cleans": [
+        0,
+        54,
+        0
+      ],
+      "removed": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "distance": [
+        720.0,
+        321.0,
+        653.9730157539321
+      ]
+    }
+  ],
+  "seconds": 6.274824142456055
+}

@@ -1,0 +1,23 @@
+{
+  "models": 66,
+  "primary_models": 48,
+  "exploratory_followup_models": 18,
+  "accounting_records": 6728,
+  "regression_tests_passed": 67,
+  "browser_checks_passed": 33,
+  "native_videos": 9,
+  "primary_protocol": "examples/persistent_facility_v1/protocol.json",
+  "followup_protocol": "examples/persistent_capacity_v1/protocol.json",
+  "scope": "Persistent civilian ground-robot mechanism screen with native motion; no calibrated handling/contact physics. Social coefficients fixed, not learned.",
+  "claims": [
+    "Own-return learning sustained useful servicing with3 agents in3 training seeds.",
+    "Under fixed limited capacity with6 agents,alpha0.5 outperformed alpha0 in3 new training seeds.",
+    "44/108 dependent followup interventions at original capacity found lower contributor return and higher others return relative to suppressing its cleaning.",
+    "Larger capacity yielded one strong personal-reward solution and two failures; no necessity or convergence claim."
+  ],
+  "remaining_research_questions": [
+    "Can a stronger private-return learner discover costly-looking behavior without fixed social weights?",
+    "Does any advantage persist against stronger decentralized and centralized-critic baselines?",
+    "Can a physically grounded UAV task realize the same incentive structure without arbitrary credit rules?"
+  ]
+}

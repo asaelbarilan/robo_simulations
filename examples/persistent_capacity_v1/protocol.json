@@ -1,0 +1,44 @@
+{
+  "agents": 6,
+  "clean_rates": [
+    0.75,
+    1.5
+  ],
+  "alphas": [
+    0,
+    0.5,
+    1
+  ],
+  "training_seeds": [
+    901,
+    902,
+    903
+  ],
+  "steps": 30000,
+  "evaluation_seeds": [
+    1900000,
+    1900001,
+    1900002,
+    1900003,
+    1900004,
+    1900005,
+    1900006,
+    1900007,
+    1900008,
+    1900009,
+    1900010,
+    1900011,
+    1900012,
+    1900013,
+    1900014,
+    1900015,
+    1900016,
+    1900017,
+    1900018,
+    1900019
+  ],
+  "seconds": 480,
+  "source_hash": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18",
+  "motivation": "Exploratory follow-up to3-agent success/6-agent failure: physicalcapacity stayedfixed while demand doubled. Does increasing service rate change the conclusion?",
+  "interpretation": "Fixed alpha values, not learned social preferences. Doubling cleaning rate changes repair productivity, not every dimension of capacity."
+}

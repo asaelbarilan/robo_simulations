@@ -1,0 +1,71 @@
+{
+  "models": 48,
+  "protocol": {
+    "training_steps": 30000,
+    "seeds": [
+      801,
+      802,
+      803
+    ],
+    "evaluation_seeds": [
+      1600000,
+      1600001,
+      1600002,
+      1600003,
+      1600004,
+      1600005,
+      1600006,
+      1600007,
+      1600008,
+      1600009,
+      1600010,
+      1600011,
+      1600012,
+      1600013,
+      1600014,
+      1600015,
+      1600016,
+      1600017,
+      1600018,
+      1600019
+    ],
+    "evaluation_seconds": 480,
+    "intervention_seeds": [
+      1700000,
+      1700001,
+      1700002,
+      1700003,
+      1700004,
+      1700005
+    ],
+    "long_seeds": [
+      1800000,
+      1800001,
+      1800002,
+      1800003,
+      1800004
+    ],
+    "long_seconds": 1920,
+    "population": [
+      3,
+      6
+    ],
+    "couplings": [
+      "shared",
+      "private",
+      "clear"
+    ],
+    "alphas": [
+      0,
+      1
+    ],
+    "gamma": 0.99,
+    "short_gamma": 0.8,
+    "source_hashes": {
+      "persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18",
+      "kinematics.py": "b48b4892fc5767c9cdab1af346ca39298d625346aa2ba47da04d11d712724c5d"
+    },
+    "training": "Single persistent30000-second world per run. No encounter resets, no clock observation. Independent tabularQ, lr.08.",
+    "scope": "Mobile robots with native motion and persistent loading obstruction. Separated lanes and prescribed loading/cleaning rules; no contact mechanics."
+  }
+}
