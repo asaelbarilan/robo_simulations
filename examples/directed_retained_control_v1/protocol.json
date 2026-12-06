@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "actors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "modes": [
+    "frozen_exploring",
+    "adapting"
+  ],
+  "steps": 30000,
+  "source_checkpoint": 120000,
+  "exploration": "same .6 to .05 schedule for all actors in both modes",
+  "reward": "own material only",
+  "intervention": "no Q reset: all source knowledge retained; matched training seeds, masks and exploration to directed_adaptation_v1; new world",
+  "evaluation_worlds": [
+    4000000,
+    4000001,
+    4000002,
+    4000003,
+    4000004
+  ],
+  "seconds": 1920,
+  "limitations": "paired intervention changes only focal initialization; RNG streams may diverge after trajectories differ; three source seeds and correlated actor/run replicates; restart exploration is not ordinary low-epsilon continuation",
+  "hashes": {
+    "src/uavsim/directed_adaptation.py": "75bd2fb1ab5a899acb464a32322e949e788dc27d9d601b115393c60406c92fbe",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
