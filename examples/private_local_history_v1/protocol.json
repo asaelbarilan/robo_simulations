@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105
+  ],
+  "history": [
+    false,
+    true
+  ],
+  "agents": 6,
+  "steps": 120000,
+  "checkpoints": [
+    30000,
+    120000
+  ],
+  "show_activity": false,
+  "observation": "own phase/position and public dirt; history adds last own action and dirt trend since last decision",
+  "reward": "own material only",
+  "evaluation_seeds": [
+    2700000,
+    2700001,
+    2700002,
+    2700003,
+    2700004
+  ],
+  "evaluation_seconds": 1920,
+  "exploration": "same decay to .05 by step24000 for all budgets",
+  "limits": "12x larger tabular representation; equal environment budget, not equal visits per state; no identity memory or opponent model",
+  "source_hash": "0acfd359462e135f8d43420a8df89b00a7dcc2a066ac7391d568fa0282003c50"
+}
