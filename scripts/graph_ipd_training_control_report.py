@@ -42,7 +42,7 @@ OUT.mkdir(exist_ok=True);fig.tight_layout();fig.savefig(OUT/'comparison.png',dpi
 (OUT/'result.json').write_text(json.dumps(dict(status='Completed frozen5k training-regime comparison',conditions=result,
     definitions={'LL':'learned matching in training and evaluation','LR':'learned matching in training, uniform matching in evaluation','RR':'uniform matching in training and evaluation'},
     limits=['One training seed per condition and regime','Eight evaluation worlds are not independent training seeds','Early fixed checkpoint, not convergence','Full learning-regime contrast changes experience distribution; not causal mediation or intrinsic preferences','Global history access remains']),indent=2))
-sections=''
+sections='<section><h2>מה התוצאה מלמדת כרגע?</h2><p>בנקודת השמירה הזו, האימון וההפעלה עם בחירת שותפים נלמדת הניבו יותר שיתוף פעולה ותשלום אישי ממוצע גבוה יותר מאימון והפעלה אקראיים. לכל 32 הזהויות בכל מסלול היה שיפור בתשלום המצטבר בממוצע על שמונת העולמות.</p><p>עם זאת, כאשר שתי האוכלוסיות נבחנות תחת בחירה אקראית, כיוון ההפרש אינו עקבי: במקור יש יתרון קטן לאימון עם בחירה נלמדת, ובמסלול המתוקן היתרון הפוך. לכן אין כאן ראיה עקבית לנטייה כללית יותר לעזור שמועברת לכלל מפגש אחר. יש ראיה לתועלת של מערכת הלמידה ובחירת השותפים בתנאים שנבדקו. זו אינה הוכחה שמנגנון אחד לבדו מסביר הכול.</p><p>ההשוואה מוקדמת ומבוססת על זרע אימון אחד בכל תנאי. אין להשליך ממנה על נקודות שמירה מאוחרות או אוכלוסיות אחרות.</p></section>'
 for condition,data in result.items():
     name='הקוד המקורי' if condition=='original' else 'שני התיקונים';s=data['summary']
     sections+=f'<section><h2>{name}</h2>'

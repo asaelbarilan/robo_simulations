@@ -2,6 +2,66 @@
 
 Living research status, 2026-12-06. The goal remains active. No thesis or novelty claim is selected. This is an evidence map, not a new definition of success.
 
+## Reproduction evidence added on 6 December 2026
+
+The table below this section records the earlier robotic facility work. It must
+not be read as a completed audit of the later paper reproductions.
+
+- **Anchor exploration paper:** partial reconstruction only. Its prescribed
+  altruistic weights and trajectory sharing do not demonstrate learned helping
+  from private rewards without communication. Published-figure reproduction is
+  still incomplete.
+- **SocialJax CleanUp and Harvest:** private-reward configurations were trained,
+  at budgets much smaller than the paper's. CleanUp did not establish useful
+  helping; Harvest often exhausted the resource. These are bounded findings,
+  not evidence that cooperation cannot be learned. See
+  [the discount study](../examples/socialjax_horizon_study_v1/index.html).
+- **Graph-IPD:** original source and an explicitly corrected variant were run
+  through a documented synchronous adapter. At the fixed20k checkpoint, frozen
+  learned partner choice produced .3868/.7048 cooperative-action fractions
+  (original/corrected), versus .1217/.3186 with random partners for the same
+  player weights. Every player improved cumulative private return in every one
+  of eight evaluation worlds per condition. This is **one trained population
+  per condition**, not eight training replications. The original's cooperation
+  declined from its5k checkpoint; stability is not established. See
+  [the20k evaluation](../examples/graph_ipd_eval20000_comparison_v1/index.html).
+- The global history input is material: shuffling its candidate association
+  produces behavior close to uniform matching, as expected analytically from
+  the selector's permutation equivariance. This is a consistency control, not
+  independent evidence of emergence. See
+  [information control](../examples/graph_ipd_information_control5000_v1/index.html).
+- A **random-matching-trained baseline** has passed initialization, reward,
+  valid-partner, and training-update checks. Its frozen5k evaluation is complete:
+  original cooperation LL/LR/RR=.5541/.2798/.2470; corrected
+  .5207/.2514/.2844 (first letter is learned/random training matching, second
+  is evaluation matching). LL improves every player's mean cumulative return
+  versus RR in these populations. Under common random matching, LR minus RR
+  changes sign across source/corrected conditions, so there is no consistent
+  transfer advantage of the learned-selection-trained player population at
+  this checkpoint. See [training-regime comparison](../examples/graph_ipd_training_control5000_v1/index.html).
+  Long training, additional checkpoints and independent training seeds remain
+  incomplete; this is not a generalization or convergence result.
+- A **single-action counterfactual instrument** passed exact identity replay,
+  all64 prefix action/selection hashes, immediate material effects, and
+  per-player reward accounting. The declared20k mechanism study is running.
+  Instrument validation is not evidence of long-run sacrifice or reciprocity.
+
+### Remaining requirements and the evidence needed
+
+| Requirement | Evidence still needed |
+|---|---|
+| Learning-regime effect | Completed matched random-trained versus learned-selection-trained comparisons, with all declared seeds/checkpoints retained |
+| Stable private-reward helping | Later fixed checkpoints, independent training populations, and continued learning with changing partners; frozen evaluation alone is insufficient |
+| Personal cost versus future return | Completed paired action study, then repeated stochastic continuations from the same states where variability requires them; one realized future is not an expected value |
+| No-communication robotic relevance | Explicit local sensing and memory during training, with visibility and information constraints; both matrix-game global histories and facility recipient gauges are currently idealized |
+| Physical task dependence | Travel, service capacity, battery/risk/agent-loss mechanisms and valid self-service/dependency controls in the existing3D simulator; unlimited simultaneous invitations do not establish this |
+| Cross-population cooperation | Frozen cross-seed compatibility followed by actual adaptation to new learning partners; neither is established by same-population evaluation |
+| Reviewable demonstration | An honest3D trace/video of the tested learned policies and conditions, linked to results; a matrix-game plot cannot stand in for this |
+
+The current matrix-game evidence supports useful learned partner choice under
+the tested information and interaction rules. It does not complete the robotic
+goal, establish an intrinsic altruistic objective, or settle a thesis question.
+
 | Requirement | Current evidence | What it does not establish |
 |---|---|---|
 | Personal reward only | Source and accounting audits: own deliveries minus own service costs; all actors learn | Internal motivation cannot be read from reward bookkeeping alone |

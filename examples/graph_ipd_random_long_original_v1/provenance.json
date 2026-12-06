@@ -1,0 +1,23 @@
+{
+  "commit": "00ef417f60053569175b2b50d0f0e25ff8eb7007",
+  "source_config": "configs/paper/ps_len5_noid.yaml",
+  "runner_sha256": "96684a180000b26c0266716499c0f28a95aa4a63fead552f812961c8a1234b3e",
+  "python": "3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]",
+  "torch": "1.10.2+cpu",
+  "ray": "2.0.1",
+  "numpy": "1.19.5",
+  "paper_pilot": true,
+  "long_run": true,
+  "pid": 655,
+  "frozen": false,
+  "replay": false,
+  "fix_loss": false,
+  "fix_order": false,
+  "frozen_intervention": null,
+  "overrides": [
+    "200000 rounds; 3 repetitions; sequential execution; original model export disabled; fixed policy snapshots enabled only for long-run harness"
+  ],
+  "matching_during_training": "uniform_random",
+  "control_script_sha256": "fe2eebb66a1ab7b038f4a175e38174460d01746d75f57897ef1a7278cf686f09",
+  "random_matching_scope": "Selector sample_policy bypassed for every training choice; player updates/material rewards/observations untouched. Selector objects continue updating but their weights are unused; evaluate this population only with mode=random."
+}
