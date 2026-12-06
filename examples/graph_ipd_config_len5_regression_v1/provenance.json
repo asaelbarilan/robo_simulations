@@ -1,0 +1,24 @@
+{
+  "commit": "00ef417f60053569175b2b50d0f0e25ff8eb7007",
+  "source_config": "configs/paper/ps_len5_noid.yaml",
+  "runner_sha256": "96684a180000b26c0266716499c0f28a95aa4a63fead552f812961c8a1234b3e",
+  "python": "3.9.25 (main, Oct 31 2025, 23:00:23) \n[Clang 21.1.4 ]",
+  "torch": "1.10.2+cpu",
+  "ray": "2.0.1",
+  "numpy": "1.19.5",
+  "paper_pilot": true,
+  "long_run": true,
+  "pid": 9350,
+  "frozen": false,
+  "replay": false,
+  "fix_loss": false,
+  "fix_order": false,
+  "frozen_intervention": null,
+  "overrides": [
+    "1000 rounds; 1 repetitions; sequential execution; original model export disabled; fixed policy snapshots enabled only for long-run harness"
+  ],
+  "source_config_sha256": "18f4c92799ec936e34424b6caa7a03e504d33eea61cc687edb1d592fad8c380a",
+  "configuration_wrapper_sha256": "41e1426185f6c3fd557e5b2518d0176e80dd8fd5f2b8e721d23c78af3f97a88d",
+  "state_dimension": 10,
+  "configuration_scope": "Actual author configuration; only history length and explicit identity differ from length5/noidentity"
+}
