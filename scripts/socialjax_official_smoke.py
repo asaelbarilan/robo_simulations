@@ -12,6 +12,7 @@ def option(name, default):
     return sys.argv[sys.argv.index(name)+1] if name in sys.argv else default
 SEED=int(option('--seed',42))
 TRAIN_STEPS=int(option('--steps',800000))
+GAMMA_OVERRIDE=float(option('--gamma',.99)) if '--gamma' in sys.argv else None
 os.environ['JAX_PLATFORMS']='cuda,cpu' if USE_GPU else 'cpu'
 os.environ.setdefault('XLA_PYTHON_CLIENT_PREALLOCATE','false')
 os.environ['WANDB_MODE']='disabled'
@@ -32,6 +33,9 @@ if GPU_TRAIN:
     assert INDEPENDENT and not EPISODE_CHECK and not GPU_CHECK
     assert TRAIN_STEPS>0 and TRAIN_STEPS%8000==0
     OUT=ROOT/f'examples/socialjax_private_{TRAIN_STEPS}_seed{SEED}_v1'
+    if GAMMA_OVERRIDE is not None:
+        assert 0<GAMMA_OVERRIDE<1
+        OUT=ROOT/f'examples/socialjax_private_{TRAIN_STEPS}_seed{SEED}_gamma{str(GAMMA_OVERRIDE).replace(".","p")}_v1'
 sys.path.insert(0,str(SOURCE))
 import jax
 import numpy as np
@@ -68,6 +72,7 @@ def main():
             assert all(d.platform=='gpu' for d in jax.devices())
         assert not config['ENV_KWARGS']['shared_rewards']
         config['PARAMETER_SHARING']=not INDEPENDENT
+        if GAMMA_OVERRIDE is not None:config['GAMMA']=GAMMA_OVERRIDE
         effective_reward_flags=require_private_reward(socialjax.make(config['ENV_NAME'],**config['ENV_KWARGS']))
         module=importlib.import_module(f'algorithms.IPPO.ippo_cnn_{name}')
         protocol=dict(source_commit=commit,source_dirty=False,task=name,

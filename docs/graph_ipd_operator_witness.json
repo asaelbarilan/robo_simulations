@@ -1,0 +1,121 @@
+{
+  "source_commit": "00ef417f60053569175b2b50d0f0e25ff8eb7007",
+  "torch_version": "2.6.0+cu124",
+  "dqn_sha256": "b06611181b477e191b0b1fb922846ee970d4d661a7730d279233e9fa123880e2",
+  "status": "Source expressions and tensor/loop witnesses only; full Ray actor execution still required",
+  "broadcast_shape": [
+    3,
+    3
+  ],
+  "aligned_shape": [
+    3,
+    1
+  ],
+  "broadcast_loss": 10.333333015441895,
+  "aligned_loss": 9.0,
+  "broadcast_gradient": [
+    [
+      -2.6666667461395264
+    ],
+    [
+      -2.0
+    ],
+    [
+      -1.3333333730697632
+    ]
+  ],
+  "aligned_gradient": [
+    [
+      -2.0
+    ],
+    [
+      -2.0
+    ],
+    [
+      -2.0
+    ]
+  ],
+  "pairing_example": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "state_action_event_order": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  ],
+  "reward_event_order": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  ],
+  "mismatched_agents": [
+    1,
+    2
+  ],
+  "limitation": "Does not measure impact on the published cooperation results. Preserve original reproduction and corrected variant separately."
+}

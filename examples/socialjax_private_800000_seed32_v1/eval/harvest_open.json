@@ -1,0 +1,310 @@
+{
+  "status": "Reduced-budget frozen evaluation; no convergence or altruism claim",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "76f87d9065c5bb0684d826b83e27225accea4c12ebc47a25ed343fa951808bf1",
+  "task": "harvest_open",
+  "seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "steps_per_episode": 1000,
+  "intervention": "none",
+  "rng": "Separate sequential per-agent action keys, matching author evaluation; training uses shared keys",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "harvest_open",
+      "seed": 27001,
+      "policy": "initial",
+      "returns_by_agent": [
+        112.0,
+        280.0,
+        77.0,
+        35.0,
+        98.0,
+        119.0,
+        189.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 10.53817818999994,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 37
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27001,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        84.0,
+        35.0,
+        147.0,
+        77.0,
+        56.0,
+        105.0,
+        70.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6432873900000686,
+      "first_zero_stock_step": 153,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27002,
+      "policy": "initial",
+      "returns_by_agent": [
+        42.0,
+        329.0,
+        63.0,
+        329.0,
+        0.0,
+        245.0,
+        91.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6673226179999574,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 30
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27002,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        84.0,
+        133.0,
+        35.0,
+        105.0,
+        77.0,
+        84.0,
+        70.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6819904600000655,
+      "first_zero_stock_step": 284,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27003,
+      "policy": "initial",
+      "returns_by_agent": [
+        105.0,
+        294.0,
+        0.0,
+        210.0,
+        70.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6691695300000902,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 45
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27003,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        161.0,
+        175.0,
+        84.0,
+        140.0,
+        42.0,
+        21.0,
+        84.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6919846069999949,
+      "first_zero_stock_step": 845,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27004,
+      "policy": "initial",
+      "returns_by_agent": [
+        203.0,
+        189.0,
+        175.0,
+        0.0,
+        0.0,
+        224.0,
+        98.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6707589070000495,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 39
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27004,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        91.0,
+        168.0,
+        0.0,
+        91.0,
+        70.0,
+        84.0,
+        105.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6882942759999651,
+      "first_zero_stock_step": 263,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27005,
+      "policy": "initial",
+      "returns_by_agent": [
+        231.0,
+        147.0,
+        84.0,
+        266.0,
+        70.0,
+        133.0,
+        168.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6782628650000788,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 49
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27005,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        49.0,
+        252.0,
+        168.0,
+        14.0,
+        21.0,
+        133.0,
+        77.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6707123689999435,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 3
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27006,
+      "policy": "initial",
+      "returns_by_agent": [
+        84.0,
+        0.0,
+        0.0,
+        21.0,
+        224.0,
+        84.0,
+        462.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6605198679999376,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 38
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27006,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        126.0,
+        105.0,
+        56.0,
+        133.0,
+        70.0,
+        98.0,
+        35.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6607467850000148,
+      "first_zero_stock_step": 530,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27007,
+      "policy": "initial",
+      "returns_by_agent": [
+        42.0,
+        350.0,
+        84.0,
+        273.0,
+        56.0,
+        105.0,
+        21.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6623363309998922,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 50
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27007,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        119.0,
+        112.0,
+        35.0,
+        56.0,
+        49.0,
+        105.0,
+        56.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6981962950000025,
+      "first_zero_stock_step": 295,
+      "final_preterminal_stock": 0
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27008,
+      "policy": "initial",
+      "returns_by_agent": [
+        224.0,
+        7.0,
+        189.0,
+        189.0,
+        147.0,
+        35.0,
+        210.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6734256619999996,
+      "first_zero_stock_step": null,
+      "final_preterminal_stock": 32
+    },
+    {
+      "task": "harvest_open",
+      "seed": 27008,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        63.0,
+        56.0,
+        140.0,
+        189.0,
+        70.0,
+        42.0,
+        49.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.6692159189999529,
+      "first_zero_stock_step": 181,
+      "final_preterminal_stock": 0
+    }
+  ]
+}

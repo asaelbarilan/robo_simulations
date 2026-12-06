@@ -1,0 +1,41 @@
+{
+  "task": "harvest_open",
+  "training_seeds": [
+    30,
+    31,
+    32
+  ],
+  "gammas": [
+    0.99,
+    0.999
+  ],
+  "steps_per_run": 800000,
+  "evaluation_seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "reward": "Unmodified own material rewards; all social flags disabled",
+  "selection": "Final policy at fixed budget; no best-checkpoint or best-seed selection",
+  "primary": [
+    "undiscounted personal returns",
+    "undiscounted team return as descriptive sum",
+    "resource extinction frequency and time"
+  ],
+  "secondary": "Score EVERY policy using both gamma=.99 and gamma=.999 for a common comparison",
+  "reuse": "Seed30 gamma=.99 completed before this study; all other runs newly trained. Evaluation seeds are development seeds already used, not a protected held-out test.",
+  "controls": "Matched initialization seeds, env batch, rollout length, optimizer, budget, GAE lambda, local observations; only gamma differs within pairs",
+  "limits": [
+    "Three training seeds are exploratory",
+    "Shorter budget and smaller batch than paper",
+    "Gamma changes return/advantage estimation, not memory or social preference",
+    "Resource restraint alone is not evidence of altruistic preferences",
+    "GAE lambda remains .95; a larger gamma does not guarantee adequate long-range credit assignment",
+    "Pinned author release contains reported agent-overlap issue"
+  ]
+}

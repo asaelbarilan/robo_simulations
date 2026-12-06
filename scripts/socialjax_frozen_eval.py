@@ -31,6 +31,7 @@ def main():
     no_clean='--disable-clean' in sys.argv
     custom=sys.argv[sys.argv.index('--run')+1] if '--run' in sys.argv else None
     ecology='--ecology' in sys.argv
+    observe_stock=task=='harvest_open'
     if ecology:assert custom and task=='harvest_open' and not no_clean
     assert not (custom and official)
     if no_clean:assert (official or custom) and task=='cleanup'
@@ -89,7 +90,7 @@ def main():
             key,step_key=jax.random.split(key)
             intended=jnp.stack(actions)
             if no_clean:actions=jnp.where(intended==8,6,intended)
-            apples=jnp.sum(state.grid==3) if ecology else jnp.asarray(-1)
+            apples=jnp.sum(state.grid==3) if observe_stock else jnp.asarray(-1)
             obs,state,reward,done,info=env.step(step_key,state,actions)
             return (key,obs,state),(jnp.asarray(reward),jnp.stack(actions),done['__all__'],intended,apples)
         _,trace=jax.lax.scan(step,(key,obs,state),None,length=1000)
@@ -110,12 +111,13 @@ def main():
             if ecology:
                 with np.load(base/'eval'/f'{task}_{seed}_{label}.npz') as reference:
                     assert np.array_equal(rewards,reference['rewards']) and np.array_equal(actions,reference['actions'])
+                row['instrumentation_preserves_actions_and_rewards']=True
+            if observe_stock:
                 zero=np.flatnonzero(apples==0)
                 row['first_zero_stock_step']=int(zero[0]) if len(zero) else None
                 row['final_preterminal_stock']=int(apples[-1])
-                row['instrumentation_preserves_actions_and_rewards']=True
             rows.append(row)
-            extra={'apples_before_step':apples} if ecology else {}
+            extra={'apples_before_step':apples} if observe_stock else {}
             np.savez_compressed(outdir/f'{task}_{seed}_{label}.npz',rewards=rewards,actions=actions,dones=dones,intended=intended,**extra)
             print(json.dumps(row),flush=True)
     result=dict(status='Author checkpoint inference only; excluded from strict private-training evidence due to TRANSFER/SVO filename collision and commit context' if official else 'Reduced-budget frozen evaluation; no convergence or altruism claim',

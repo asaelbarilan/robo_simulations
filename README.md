@@ -7,6 +7,19 @@ single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
 
 ## Paper reproduction first (6 December 2026)
 
+The [paired horizon study](examples/socialjax_horizon_study_v1/index.html)
+compares gamma=0.99 and 0.999 across three training seeds, with individual
+rewards and all other settings matched. Resource extinction occurs in 23/24
+and 24/24 evaluation episodes respectively; extending gamma alone did not
+produce persistent resource preservation at this budget. All six final policies
+and all individual-return traces are retained, without checkpoint selection.
+
+The [partner-selection source audit](examples/graph_ipd_source_audit_v1/index.html)
+prepares reproduction of Son, Hailes and Musolesi's graph-IPD study. Six effective
+paper configs use learned players/selectors and own payoffs. Observable opponent
+histories and operator/buffer-order concerns are documented; full actor-level
+verification and reproduction have not yet been performed.
+
 The [800k-step private-reward baseline report](examples/socialjax_private_800000_seed30_v1/index.html)
 adds two trained tasks, seven separate networks, one training seed, and eight
 fixed evaluation seeds. Clean Up remains at zero return. Harvest Open depletes

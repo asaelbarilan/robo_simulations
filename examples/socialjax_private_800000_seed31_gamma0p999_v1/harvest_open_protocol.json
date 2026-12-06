@@ -1,0 +1,94 @@
+{
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "source_dirty": false,
+  "task": "harvest_open",
+  "status": "Adapted GPU private-reward training; batch and LR horizon differ from paper",
+  "original_config": {
+    "LR": 0.0005,
+    "NUM_ENVS": 256,
+    "NUM_STEPS": 1000,
+    "TOTAL_TIMESTEPS": 100000000.0,
+    "UPDATE_EPOCHS": 2,
+    "NUM_MINIBATCHES": 500,
+    "GAMMA": 0.99,
+    "GAE_LAMBDA": 0.95,
+    "CLIP_EPS": 0.2,
+    "ENT_COEF": 0.01,
+    "VF_COEF": 0.5,
+    "MAX_GRAD_NORM": 0.5,
+    "ACTIVATION": "relu",
+    "REW_SHAPING_HORIZON": 2500000.0,
+    "SHAPING_BEGIN": 1000000.0,
+    "ENV_KWARGS": {
+      "num_inner_steps": 1000,
+      "shared_rewards": false,
+      "cnn": true,
+      "jit": true,
+      "num_agents": 7
+    },
+    "ANNEAL_LR": true,
+    "PARAMETER_SHARING": true,
+    "TUNE": false,
+    "SEED": 30,
+    "NUM_SEEDS": 1,
+    "GIF_NUM_FRAMES": 250,
+    "ENTITY": "",
+    "PROJECT": "socialjax",
+    "WANDB_MODE": "online",
+    "ENV_NAME": "harvest_common_open",
+    "REWARD": "individual",
+    "WANDB_TAGS": [
+      "INDIVIDUAL_REWARD"
+    ]
+  },
+  "executed_config": {
+    "LR": 0.0005,
+    "NUM_ENVS": 8,
+    "NUM_STEPS": 1000,
+    "TOTAL_TIMESTEPS": 800000,
+    "UPDATE_EPOCHS": 2,
+    "NUM_MINIBATCHES": 16,
+    "GAMMA": 0.999,
+    "GAE_LAMBDA": 0.95,
+    "CLIP_EPS": 0.2,
+    "ENT_COEF": 0.01,
+    "VF_COEF": 0.5,
+    "MAX_GRAD_NORM": 0.5,
+    "ACTIVATION": "relu",
+    "REW_SHAPING_HORIZON": 2500000.0,
+    "SHAPING_BEGIN": 1000000.0,
+    "ENV_KWARGS": {
+      "num_inner_steps": 1000,
+      "shared_rewards": false,
+      "cnn": true,
+      "jit": true,
+      "num_agents": 7
+    },
+    "ANNEAL_LR": true,
+    "PARAMETER_SHARING": false,
+    "TUNE": false,
+    "SEED": 31,
+    "NUM_SEEDS": 1,
+    "GIF_NUM_FRAMES": 250,
+    "ENTITY": "",
+    "PROJECT": "socialjax",
+    "WANDB_MODE": "disabled",
+    "ENV_NAME": "harvest_common_open",
+    "REWARD": "individual",
+    "WANDB_TAGS": [
+      "INDIVIDUAL_REWARD"
+    ]
+  },
+  "effective_reward_flags": {
+    "shared_rewards": false,
+    "svo": false,
+    "interest": false,
+    "inequity_aversion": false
+  },
+  "seed_call": "jax.random.split(PRNGKey(31),1)[0], matching author runner",
+  "code_sha256": "cbe6f2b2fa0c1cd14f9e0f5e772e554cb5d98da0c63d450596ddb5672c628486",
+  "jax_version": "0.6.2",
+  "devices": [
+    "cuda:0"
+  ]
+}

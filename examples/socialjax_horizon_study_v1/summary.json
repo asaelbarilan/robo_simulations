@@ -1,0 +1,529 @@
+{
+  "groups": [
+    {
+      "gamma": 0.99,
+      "training_seeds": 3,
+      "mean_trained_team_return": 652.4583333333334,
+      "trained_team_return_by_seed": [
+        702.625,
+        635.25,
+        619.5
+      ],
+      "total_zero_stock_episodes": 23,
+      "total_eval_episodes": 24
+    },
+    {
+      "gamma": 0.999,
+      "training_seeds": 3,
+      "mean_trained_team_return": 682.5,
+      "trained_team_return_by_seed": [
+        683.375,
+        662.375,
+        701.75
+      ],
+      "total_zero_stock_episodes": 24,
+      "total_eval_episodes": 24
+    }
+  ],
+  "runs": [
+    {
+      "seed": 30,
+      "gamma": 0.99,
+      "directory": "socialjax_private_800000_seed30_v1",
+      "initial_team_return": 1022.875,
+      "trained_team_return": 702.625,
+      "trained_mean_return_by_agent": [
+        97.125,
+        96.25,
+        58.625,
+        92.75,
+        119.0,
+        131.25,
+        107.625
+      ],
+      "initial_mean_return_by_agent": [
+        185.5,
+        169.75,
+        119.875,
+        111.125,
+        119.0,
+        134.75,
+        182.875
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 8,
+      "first_zero_steps": [
+        634,
+        401,
+        513,
+        302,
+        207,
+        399,
+        547,
+        340
+      ],
+      "final_stock_mean": 0.0,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            20.73380108192402,
+            19.121346809469276,
+            8.34611738450933,
+            11.772448238771197,
+            4.40925243428965,
+            3.070739030807939,
+            12.796593119944122
+          ],
+          "trained_by_agent": [
+            61.160943486011405,
+            69.40133391571491,
+            37.17424988651248,
+            57.522566577939926,
+            59.97442502002681,
+            57.02491383988821,
+            66.63899532825421
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            119.17358639968332,
+            109.4062969726549,
+            77.94440587871685,
+            75.0619829947602,
+            70.90480345978499,
+            70.61383554536113,
+            112.26462762598676
+          ],
+          "trained_by_agent": [
+            89.84384901554887,
+            91.33694435613562,
+            55.53470886651388,
+            87.53238136721907,
+            108.80565669944922,
+            115.63355035510425,
+            101.04430892074281
+          ]
+        }
+      }
+    },
+    {
+      "seed": 30,
+      "gamma": 0.999,
+      "directory": "socialjax_private_800000_seed30_gamma0p999_v1",
+      "initial_team_return": 1022.875,
+      "trained_team_return": 683.375,
+      "trained_mean_return_by_agent": [
+        87.5,
+        156.625,
+        76.125,
+        70.0,
+        138.25,
+        78.75,
+        76.125
+      ],
+      "initial_mean_return_by_agent": [
+        185.5,
+        169.75,
+        119.875,
+        111.125,
+        119.0,
+        134.75,
+        182.875
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 8,
+      "first_zero_steps": [
+        185,
+        552,
+        526,
+        325,
+        946,
+        563,
+        205,
+        894
+      ],
+      "final_stock_mean": 0.0,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            20.73380108192402,
+            19.121346809469276,
+            8.34611738450933,
+            11.772448238771197,
+            4.40925243428965,
+            3.070739030807939,
+            12.796593119944122
+          ],
+          "trained_by_agent": [
+            59.77165289550187,
+            73.87913838464291,
+            39.3337422392066,
+            30.83363350193189,
+            62.031817902091454,
+            38.60084119577709,
+            49.67738560893958
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            119.17358639968332,
+            109.4062969726549,
+            77.94440587871685,
+            75.0619829947602,
+            70.90480345978499,
+            70.61383554536113,
+            112.26462762598676
+          ],
+          "trained_by_agent": [
+            81.42106458594435,
+            137.96034559930746,
+            69.10176937902668,
+            61.04615402565753,
+            124.59630013566945,
+            72.15562108116254,
+            71.8082790190862
+          ]
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "gamma": 0.99,
+      "directory": "socialjax_private_800000_seed31_v1",
+      "initial_team_return": 961.625,
+      "trained_team_return": 635.25,
+      "trained_mean_return_by_agent": [
+        96.25,
+        91.875,
+        88.375,
+        103.25,
+        89.25,
+        112.0,
+        54.25
+      ],
+      "initial_mean_return_by_agent": [
+        165.375,
+        232.75,
+        89.25,
+        131.25,
+        104.125,
+        113.75,
+        125.125
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 8,
+      "first_zero_steps": [
+        178,
+        164,
+        505,
+        145,
+        195,
+        277,
+        305,
+        270
+      ],
+      "final_stock_mean": 0.0,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            17.803406140247088,
+            20.407098455811532,
+            7.761853871209951,
+            11.892839241624017,
+            4.421782805898152,
+            3.652562260660848,
+            10.976398474279874
+          ],
+          "trained_by_agent": [
+            73.49126818728062,
+            61.568634286941794,
+            59.254398025499285,
+            56.19819313406124,
+            53.470773963914645,
+            56.829507564166285,
+            37.70425194532271
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            105.99823396444667,
+            146.99774608458165,
+            58.36864731571325,
+            84.99122957772784,
+            62.82336242573615,
+            62.85020346537294,
+            79.81613853501618
+          ],
+          "trained_by_agent": [
+            92.97485466771504,
+            87.53461146381044,
+            84.57478219511259,
+            96.28961692326722,
+            84.13298901107152,
+            103.157221518202,
+            51.75718182116756
+          ]
+        }
+      }
+    },
+    {
+      "seed": 31,
+      "gamma": 0.999,
+      "directory": "socialjax_private_800000_seed31_gamma0p999_v1",
+      "initial_team_return": 961.625,
+      "trained_team_return": 662.375,
+      "trained_mean_return_by_agent": [
+        73.5,
+        132.125,
+        91.875,
+        122.5,
+        81.375,
+        95.375,
+        65.625
+      ],
+      "initial_mean_return_by_agent": [
+        165.375,
+        232.75,
+        89.25,
+        131.25,
+        104.125,
+        113.75,
+        125.125
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 8,
+      "first_zero_steps": [
+        341,
+        296,
+        286,
+        396,
+        364,
+        237,
+        774,
+        296
+      ],
+      "final_stock_mean": 0.0,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            17.803406140247088,
+            20.407098455811532,
+            7.761853871209951,
+            11.892839241624017,
+            4.421782805898152,
+            3.652562260660848,
+            10.976398474279874
+          ],
+          "trained_by_agent": [
+            53.5919505741321,
+            82.9714274729207,
+            53.072199773544554,
+            70.42369490772202,
+            46.73557175661066,
+            50.81650414331905,
+            36.53256818532021
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            105.99823396444667,
+            146.99774608458165,
+            58.36864731571325,
+            84.99122957772784,
+            62.82336242573615,
+            62.85020346537294,
+            79.81613853501618
+          ],
+          "trained_by_agent": [
+            70.61355748939827,
+            124.22656085243848,
+            85.6370820274503,
+            114.51465901589494,
+            75.4663742694316,
+            88.50652646124857,
+            61.19305785410025
+          ]
+        }
+      }
+    },
+    {
+      "seed": 32,
+      "gamma": 0.99,
+      "directory": "socialjax_private_800000_seed32_v1",
+      "initial_team_return": 935.375,
+      "trained_team_return": 619.5,
+      "trained_mean_return_by_agent": [
+        97.125,
+        129.5,
+        83.125,
+        100.625,
+        56.875,
+        84.0,
+        68.25
+      ],
+      "initial_mean_return_by_agent": [
+        130.375,
+        199.5,
+        84.0,
+        165.375,
+        83.125,
+        118.125,
+        154.875
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 7,
+      "first_zero_steps": [
+        153,
+        284,
+        845,
+        263,
+        530,
+        295,
+        181
+      ],
+      "final_stock_mean": 0.375,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            17.560200995385202,
+            20.02030954061124,
+            7.59436484917242,
+            14.364416406621089,
+            2.682891074521582,
+            3.5244363210463208,
+            10.993997556714422
+          ],
+          "trained_by_agent": [
+            72.17790606680134,
+            86.02662265076397,
+            47.93987983249227,
+            56.58930061193664,
+            39.514436315116356,
+            53.67058859461164,
+            41.67538811989121
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            86.26131023347111,
+            128.62605580365175,
+            54.625632716716524,
+            108.48800972293458,
+            48.592280912630216,
+            64.13862109976459,
+            91.10792283801429
+          ],
+          "trained_by_agent": [
+            92.9576619480196,
+            121.66987572541738,
+            77.03781702417801,
+            93.72763955377263,
+            53.58084166178685,
+            79.80646763884762,
+            62.6043589615549
+          ]
+        }
+      }
+    },
+    {
+      "seed": 32,
+      "gamma": 0.999,
+      "directory": "socialjax_private_800000_seed32_gamma0p999_v1",
+      "initial_team_return": 935.375,
+      "trained_team_return": 701.75,
+      "trained_mean_return_by_agent": [
+        102.375,
+        115.5,
+        78.75,
+        100.625,
+        130.375,
+        111.125,
+        63.0
+      ],
+      "initial_mean_return_by_agent": [
+        130.375,
+        199.5,
+        84.0,
+        165.375,
+        83.125,
+        118.125,
+        154.875
+      ],
+      "initial_zero_stock_episodes": 0,
+      "trained_zero_stock_episodes": 8,
+      "first_zero_steps": [
+        378,
+        440,
+        202,
+        260,
+        216,
+        965,
+        304,
+        752
+      ],
+      "final_stock_mean": 0.0,
+      "discounted": {
+        "0.99": {
+          "initial_by_agent": [
+            17.560200995385202,
+            20.02030954061124,
+            7.59436484917242,
+            14.364416406621089,
+            2.682891074521582,
+            3.5244363210463208,
+            10.993997556714422
+          ],
+          "trained_by_agent": [
+            72.15455840551434,
+            77.75132030513414,
+            45.37107221604755,
+            49.43827892765173,
+            66.16872177951483,
+            53.336575982225334,
+            35.31104909578329
+          ]
+        },
+        "0.999": {
+          "initial_by_agent": [
+            86.26131023347111,
+            128.62605580365175,
+            54.625632716716524,
+            108.48800972293458,
+            48.592280912630216,
+            64.13862109976459,
+            91.10792283801429
+          ],
+          "trained_by_agent": [
+            97.96050243072322,
+            107.84688896469564,
+            73.17430158578503,
+            91.10736836210269,
+            118.3271179802026,
+            99.66660438747057,
+            57.52902860203072
+          ]
+        }
+      }
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "checks": [
+      "All six planned configurations completed",
+      "Within each seed, configs differ only in gamma",
+      "Initial policies give identical actions/rewards within pairs",
+      "Own rewards only and separate networks",
+      "Checkpoint hashes and optimizer steps",
+      "All 96 evaluation traces reproduce reported individual returns",
+      "Zero apple stock remains zero until terminal boundary"
+    ]
+  },
+  "limits": [
+    "Three training seeds are exploratory",
+    "Shorter budget and smaller batch than paper",
+    "Gamma changes return/advantage estimation, not memory or social preference",
+    "Resource restraint alone is not evidence of altruistic preferences",
+    "GAE lambda remains .95; a larger gamma does not guarantee adequate long-range credit assignment",
+    "Pinned author release contains reported agent-overlap issue"
+  ]
+}
