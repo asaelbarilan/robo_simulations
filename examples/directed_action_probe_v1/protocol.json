@@ -1,0 +1,25 @@
+{
+  "source": "all 144 reset-newcomer factorial checkpoints, no performance selection",
+  "worlds": [
+    4100000,
+    4100001,
+    4100002
+  ],
+  "search_steps": 1920,
+  "horizons": [
+    1,
+    100,
+    500,
+    1920,
+    3840
+  ],
+  "gamma": 0.99,
+  "event": "first policy-selected focal service, not conditioned on usefulness or eventual return",
+  "intervention": "one initial action service versus work versus wait; all subsequent policies frozen",
+  "randomness": "common per-relative-time and per-actor random seeds across arms after initial joint decision",
+  "limits": "conditional on observed first service; finite horizon; not best response or cumulative suppression; three source seeds with correlated checkpoints/roles/worlds",
+  "hashes": {
+    "src/uavsim/directed_action_probe.py": "b4266c1790e4e066fbfd3e607035c2eec854ce007bcd20dfa1bfcd272cd6c4ce",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
