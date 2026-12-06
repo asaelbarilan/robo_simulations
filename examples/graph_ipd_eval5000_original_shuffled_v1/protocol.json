@@ -1,0 +1,28 @@
+{
+  "checkpoint": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/graph_ipd_long_original_v1/policy_rep0_round5000.pt",
+  "checkpoint_sha256": "8836d033ff031949c764763495401d6e0ab1bc4011f6d0462777fdb82272bb61",
+  "donor": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/graph_ipd_long_original_v1/policy_rep0_round5000.pt",
+  "donor_sha256": "8836d033ff031949c764763495401d6e0ab1bc4011f6d0462777fdb82272bb61",
+  "mode": "shuffled",
+  "seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007
+  ],
+  "steps": 1000,
+  "learning": false,
+  "epsilon": "Preserve stored player epsilon; selectors remain stochastic",
+  "mixed_rule": "Replace players0..15 and their selectors from donor, retain players16..31 from primary",
+  "plumbing_only": false,
+  "adaptations": [
+    "Original synchronous training loop, updates replaced by buffer reset",
+    "Original plots disabled; original per-agent/payoff summaries retained",
+    "Fresh initial histories and RNG per evaluation seed; no training history loaded"
+  ],
+  "information_control": "At every selector decision independently permute current candidate-history rows among candidate identities. Preserve history multiset, candidate set, player observations and policy weights. Separate RNG seeded by evaluation world and selector index. Evaluation intervention only, not local sensing or retraining."
+}
