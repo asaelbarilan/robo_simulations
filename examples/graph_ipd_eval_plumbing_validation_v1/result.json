@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "scope": "100 rounds, one fresh seed, 1000-round checkpoint; plumbing only, no cross-seed transfer claim",
+  "checks": [
+    "All loaded policies unchanged",
+    "Identity replacement preserves all decision hashes and recorded arrays",
+    "Random matching retains exact policy hashes while changing partner choices",
+    "Every private payoff row verified",
+    "Population mean payoff/cooperation linear identity verified"
+  ],
+  "records": [
+    {
+      "name": "graph_ipd_eval_plumbing_self_v1",
+      "cooperation": 0.29046875,
+      "payoff_per_action": -0.08381249999999998
+    },
+    {
+      "name": "graph_ipd_eval_plumbing_mixed_self_v1",
+      "cooperation": 0.29046875,
+      "payoff_per_action": -0.08381249999999998
+    },
+    {
+      "name": "graph_ipd_eval_plumbing_random_v1",
+      "cooperation": 0.26640625,
+      "payoff_per_action": -0.09343749999999998
+    }
+  ]
+}

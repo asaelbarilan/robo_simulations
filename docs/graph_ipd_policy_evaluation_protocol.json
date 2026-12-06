@@ -1,0 +1,43 @@
+{
+  "status": "Evaluation implementation under plumbing validation; no transfer finding yet",
+  "policy_selection": "Use prespecified saved milestones, never select by cooperative fraction or group payoff",
+  "modes": {
+    "self": "Frozen learned population from one training seed",
+    "mixed": "Replace players0..15 and corresponding selectors by policies trained under a distinct seed of the same condition at the same milestone",
+    "random": "Keep all learned weights but sample partners uniformly from available candidates"
+  },
+  "evaluation_seeds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007
+  ],
+  "evaluation_rounds": 1000,
+  "learning_during_evaluation": false,
+  "exploration": "Retain saved DQN epsilon and stochastic SAC selection; random condition changes selector sampling only",
+  "information": "Original globally accessible encoded candidate histories; no claim of realistic no-communication sensing",
+  "primary_measurements": [
+    "Cooperative fraction",
+    "Private cumulative return and return per interaction for every player",
+    "Interaction counts and partner-choice distribution",
+    "Differences between source-population and mixed-population evaluation"
+  ],
+  "metric_dependency": "With original donation-game payoffs and both roles counted, mean private payoff per action = -0.2 + 0.4*cooperative_fraction. These two population aggregates are algebraically redundant, not independent efficacy evidence. Per-agent distributions and trajectory counterfactuals remain needed.",
+  "interpretation": "Successful frozen cross-seed play would test compatibility of learned policies, not adaptation after meeting a new partner and not internal altruistic preferences. Distinguish from cooperative learning itself.",
+  "plumbing_controls": [
+    "Reload exact saved named parameters",
+    "Verify all parameters remain bit-identical after evaluation",
+    "Replacing half the population by identical checkpoint policies must preserve decisions and recorded outcomes",
+    "Verify every payoff row against material payoff matrix"
+  ],
+  "limitations": [
+    "Full learning runs incomplete",
+    "No genuine cross-seed checkpoint pair available yet",
+    "100-round plumbing tests are not scientific transfer experiments",
+    "No physical robot or no-communication transfer validated"
+  ]
+}

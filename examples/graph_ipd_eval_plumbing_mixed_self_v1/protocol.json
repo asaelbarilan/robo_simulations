@@ -1,0 +1,20 @@
+{
+  "checkpoint": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/graph_ipd_long_harness_check_v1/policy_rep0_round1000.pt",
+  "checkpoint_sha256": "b61af1263905bf9e58fd902d24c8b90e1e673444a5f7b464c648ebecc5d7d51a",
+  "donor": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/graph_ipd_long_harness_check_v1/policy_rep0_round1000.pt",
+  "donor_sha256": "b61af1263905bf9e58fd902d24c8b90e1e673444a5f7b464c648ebecc5d7d51a",
+  "mode": "mixed",
+  "seeds": [
+    10000
+  ],
+  "steps": 100,
+  "learning": false,
+  "epsilon": "Preserve stored player epsilon; selectors remain stochastic",
+  "mixed_rule": "Replace players0..15 and their selectors from donor, retain players16..31 from primary",
+  "plumbing_only": true,
+  "adaptations": [
+    "Original synchronous training loop, updates replaced by buffer reset",
+    "Original plots disabled; original per-agent/payoff summaries retained",
+    "Fresh initial histories and RNG per evaluation seed; no training history loaded"
+  ]
+}
