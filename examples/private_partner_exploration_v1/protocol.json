@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "actors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "steps": 30000,
+  "modes": [
+    "frozen_exploring_partners"
+  ],
+  "initial_checkpoint": 120000,
+  "focal_initialization": "zero Q; partners retain learned Q",
+  "reward": "own material only",
+  "evaluation_worlds": [
+    2500000,
+    2500001,
+    2500002,
+    2500003,
+    2500004
+  ],
+  "evaluation_seconds": 1920,
+  "selection": "all seeds and actor identities, no performance selection",
+  "limitation": "new persistent adaptation world; not a seamless mid-training replacement",
+  "source_hash": "627afe19c12fafa4aeab401069f4a91bbbe4ae7fd6f260561f76fbb60b921093"
+}
