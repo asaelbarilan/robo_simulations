@@ -1,0 +1,34 @@
+{
+  "status": "Implementation design only; no repeated-future experiment run",
+  "purpose": "Estimate conditional C-minus-D return variability from the same pre-intervention decision state rather than treating different initial worlds as repeated futures.",
+  "current_evidence": "Current action study has one realized future per state/action. Existing worlds and identities do not provide repeated futures from an identical state.",
+  "source_audit": {
+    "actor_wrapper": "scripts/graph_ipd_original_loop_smoke.py Method.remote isolates Torch, legacy NumPy, and Python random states per actor; actor objects may also own NumPy Generator instances.",
+    "runner": "research/external/graph_ipd/bin/train_ray.py owns an independent NumPy Generator for initialization, matching and order operations. Exact use depends on configuration.",
+    "network": "research/external/graph_ipd/env/agentnet.py owns another Generator; include it if the evaluated graph path uses stochastic operations.",
+    "current_intervention": "scripts/graph_ipd_action_intervention.py samples the original action, records partner and Q values, then overrides one initiator action; it does not currently fork stochastic futures."
+  },
+  "required_implementation": [
+    "Keep active evaluation scripts unchanged until their current batches terminate; introduce separately versioned repeated-future instrumentation.",
+    "Replay the exact same prefix and intervention interaction for each future index, or serialize the complete environment/history/actor state. Policy weights alone are insufficient.",
+    "Fork random streams after the entire intervention round, so the same partner, pre-action observation, original sampled action, and immediate -0.1/+0.5 effect remain fixed. The estimand is conditional on that completed round.",
+    "Enumerate every stochastic source exercised by the active configuration, including per-actor object Generators and isolated wrapper states; changing only Torch seeds is insufficient.",
+    "Within each future index, use identically initialized streams in C and D branches. Across future indices use independent deterministic seed derivations. Do not require identical downstream histories or RNG consumption after behavior diverges.",
+    "Store fork provenance, prefix decision hashes, intervention event, policy hashes, rewards for every agent and future index.",
+    "Retain all predeclared states and separately label policy-selected C states; never choose states or checkpoints by favorable group-return outcomes."
+  ],
+  "verification_before_full_run": [
+    "A no-reseed branch exactly reproduces the existing saved trajectory.",
+    "Every reseeded future retains the original prefix and immediate intervention effect.",
+    "Repeating a future index exactly reproduces its output.",
+    "Different future indices demonstrably produce different RNG states and, where policies are stochastic, differing continuations.",
+    "All trained parameters remain unchanged; all reward flags and material-payoff accounting pass."
+  ],
+  "analysis": [
+    "Estimate actor and recipient conditional mean effects and uncertainty across futures separately for each state; retain the full vector of others' effects.",
+    "Report both discounted and undiscounted horizons, and sensitivity to finite horizon.",
+    "Do not count futures or identities as independent training populations. Cross-seed claims require independent trained populations.",
+    "A negative conditional mean actor effect is not proof of an altruistic preference: approximation error, insufficient learning, and horizon truncation remain alternatives."
+  ],
+  "pending": "Future count and full execution budget must be fixed and recorded before examining any repeated-future outcomes. No claim that this design has been implemented or tested."
+}
