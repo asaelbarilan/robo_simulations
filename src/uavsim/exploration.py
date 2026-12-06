@@ -144,7 +144,28 @@ class ExplorationModel:
                 return x
         raise RuntimeError('Trajectory projection did not converge')
 
-    def projected_round(self, positions, history, mode, angles, iterations=4):
+    def warm_plan(self, previous, positions, rng, noise_std=0.):
+        """Shift a prior plan, repeat its tail, perturb and project.
+
+        This is a declared reconstruction convention. The paper mentions
+        warm-start perturbations but does not specify this shift/tail rule or
+        a noise distribution. Gaussian noise here is not an author parameter.
+        """
+        previous = np.asarray(previous, dtype=float)
+        positions = np.asarray(positions, dtype=float)
+        if previous.shape != (len(self.values), self.config.horizon, 2):
+            raise ValueError('Previous plan shape does not match configuration')
+        if positions.shape != (len(self.values), 2) or not np.isfinite(previous).all():
+            raise ValueError('Invalid positions or previous plan')
+        if not np.isfinite(positions).all() or not np.isfinite(noise_std) or noise_std < 0:
+            raise ValueError('Finite positions and nonnegative noise required')
+        shifted = np.concatenate([previous[:, 1:], previous[:, -1:]], axis=1)
+        shifted[:, 0] = positions
+        if noise_std:
+            shifted[:, 1:] += rng.normal(0, noise_std, shifted[:, 1:].shape)
+        return np.array([self.project(path, pos) for path, pos in zip(shifted, positions)])
+
+    def projected_round(self, positions, history, mode, angles, iterations=4, initial_plans=None):
         """Sequential projected ascent on the declared utility, with backtracking.
 
         Central differences avoid silently reusing inconsistent printed analytic
@@ -152,7 +173,13 @@ class ExplorationModel:
         scales match social utility. Parameters are not recovered author values.
         """
         if mode not in ('private','social','welfare'): raise ValueError(mode)
-        plans=np.array([self.candidates(p,a)[1] for p,a in zip(positions,angles)])
+        if initial_plans is None:
+            plans=np.array([self.candidates(p,a)[1] for p,a in zip(positions,angles)])
+        else:
+            plans=np.asarray(initial_plans,dtype=float).copy()
+            if plans.shape != (len(self.values),self.config.horizon,2) or not np.isfinite(plans).all():
+                raise ValueError('Invalid initial plans')
+            plans=np.array([self.project(path,pos) for path,pos in zip(plans,positions)])
         diagnostics=[]
         for i in range(len(positions)):
             def score(path):
@@ -186,8 +213,15 @@ class ExplorationModel:
             diagnostics.append(dict(agent=i,initial_score=before,final_score=score(plans[i]),accepted=accepted))
         return plans, diagnostics
 
-    def rollout(self, mode, seed=0, steps=15, optimizer='candidate', iterations=4):
+    def rollout(self, mode, seed=0, steps=15, optimizer='candidate', iterations=4,
+                warm_start=False, warm_noise_std=0.):
         if optimizer not in ('candidate','projected'): raise ValueError(optimizer)
+        if warm_start and optimizer != 'projected':
+            raise ValueError('Warm starts require projected optimization')
+        if not np.isfinite(warm_noise_std) or warm_noise_std < 0:
+            raise ValueError('Nonnegative finite warm-start noise required')
+        if warm_noise_std and not warm_start:
+            raise ValueError('Warm-start noise requires warm_start=True')
         if len(self.values) != 4:
             raise ValueError('This published-position demonstration uses four agents')
         rng = np.random.default_rng(seed)
@@ -195,12 +229,15 @@ class ExplorationModel:
         history = np.empty((0,2))
         paths, choices = [positions.copy()], []
         exposures = np.zeros(4)
+        previous = None
         for _ in range(steps):
             angles=rng.uniform(0,2*np.pi,4)
             if optimizer=='candidate':
                 plans, selected = self.plan_round(positions, history, mode, angles)
             else:
-                plans, selected = self.projected_round(positions, history, mode, angles, iterations)
+                initial = self.warm_plan(previous, positions, rng, warm_noise_std) if warm_start and previous is not None else None
+                plans, selected = self.projected_round(positions, history, mode, angles, iterations, initial)
+            previous = plans.copy()
             history = np.vstack([history, positions])
             positions = plans[:,1].copy()
             # Measured executed exposure uses executed history, never future plans.
@@ -209,6 +246,10 @@ class ExplorationModel:
             paths.append(positions.copy())
             choices.append(selected)
         coverage = self.kernel(self.grid, np.vstack([history,positions])).sum(axis=1)
-        return dict(mode=mode, seed=seed, steps=steps, optimizer=optimizer, paths=np.asarray(paths).tolist(),
+        result = dict(mode=mode, seed=seed, steps=steps, optimizer=optimizer, paths=np.asarray(paths).tolist(),
                     choices=choices, mean_uncertainty=float(np.exp(-coverage).mean()),
                     exposure=exposures.tolist(), value_weighted_exposure=float(self.values@exposures))
+        if warm_start:
+            result['warm_start'] = dict(noise_std=warm_noise_std,
+                convention='Shift previous path; repeat last waypoint; Gaussian perturbation after first round; Euclidean projection. First round retains random-direction initialization. Not recovered author settings.')
+        return result
