@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "training_seed": 30,
+      "world": 27001,
+      "trace_sha256": "5af4eee75790295e83052bad1eab1ee0627bb42639d2e9ab638edccc47ffd5bc",
+      "exact_reward_and_terminal_replay": true,
+      "private_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "training_seed": 31,
+      "world": 27001,
+      "trace_sha256": "7db27da5a1dc743583b7178bbcea04850f91cd68bf2fe8bf946f635bd1f3d1ae",
+      "exact_reward_and_terminal_replay": true,
+      "private_returns": [
+        70.0,
+        35.0,
+        63.0,
+        77.0,
+        14.0,
+        56.0,
+        42.0
+      ]
+    },
+    {
+      "training_seed": 32,
+      "world": 27001,
+      "trace_sha256": "ff66e3d17d5ffe0ef7756f8e7636d5a4417047e2ef0d1db6e46a60c5f527e0ea",
+      "exact_reward_and_terminal_replay": true,
+      "private_returns": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "frames": 250,
+  "fps": 10,
+  "frame_stride": 4,
+  "states": "Before each shown action; final terminal transition is verified but not pictured",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "platform": "gpu",
+  "first_frame_pixel_identical_to_original_renderer": true,
+  "renderer_change": "Shallow renderer copy with agent IDs and colours converted to NumPy after all simulation replays verified",
+  "selection": "First declared world27001; allthree training seeds; fixed8M final policies",
+  "limitations": [
+    "Action replay, not new learned-policy evaluation",
+    "One illustrative world, not statistical evidence",
+    "2D social dilemma benchmark, not3D robotics"
+  ]
+}

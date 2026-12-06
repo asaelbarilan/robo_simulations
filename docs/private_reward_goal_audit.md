@@ -261,3 +261,17 @@ change. This is not a refutation or full reproduction of the paper: only
 Warm shift/noise details are our convention; social utility remains prescribed.
 Historical pilot report now explicitly directs readers to current results.
 See [initialization report](../examples/anchor_warm_start_study_v1/index.html).
+
+
+## Verified benchmark visualization
+
+A25second video shows allthree8M CleanUp seeds in the first predefined
+evaluation world27001. Stored actions replayed with the exact RNG split
+schedule. GPU replay matched all1000 per-agent reward vectors and terminal
+flags for all3seeds. CPU replay failed seed31 equality; cause not established.
+The original slow renderer was stopped, partial files preserved. A shallow
+render-only copy with NumPy agent IDs/colours produced an identical first
+frame and all250 frames. MP4 metadata and mobile browser video loading passed.
+This is action replay in the official2D benchmark, not new policy evaluation,
+statistical evidence or the required native3D robotics demonstration.
+See [replay](../examples/socialjax_saved_replay_v2/index.html).
