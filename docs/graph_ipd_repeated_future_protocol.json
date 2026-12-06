@@ -1,0 +1,23 @@
+{
+  "status": "Fixed exploratory protocol declared after single-future study and before repeated-future study outcomes",
+  "checkpoint_round": 20000,
+  "training_repetition": 0,
+  "conditions": ["original", "corrected"],
+  "agent_ids": [0, 4, 8, 12, 16, 20, 24, 28],
+  "worlds": [10000, 10001, 10002, 10003],
+  "future_indices": [0, 1, 2, 3, 4, 5, 6, 7],
+  "actions": [0, 1],
+  "intervention_round": 101,
+  "total_rounds": 1100,
+  "horizons": [1, 10, 100, 1000],
+  "discounts": [1.0, 0.99],
+  "future_seed_rule": "20000 + (agent_id*4 + world-10000)*8 + future_index; same seed in C/D and source/corrected conditions, distinct for every state/future",
+  "selection": "All states from prior declared single-future study, not selected by payoff sign or helping; all eight futures retained",
+  "estimand": "Conditional C-minus-D private returns given fixed original prefix and completed intervention round; fork at round102",
+  "primary": "Per-state actor and others-total mean effects over eight paired futures, with raw future values and uncertainty; separate originally policy-selected helping subset",
+  "uncertainty": "Report sample standard deviation and Monte Carlo standard error across paired futures, alongside all eight values. Do not treat a mean sign or two-standard-error interval as proof of expected optimality or sacrifice.",
+  "checks": ["No reseed before fork", "Prefix and intervention event agree with stored single-future reference", "Immediate actor-.1 and recipient+.5", "Same fork RNG hashes within C/D", "All parameters frozen", "Per-agent material accounting", "All predefined states and futures retained"],
+  "limits": ["Eight futures may be insufficient for small effects or heavy-tailed continuations", "One trained population per condition, not independent future populations", "32 states share agents and histories; do not pool them as independent training trials", "Global histories and unlimited matching; not a robotic implementation", "Frozen partners are responsive but do not continue learning", "Finite horizons and different discounting can change signs", "States previously inspected; exploratory follow-up rather than an untouched confirmatory sample"],
+  "resource_scope": "1024 single-world evaluations,1100 rounds each; two CPU-only batch processes, no GPU or cloud compute",
+  "stopping": "Complete every declared case or record operational failure; no early stopping for favorable outcomes"
+}
