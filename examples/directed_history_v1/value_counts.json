@@ -1,0 +1,34 @@
+[
+  {
+    "selection": "random",
+    "steps": 30000,
+    "events": 135,
+    "strict": 69,
+    "all_zero": 66,
+    "initial_context": 64
+  },
+  {
+    "selection": "random",
+    "steps": 120000,
+    "events": 167,
+    "strict": 103,
+    "all_zero": 64,
+    "initial_context": 64
+  },
+  {
+    "selection": "learned",
+    "steps": 30000,
+    "events": 389,
+    "strict": 255,
+    "all_zero": 134,
+    "initial_context": 112
+  },
+  {
+    "selection": "learned",
+    "steps": 120000,
+    "events": 196,
+    "strict": 84,
+    "all_zero": 112,
+    "initial_context": 112
+  }
+]

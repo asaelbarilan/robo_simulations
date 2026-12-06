@@ -1,0 +1,74 @@
+[
+  {
+    "selection": "random",
+    "history": false,
+    "steps": 30000,
+    "mean_material": 4691.312000000004,
+    "services": 10033,
+    "feasible_services": 0,
+    "seeds_with_feasible_service": 0
+  },
+  {
+    "selection": "random",
+    "history": false,
+    "steps": 120000,
+    "mean_material": 3569.936000000003,
+    "services": 7319,
+    "feasible_services": 0,
+    "seeds_with_feasible_service": 0
+  },
+  {
+    "selection": "random",
+    "history": true,
+    "steps": 30000,
+    "mean_material": 1698.2880000000005,
+    "services": 3097,
+    "feasible_services": 135,
+    "seeds_with_feasible_service": 5
+  },
+  {
+    "selection": "random",
+    "history": true,
+    "steps": 120000,
+    "mean_material": 1877.0400000000002,
+    "services": 2985,
+    "feasible_services": 167,
+    "seeds_with_feasible_service": 5
+  },
+  {
+    "selection": "learned",
+    "history": false,
+    "steps": 30000,
+    "mean_material": 1755.792,
+    "services": 9873,
+    "feasible_services": 0,
+    "seeds_with_feasible_service": 0
+  },
+  {
+    "selection": "learned",
+    "history": false,
+    "steps": 120000,
+    "mean_material": 2919.7599999999998,
+    "services": 5715,
+    "feasible_services": 0,
+    "seeds_with_feasible_service": 0
+  },
+  {
+    "selection": "learned",
+    "history": true,
+    "steps": 30000,
+    "mean_material": 2098.064,
+    "services": 4431,
+    "feasible_services": 389,
+    "seeds_with_feasible_service": 5
+  },
+  {
+    "selection": "learned",
+    "history": true,
+    "steps": 120000,
+    "mean_material": 676.1600000000001,
+    "services": 960,
+    "feasible_services": 196,
+    "seeds_with_feasible_service": 5
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "name": "random_history0_seed1301",
+    "selection": "random",
+    "history": false,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4771.760000000007,
+        "services": 2093,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 4336.800000000003,
+        "services": 1710,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "random_history0_seed1302",
+    "selection": "random",
+    "history": false,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4656.800000000005,
+        "services": 1980,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 4569.600000000004,
+        "services": 1930,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "random_history0_seed1303",
+    "selection": "random",
+    "history": false,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4621.760000000004,
+        "services": 1918,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 4638.880000000005,
+        "services": 1994,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "random_history0_seed1304",
+    "selection": "random",
+    "history": false,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4784.560000000005,
+        "services": 2113,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 4224.640000000004,
+        "services": 1682,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "random_history0_seed1305",
+    "selection": "random",
+    "history": false,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4621.680000000005,
+        "services": 1929,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 79.76,
+        "services": 3,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "random_history1_seed1301",
+    "selection": "random",
+    "history": true,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4096.080000000002,
+        "services": 1549,
+        "feasible_services": 41
+      },
+      {
+        "steps": 120000,
+        "material": 3686.0,
+        "services": 1275,
+        "feasible_services": 22
+      }
+    ]
+  },
+  {
+    "name": "random_history1_seed1302",
+    "selection": "random",
+    "history": true,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 102.16,
+        "services": 13,
+        "feasible_services": 13
+      },
+      {
+        "steps": 120000,
+        "material": 102.16,
+        "services": 13,
+        "feasible_services": 13
+      }
+    ]
+  },
+  {
+    "name": "random_history1_seed1303",
+    "selection": "random",
+    "history": true,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 4066.0800000000017,
+        "services": 1504,
+        "feasible_services": 55
+      },
+      {
+        "steps": 120000,
+        "material": 123.44000000000001,
+        "services": 17,
+        "feasible_services": 12
+      }
+    ]
+  },
+  {
+    "name": "random_history1_seed1304",
+    "selection": "random",
+    "history": true,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 120.96,
+        "services": 18,
+        "feasible_services": 13
+      },
+      {
+        "steps": 120000,
+        "material": 2130.0800000000004,
+        "services": 604,
+        "feasible_services": 25
+      }
+    ]
+  },
+  {
+    "name": "random_history1_seed1305",
+    "selection": "random",
+    "history": true,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 106.16,
+        "services": 13,
+        "feasible_services": 13
+      },
+      {
+        "steps": 120000,
+        "material": 3343.5200000000004,
+        "services": 1076,
+        "feasible_services": 95
+      }
+    ]
+  },
+  {
+    "name": "learned_history0_seed1301",
+    "selection": "learned",
+    "history": false,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 947.4399999999999,
+        "services": 3697,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 3260.0800000000004,
+        "services": 1229,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_history0_seed1302",
+    "selection": "learned",
+    "history": false,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 1061.1199999999994,
+        "services": 2596,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 4479.76,
+        "services": 1393,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_history0_seed1303",
+    "selection": "learned",
+    "history": false,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 3294.6400000000003,
+        "services": 1027,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 3485.7599999999998,
+        "services": 2058,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_history0_seed1304",
+    "selection": "learned",
+    "history": false,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 2874.0,
+        "services": 1125,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 3300.4,
+        "services": 1035,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_history0_seed1305",
+    "selection": "learned",
+    "history": false,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 601.7599999999996,
+        "services": 1428,
+        "feasible_services": 0
+      },
+      {
+        "steps": 120000,
+        "material": 72.8,
+        "services": 0,
+        "feasible_services": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_history1_seed1301",
+    "selection": "learned",
+    "history": true,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 1188.56,
+        "services": 1203,
+        "feasible_services": 45
+      },
+      {
+        "steps": 120000,
+        "material": 110.32000000000001,
+        "services": 21,
+        "feasible_services": 21
+      }
+    ]
+  },
+  {
+    "name": "learned_history1_seed1302",
+    "selection": "learned",
+    "history": true,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 536.7199999999998,
+        "services": 301,
+        "feasible_services": 22
+      },
+      {
+        "steps": 120000,
+        "material": 141.52,
+        "services": 31,
+        "feasible_services": 26
+      }
+    ]
+  },
+  {
+    "name": "learned_history1_seed1303",
+    "selection": "learned",
+    "history": true,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 2808.0800000000004,
+        "services": 1039,
+        "feasible_services": 173
+      },
+      {
+        "steps": 120000,
+        "material": 123.44000000000001,
+        "services": 27,
+        "feasible_services": 27
+      }
+    ]
+  },
+  {
+    "name": "learned_history1_seed1304",
+    "selection": "learned",
+    "history": true,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 3367.2,
+        "services": 1060,
+        "feasible_services": 62
+      },
+      {
+        "steps": 120000,
+        "material": 149.36,
+        "services": 33,
+        "feasible_services": 26
+      }
+    ]
+  },
+  {
+    "name": "learned_history1_seed1305",
+    "selection": "learned",
+    "history": true,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 30000,
+        "material": 2589.7599999999993,
+        "services": 828,
+        "feasible_services": 87
+      },
+      {
+        "steps": 120000,
+        "material": 2856.16,
+        "services": 848,
+        "feasible_services": 96
+      }
+    ]
+  }
+]

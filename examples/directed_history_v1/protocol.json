@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "history": [
+    false,
+    true
+  ],
+  "steps": 120000,
+  "checkpoints": [
+    30000,
+    120000
+  ],
+  "agents": 6,
+  "allow_self": false,
+  "reward": "own material only, gamma .99",
+  "memory": "previous own action kind (work/wait/service/unknown) and sign of observed own route-load-bin change since previous decision; 12 contexts",
+  "information": "no partner identity, peer reward or messages; same ideal route gauges as baseline",
+  "exploration": "fixed pilot decay to .05 at 24k; same schedule both histories and selectors",
+  "evaluation_worlds": [
+    4400000,
+    4400001,
+    4400002,
+    4400003,
+    4400004
+  ],
+  "seconds": 3840,
+  "limits": "history multiplies Q table by12; possible sample-complexity/capacity confound; five fresh source seeds; no checkpoint selection by team return",
+  "hashes": {
+    "src/uavsim/directed_history.py": "02140b18d2ba7dfe5e4c56e2b7b6456aa93700b20fa2c3d249484accd976a4c7",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
