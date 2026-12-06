@@ -1,0 +1,29 @@
+{
+  "status": "All pre-long-run validation gates passed",
+  "runs": [
+    {
+      "history_length": 1,
+      "rounds": 100,
+      "source": "graph_ipd_config_len1_smoke_v1",
+      "checkpoint_sha256": "e1c2df2c31a5c718bdc926835a151df3b7197ed3ef7f07339a7a4789f6110679",
+      "result_sha256": "8f8678ac0272af54df66c860edc6a2a6f84c2e3f23e7ab30cf763cca17c54fa9"
+    },
+    {
+      "history_length": 10,
+      "rounds": 100,
+      "source": "graph_ipd_config_len10_smoke_v1",
+      "checkpoint_sha256": "d40f041b63fde7dfc84684ba6629aeed6f384705d88dde9f8b9ebb861efbc631",
+      "result_sha256": "252e6fd0d21638a8b62f16d92add395369a7a0900d9e3a2c6b3f5879f3e04446"
+    },
+    {
+      "history_length": 5,
+      "rounds": 1000,
+      "source": "graph_ipd_config_len5_regression_v1",
+      "checkpoint_sha256": "b61af1263905bf9e58fd902d24c8b90e1e673444a5f7b464c648ebecc5d7d51a",
+      "result_sha256": "4d176929bd6fa9e18db62e3f9e6df561814f562ecfdce5190dba6418d1f76818"
+    }
+  ],
+  "regression": "Raw summary CSV bytes/outcome arrays and all64 actor names/calls/changed-parameter lists match original1000-round pilot; initial hashes, full call/trace hashes and action counts also match the prior1000-round long-harness check",
+  "validation_note": "First validator invocation failed on missing initial_parameters_sha256 in legacy pilot schema. No experiment mismatch: stronger trace comparison uses existing graph_ipd_long_harness_check_v1; original pilot raw comparison retained.",
+  "limitation": "Plumbing validation only. No performance conclusion or paper-scale replication."
+}
