@@ -1,0 +1,18 @@
+{
+  "status": "Prespecified before inspecting control outcomes; evaluation launched",
+  "checkpoint_round": 5000,
+  "training_seed": 0,
+  "conditions": ["original", "corrected"],
+  "evaluation_seeds": [10000,10001,10002,10003,10004,10005,10006,10007],
+  "rounds_per_world": 1000,
+  "intervention": "Independently permute candidate histories among candidate identities at every selector sampling call. Keep actual player observations unchanged.",
+  "preserved": ["Candidate set and history multiset", "All 64 learned parameter sets", "Original material rewards", "Original player observations", "No learning during evaluation"],
+  "rng": "Independent NumPy generator for each selector: evaluation_seed * 1000 + interleaved_actor_index; policy RNG not consumed by permutation",
+  "checks": ["No mutation of input state", "Exact row-multiset preservation", "Deterministic transformation for fixed seed", "32 selector audit records per world, each1000 calls and31000 candidate rows", "All weights unchanged and matching previous self/random evaluations", "Per-agent material-payoff accounting"],
+  "comparisons": ["Learned selector with accurate history mapping", "Same selector with shuffled mapping", "Previously evaluated uniform random selector"],
+  "analytical_prediction": "The original no-ID SAC selector scores each candidate row using a shared network then normalizes across candidates (models/ray/sac.py forward, lines181-189). It is permutation equivariant. Averaging an independent uniform permutation of the candidate rows assigns each physical candidate expected probability (sum_j p_j)/31 = 1/31. Therefore this intervention has the same marginal matching law as uniform random matching; finite trajectory realizations need not coincide. Its role is implementation/information-dependency validation, not a new independent scientific comparison.",
+  "source_information_audit": {"global_history": "bin/train_ray.py lines510-515 gathers produce_state from every agent", "selector_access": "bin/train_ray.py partner selection passes states_for_op and all connected candidates to each selector", "player_access": "bin/train_ray.py states_selected indexes the selected partner's true encoded history", "robotics_gap": "No-ID does not mean no communication: this implementation supplies globally collected histories. A robot extension needs explicit local sensing and memory and must be trained with that observation model, not only tested with corrupted information."},
+  "measurements": ["Cooperative action fraction in each world", "Every player's cumulative material return", "Every player's return per interaction", "Interaction counts"],
+  "interpretation": "A loss under this intervention supports dependence on accurate candidate-history mapping in frozen populations. A null result need not show information is unnecessary during learning.",
+  "limitations": ["Evaluation-time information corruption, not training with local observations", "Players still see true opponent history", "Not a no-communication robotics model", "One training population per condition", "Fresh independent uniform permutations may make selection effectively uniform in expectation; random-selection comparison is a consistency control, not a separate emergence claim", "No claim of intrinsic altruistic preference"]
+}

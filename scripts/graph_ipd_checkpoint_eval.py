@@ -3,12 +3,13 @@ from pathlib import Path
 import argparse,json,hashlib,types,copy
 p=argparse.ArgumentParser()
 p.add_argument('--checkpoint',required=True);p.add_argument('--donor')
-p.add_argument('--mode',choices=['self','mixed','random'],default='self')
+p.add_argument('--mode',choices=['self','mixed','random','shuffled'],default='self')
 p.add_argument('--steps',type=int,default=1000);p.add_argument('--seeds',default='10000,10001,10002,10003,10004,10005,10006,10007')
 p.add_argument('--out',required=True);p.add_argument('--plumbing-self-donor',action='store_true')
 args=p.parse_args()
 import graph_ipd_original_loop_smoke as h
 import torch,numpy as np
+from graph_ipd_information_control import install_shuffled_selector
 from omegaconf import OmegaConf
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'examples'/args.out
@@ -44,6 +45,9 @@ runner.tqdm=lambda values:values
 OUT.mkdir()
 protocol=dict(checkpoint=str(checkpoint),checkpoint_sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest(),donor=str(donor),donor_sha256=hashlib.sha256(donor.read_bytes()).hexdigest(),mode=args.mode,seeds=seeds,steps=args.steps,learning=False,epsilon='Preserve stored player epsilon; selectors remain stochastic',mixed_rule='Replace players0..15 and their selectors from donor, retain players16..31 from primary',plumbing_only=args.plumbing_self_donor,adaptations=['Original synchronous training loop, updates replaced by buffer reset','Original plots disabled; original per-agent/payoff summaries retained','Fresh initial histories and RNG per evaluation seed; no training history loaded'])
 (OUT/'protocol.json').write_text(json.dumps(protocol,indent=2))
+if args.mode=='shuffled':
+    protocol['information_control']='At every selector decision independently permute current candidate-history rows among candidate identities. Preserve history multiset, candidate set, player observations and policy weights. Separate RNG seeded by evaluation world and selector index. Evaluation intervention only, not local sensing or retraining.'
+    (OUT/'protocol.json').write_text(json.dumps(protocol,indent=2))
 def uniform_sample(self,state,candidates=None):return int(self.rng.choice(candidates))
 def populate(config,idx_rep,rng,game,stm):
     population,selectors=original_population(config,idx_rep,rng,game,stm)
@@ -58,6 +62,8 @@ def populate(config,idx_rep,rng,game,stm):
                 v.copy_(saved['parameters'][k])
         actor.initial={k:v.detach().clone() for k,v in params.items()}
         if args.mode=='random' and idx%2:target.sample_policy=types.MethodType(uniform_sample,target)
+        if args.mode=='shuffled' and idx%2:
+            actor.information_audit=install_shuffled_selector(target,config.iteration_modifier*1000+idx)
     return population,selectors
 runner.set_population=populate
 records=[]
@@ -77,6 +83,10 @@ try:
             for k,v in actor.initial.items():ph.update(k.encode());ph.update(v.numpy().tobytes())
             actors.append(dict(name=actor.obj.name,policy_sha256=ph.hexdigest(),decision_sha256={k:v.hexdigest() for k,v in actor.trace_hashes.items()},first_decisions={k:v[:10] for k,v in actor.trace.items()}))
         assert len(actors)==64
+        if args.mode=='shuffled':
+            audits=[actor.information_audit for actor in h.Actor.all[1::2]]
+            assert all(a['calls']==args.steps and a['candidate_rows']==31*args.steps for a in audits)
+            (out/'information_audit.json').write_text(json.dumps(audits,indent=2))
         records.append(dict(seed=seed,actors=actors,policy_unchanged=True))
     (OUT/'result.json').write_text(json.dumps(dict(status='completed frozen-policy evaluation',plumbing_only=args.plumbing_self_donor,worlds=records),indent=2))
     print(f'Completed {args.mode} evaluation: {len(records)} worlds, all policies unchanged',flush=True)
