@@ -317,3 +317,18 @@ not author-figure reproduction or learned altruism. All raw paths, reconstructed
 exposure/coverage/separation and contrasts passed verification; mobile QA
 and plot inspection passed. Exploration source edit claim released.
 See [budget sensitivity](../examples/anchor_optimizer_budget_v1/index.html).
+
+
+## Complete frozen100k training-regime comparison
+
+Sessions52443/88562 exited0; both random-trained fixed100k evaluations
+finished8 worlds with unchanged policies. LL/LR/RR cooperation original
+.557949/.257662/.023475, corrected .844098/.707037/.023475.
+Mean private returns original46.359/-193.870/-381.220, corrected
+275.278/165.630/-381.220. All32 identities improve mean private return
+in LL-RR,LR-RR and LL-LR in each condition. LR-RR gains187.35 and546.85.
+This supports a learning-regime effect in these populations beyond online
+selection, not intrinsic altruism, cross-seed robustness or convergence.
+Raw payoff accounting, provenance, checkpoint and policy hashes passed;
+mobile/desktop report and plot verified.
+See [100k regimes](../examples/graph_ipd_training_control100000_v1/index.html).
