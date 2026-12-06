@@ -1,0 +1,40 @@
+{
+  "seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "checkpoint": 120000,
+  "worlds": [
+    4500000,
+    4500001,
+    4500002,
+    4500003,
+    4500004
+  ],
+  "search_steps": 3840,
+  "branch_replicates": 3,
+  "horizons": [
+    1,
+    100,
+    500,
+    1920,
+    3840
+  ],
+  "gamma": 0.99,
+  "criterion": "first per actor service chosen while own work feasible and service Q decision margin >1e-8; no outcome selection",
+  "state": "clone physical world AND pre-decision memory; forced action updates memory to actual action",
+  "policy": "all frozen; common per-time/per-actor RNG keys across alternatives, independent branch replicate keys",
+  "limits": "conditional first-event sample; five source seeds; correlated actors/worlds; three stochastic replicates not confidence intervals",
+  "hashes": {
+    "src/uavsim/directed_history_probe.py": "52e5467bee3a35f4b5486d52097b0ce4706269869da9072b045c9a43dfe5c8ec",
+    "src/uavsim/directed_history.py": "02140b18d2ba7dfe5e4c56e2b7b6456aa93700b20fa2c3d249484accd976a4c7",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
