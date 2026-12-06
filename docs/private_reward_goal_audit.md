@@ -348,3 +348,16 @@ Random-trained policies have only unchanged edges. This is exploratory
 input-output monotonicity, not visitation-weighted evidence, independent
 replicates, causal long-run reciprocity or intrinsic preference.
 See [player diagnostic](../examples/graph_ipd_player_probe100000_v1/index.html).
+
+
+## Same-checkpoint20k response diagnostic
+
+Probe session87314 exited0. Learned original1C/18D/13conditional;
+corrected4C/8D/20conditional. Of conditional players,9/13 and18/20
+are only-positive. Original has1 only-negative and3 mixed; corrected2mixed.
+Random-trained original3C/26D/3conditional,corrected1C/22D/9conditional;
+responses have mixed signs. Contrast with100k monotonicity is within
+training trajectories, not independent populations or monotone improvement.
+Repeated-future intervention uses20k policies and cannot be explained
+using100k action rules. All32 legal histories retained, no policy updates.
+See [20k versus100k](../examples/graph_ipd_player_probe20000_v1/index.html).

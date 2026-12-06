@@ -2,6 +2,10 @@
 from pathlib import Path
 import json
 import hashlib
+import argparse
+parser = argparse.ArgumentParser()
+parser.add_argument('--round', type=int, choices=[20000, 50000, 100000, 200000], default=100000)
+ROUND = parser.parse_args().round
 import graph_ipd_original_loop_smoke as h
 import numpy as np
 import torch
@@ -10,13 +14,13 @@ from env.matgame import MatrixGameEnv
 from env.statemanager import StateManager
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / 'examples/graph_ipd_player_probe100000_v1'
+OUT = ROOT / f'examples/graph_ipd_player_probe{ROUND}_v1'
 assert not OUT.exists(), 'Do not overwrite a probe'
 results = {}
 for regime in ['learned', 'random']:
     for condition in ['original', 'corrected']:
         directory = ROOT / f'examples/graph_ipd_{"random_" if regime=="random" else ""}long_{condition}_v1'
-        path = directory / 'policy_rep0_round100000.pt'
+        path = directory / f'policy_rep0_round{ROUND}.pt'
         cfg = OmegaConf.create(json.loads((directory / 'effective_config.json').read_text()))
         assert cfg.state.len_history == 5 and cfg.state.agent_id == 'none' and cfg.state.history_type == 'single'
         stm = StateManager(cfg); states = stm.get_all_states()
@@ -25,7 +29,7 @@ for regime in ['learned', 'random']:
         for i in range(32):
             assert np.array_equal(states[i], stm.encode({'actions': [[int(v), 0] for v in bits[i]], 'ids_op': [0]*5}))
         weights = torch.load(path, map_location='cpu')
-        assert weights['round'] == 100000 and weights['repetition'] == 0
+        assert weights['round'] == ROUND and weights['repetition'] == 0
         actors = []
         for agent in range(32):
             player = h.runner.RayDQNAgent.__ray_metadata__.modified_class(agent, MatrixGameEnv(cfg.matgame), cfg, stm, name='dqn', seed_modifier=agent)
@@ -49,7 +53,7 @@ for regime in ['learned', 'random']:
         results[f'{regime}_{condition}'] = dict(checkpoint_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
             history_bits=bits.tolist(), category_counts=counts, actors=actors)
 OUT.mkdir()
-(OUT / 'result.json').write_text(json.dumps(dict(status='Complete exhaustive player diagnostic', results=results,
+(OUT / 'result.json').write_text(json.dumps(dict(status='Complete exhaustive player diagnostic', training_round=ROUND, results=results,
     limits=['All32 legal histories, not their visitation distribution', 'Greedy category describes action rule, not motive or causal reciprocity',
             'One training population per regime/condition', 'Random-training selector networks not inspected or deployed',
             'Retained epsilon is a saved non-trainable parameter; probabilities include random exploration']), indent=2))
