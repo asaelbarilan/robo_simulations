@@ -17,3 +17,11 @@ Matched controls (fresh output directories required):
   python scripts/graph_ipd_original_loop_smoke.py --paper-pilot --frozen
   python scripts/graph_ipd_frozen_control_report.py
 Frozen control replaces step_train calls by reset_buffer; parameters remain unchanged, all actions and choices are still computed from current observations. Replay saves initial hashes and per-actor action/selection traces.
+
+Explicit correction pilots (upstream checkout remains unchanged):
+  python scripts/graph_ipd_original_loop_smoke.py --paper-pilot --fix-loss
+  python scripts/graph_ipd_original_loop_smoke.py --paper-pilot --fix-order
+  python scripts/graph_ipd_original_loop_smoke.py --paper-pilot --fix-loss --fix-order
+  python scripts/graph_ipd_gradient_order_witness.py
+  python scripts/graph_ipd_corrections_report.py
+Each correction run saves an exact patch and source hashes. These are correction ablations, not source-as-written reproductions.

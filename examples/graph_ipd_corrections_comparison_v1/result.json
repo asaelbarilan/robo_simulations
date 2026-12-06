@@ -1,0 +1,288 @@
+{
+  "checks": "All initial hashes, first decisions, configurations and payoff rows verified; 999 aligned DQN updates per player in loss-corrected cases",
+  "conditions": {
+    "original": {
+      "source": "graph_ipd_original_loop_paper_pilot_replay_v1",
+      "points": [
+        {
+          "round": 100,
+          "cooperation": 0.4734375,
+          "payoff_per_action": -0.010624999999999997
+        },
+        {
+          "round": 200,
+          "cooperation": 0.45375,
+          "payoff_per_action": -0.0185
+        },
+        {
+          "round": 300,
+          "cooperation": 0.39328125,
+          "payoff_per_action": -0.042687499999999996
+        },
+        {
+          "round": 400,
+          "cooperation": 0.3296875,
+          "payoff_per_action": -0.068125
+        },
+        {
+          "round": 500,
+          "cooperation": 0.29046875,
+          "payoff_per_action": -0.0838125
+        },
+        {
+          "round": 600,
+          "cooperation": 0.30671875,
+          "payoff_per_action": -0.07731249999999999
+        },
+        {
+          "round": 700,
+          "cooperation": 0.294375,
+          "payoff_per_action": -0.08224999999999999
+        },
+        {
+          "round": 800,
+          "cooperation": 0.28515625,
+          "payoff_per_action": -0.0859375
+        },
+        {
+          "round": 900,
+          "cooperation": 0.28984375,
+          "payoff_per_action": -0.0840625
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.28625,
+          "payoff_per_action": -0.08549999999999999
+        }
+      ],
+      "aligned_shape_checks": 0
+    },
+    "loss": {
+      "source": "graph_ipd_correction_loss_v1",
+      "points": [
+        {
+          "round": 100,
+          "cooperation": 0.4890625,
+          "payoff_per_action": -0.0043749999999999995
+        },
+        {
+          "round": 200,
+          "cooperation": 0.40421875,
+          "payoff_per_action": -0.0383125
+        },
+        {
+          "round": 300,
+          "cooperation": 0.3803125,
+          "payoff_per_action": -0.047874999999999994
+        },
+        {
+          "round": 400,
+          "cooperation": 0.34828125,
+          "payoff_per_action": -0.0606875
+        },
+        {
+          "round": 500,
+          "cooperation": 0.29515625,
+          "payoff_per_action": -0.0819375
+        },
+        {
+          "round": 600,
+          "cooperation": 0.28890625,
+          "payoff_per_action": -0.0844375
+        },
+        {
+          "round": 700,
+          "cooperation": 0.29890625,
+          "payoff_per_action": -0.0804375
+        },
+        {
+          "round": 800,
+          "cooperation": 0.29125,
+          "payoff_per_action": -0.08349999999999999
+        },
+        {
+          "round": 900,
+          "cooperation": 0.28828125,
+          "payoff_per_action": -0.0846875
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.29828125,
+          "payoff_per_action": -0.0806875
+        }
+      ],
+      "aligned_shape_checks": 31968
+    },
+    "order": {
+      "source": "graph_ipd_correction_order_v1",
+      "points": [
+        {
+          "round": 100,
+          "cooperation": 0.4734375,
+          "payoff_per_action": -0.010624999999999997
+        },
+        {
+          "round": 200,
+          "cooperation": 0.45375,
+          "payoff_per_action": -0.0185
+        },
+        {
+          "round": 300,
+          "cooperation": 0.39328125,
+          "payoff_per_action": -0.042687499999999996
+        },
+        {
+          "round": 400,
+          "cooperation": 0.3296875,
+          "payoff_per_action": -0.068125
+        },
+        {
+          "round": 500,
+          "cooperation": 0.29046875,
+          "payoff_per_action": -0.0838125
+        },
+        {
+          "round": 600,
+          "cooperation": 0.30671875,
+          "payoff_per_action": -0.07731249999999999
+        },
+        {
+          "round": 700,
+          "cooperation": 0.294375,
+          "payoff_per_action": -0.08224999999999999
+        },
+        {
+          "round": 800,
+          "cooperation": 0.28515625,
+          "payoff_per_action": -0.0859375
+        },
+        {
+          "round": 900,
+          "cooperation": 0.28984375,
+          "payoff_per_action": -0.0840625
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.28625,
+          "payoff_per_action": -0.08549999999999999
+        }
+      ],
+      "aligned_shape_checks": 0
+    },
+    "both": {
+      "source": "graph_ipd_correction_both_v1",
+      "points": [
+        {
+          "round": 100,
+          "cooperation": 0.48765625,
+          "payoff_per_action": -0.004937499999999998
+        },
+        {
+          "round": 200,
+          "cooperation": 0.45546875,
+          "payoff_per_action": -0.0178125
+        },
+        {
+          "round": 300,
+          "cooperation": 0.42859375,
+          "payoff_per_action": -0.028562499999999998
+        },
+        {
+          "round": 400,
+          "cooperation": 0.3671875,
+          "payoff_per_action": -0.053125
+        },
+        {
+          "round": 500,
+          "cooperation": 0.2821875,
+          "payoff_per_action": -0.08712499999999998
+        },
+        {
+          "round": 600,
+          "cooperation": 0.27734375,
+          "payoff_per_action": -0.0890625
+        },
+        {
+          "round": 700,
+          "cooperation": 0.26984375,
+          "payoff_per_action": -0.09206249999999999
+        },
+        {
+          "round": 800,
+          "cooperation": 0.286875,
+          "payoff_per_action": -0.08524999999999999
+        },
+        {
+          "round": 900,
+          "cooperation": 0.28296875,
+          "payoff_per_action": -0.0868125
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.25921875,
+          "payoff_per_action": -0.0963125
+        }
+      ],
+      "aligned_shape_checks": 31968
+    },
+    "frozen": {
+      "source": "graph_ipd_original_loop_paper_pilot_frozen_v1",
+      "points": [
+        {
+          "round": 100,
+          "cooperation": 0.4846875,
+          "payoff_per_action": -0.006125
+        },
+        {
+          "round": 200,
+          "cooperation": 0.47875,
+          "payoff_per_action": -0.0085
+        },
+        {
+          "round": 300,
+          "cooperation": 0.47078125,
+          "payoff_per_action": -0.0116875
+        },
+        {
+          "round": 400,
+          "cooperation": 0.47375,
+          "payoff_per_action": -0.010500000000000002
+        },
+        {
+          "round": 500,
+          "cooperation": 0.4759375,
+          "payoff_per_action": -0.009625
+        },
+        {
+          "round": 600,
+          "cooperation": 0.49578125,
+          "payoff_per_action": -0.0016874999999999987
+        },
+        {
+          "round": 700,
+          "cooperation": 0.476875,
+          "payoff_per_action": -0.009250000000000001
+        },
+        {
+          "round": 800,
+          "cooperation": 0.46546875,
+          "payoff_per_action": -0.0138125
+        },
+        {
+          "round": 900,
+          "cooperation": 0.485625,
+          "payoff_per_action": -0.005750000000000001
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.49546875,
+          "payoff_per_action": -0.0018124999999999999
+        }
+      ],
+      "aligned_shape_checks": 0
+    }
+  },
+  "order_only_traces_identical_to_original": true,
+  "last_block_cooperation_interaction": -0.0390625,
+  "limitation": "Single-seed descriptive 2x2 comparison, not significance or generalization; source next-state semantics and SAC remain unchanged"
+}

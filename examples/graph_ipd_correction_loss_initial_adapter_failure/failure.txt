@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 111, in <module>
+    try:main()
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 96, in main
+    runner.process_train(cfg,rep,str(OUT))
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/external/graph_ipd/bin/train_ray.py", line 584, in process_train
+    population[idx_agent].step_train.remote(states_selected[idx_agent, 0])
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 46, in remote
+    result=getattr(self.actor.obj,self.name)(*snapshot(args),**snapshot(kwargs))
+  File "<explicit-dqn-loss-correction>", line 7, in step_train
+NameError: name 'np' is not defined

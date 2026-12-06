@@ -1,0 +1,20 @@
+--- original/dqn_step_train
++++ corrected/dqn_step_train
+@@ -16,7 +16,7 @@
+ 
+         self.optim.zero_grad(set_to_none=True)
+ 
+-        oldq = self(states).gather(1, actions)
++        oldq = self(states).gather(1, actions).squeeze(-1)
+         with torch.no_grad():
+             nextq = (
+                 self.forward_dqn(self.layers_target, next_states)
+@@ -26,6 +26,8 @@
+             )
+             newq = rewards + self.gamma * nextq
+ 
++        assert newq.shape == oldq.shape
++        self.aligned_shape_checks = getattr(self, "aligned_shape_checks", 0) + 1
+         loss = torch.mean((newq - oldq) ** 2)  # TODO: Exponential Moving Average?
+         self.losses.append(loss.item())
+ 

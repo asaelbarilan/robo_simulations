@@ -1,0 +1,36 @@
+{
+  "prediction": "With broadcast loss and detached targets, permuting rewards preserves mean target, hence each prediction gradient. This does not hold for aligned per-transition loss. Floating point arithmetic may break exact trajectory identity.",
+  "derivative": "dL/dq_j = (2/B)*(q_j - mean_i(r_i + gamma*v_i))",
+  "broadcast_original": {
+    "loss": 0.29602300000000004,
+    "gradient": [
+      -0.08777777777777779,
+      0.11222222222222222,
+      -0.28777777777777774
+    ]
+  },
+  "broadcast_permuted": {
+    "loss": 0.170623,
+    "gradient": [
+      -0.08777777777777777,
+      0.11222222222222225,
+      -0.28777777777777774
+    ]
+  },
+  "aligned_original": {
+    "loss": 0.09822299999999999,
+    "gradient": [
+      0.13466666666666666,
+      -0.32866666666666666,
+      -0.06933333333333332
+    ]
+  },
+  "aligned_permuted": {
+    "loss": 0.052823,
+    "gradient": [
+      -0.2653333333333333,
+      0.004666666666666708,
+      -0.0026666666666666687
+    ]
+  }
+}
