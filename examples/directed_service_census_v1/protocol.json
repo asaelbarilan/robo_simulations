@@ -1,0 +1,26 @@
+{
+  "source": "all 144 prior factorial checkpoints; no performance selection",
+  "worlds": [
+    4100000,
+    4100001,
+    4100002
+  ],
+  "steps": 3840,
+  "decision_count_columns": [
+    "feasible",
+    "blocked",
+    "feasible_service",
+    "blocked_service",
+    "feasible_work",
+    "blocked_work",
+    "feasible_wait",
+    "blocked_wait"
+  ],
+  "followup": "first focal service with own work feasible gets matched SERVICE/WORK/WAIT branches; if none, no forced action",
+  "scope": "all actors all decisions, not only first service; focal newcomers separated from experienced partners",
+  "hashes": {
+    "src/uavsim/directed_service_census.py": "6d7e534b23aa4bec32438eebfa9f38ebe98aa1f7139c461166c86f8e1f854135",
+    "src/uavsim/directed_action_probe.py": "b4266c1790e4e066fbfd3e607035c2eec854ce007bcd20dfa1bfcd272cd6c4ce",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
