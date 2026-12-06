@@ -1,0 +1,62 @@
+[
+  {
+    "selection": "random",
+    "allow_self": false,
+    "steps": 120000,
+    "material": 1862.2079999999999,
+    "other_service": 2892,
+    "self_service": 0,
+    "strict_feasible_other": 100,
+    "seeds_with_strict_feasible_other": 3
+  },
+  {
+    "selection": "random",
+    "allow_self": false,
+    "steps": 240000,
+    "material": 1385.6960000000004,
+    "other_service": 2144,
+    "self_service": 0,
+    "strict_feasible_other": 139,
+    "seeds_with_strict_feasible_other": 2
+  },
+  {
+    "selection": "random",
+    "allow_self": true,
+    "steps": 120000,
+    "material": 4934.352000000006,
+    "other_service": 8197,
+    "self_service": 1616,
+    "strict_feasible_other": 138,
+    "seeds_with_strict_feasible_other": 5
+  },
+  {
+    "selection": "learned",
+    "allow_self": false,
+    "steps": 120000,
+    "material": 659.2639999999999,
+    "other_service": 916,
+    "self_service": 0,
+    "strict_feasible_other": 83,
+    "seeds_with_strict_feasible_other": 4
+  },
+  {
+    "selection": "learned",
+    "allow_self": false,
+    "steps": 240000,
+    "material": 1003.7760000000001,
+    "other_service": 2664,
+    "self_service": 0,
+    "strict_feasible_other": 18,
+    "seeds_with_strict_feasible_other": 4
+  },
+  {
+    "selection": "learned",
+    "allow_self": true,
+    "steps": 120000,
+    "material": 5613.216000000006,
+    "other_service": 101,
+    "self_service": 8293,
+    "strict_feasible_other": 0,
+    "seeds_with_strict_feasible_other": 0
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "allow_self": [
+    false,
+    true
+  ],
+  "history": true,
+  "agents": 6,
+  "training": "without self-service: continuous world to240k, exact120k checkpoint equality; with self-service:120k from scratch, matched seeds",
+  "reward": "own material only; same gamma .99 and epsilon decay to .05 at24k",
+  "evaluation_worlds": [
+    4700000,
+    4700001,
+    4700002,
+    4700003,
+    4700004
+  ],
+  "seconds": 3840,
+  "comparisons": "duration effect only no-self120k vs240k; capability effect only no-self120k vs self120k",
+  "limitations": "capability changes action set/target geometry and dependency; not pure motive manipulation; random selector does not choose beneficiary; no team-return model selection",
+  "hashes": {
+    "src/uavsim/directed_history_controls.py": "a4fa4cb200f7914d1998c992b6e942033f471c263b5e2148c4f7a1b8defe7e36",
+    "src/uavsim/directed_history.py": "02140b18d2ba7dfe5e4c56e2b7b6456aa93700b20fa2c3d249484accd976a4c7",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}

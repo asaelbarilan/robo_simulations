@@ -1,0 +1,372 @@
+[
+  {
+    "name": "random_self0_seed1301",
+    "selection": "random",
+    "allow_self": false,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 3679.6,
+        "other_service": 1235,
+        "self_service": 0,
+        "strict_feasible_other": 4
+      },
+      {
+        "steps": 240000,
+        "material": 2984.1600000000003,
+        "other_service": 938,
+        "self_service": 0,
+        "strict_feasible_other": 91
+      }
+    ]
+  },
+  {
+    "name": "random_self0_seed1302",
+    "selection": "random",
+    "allow_self": false,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 101.19999999999999,
+        "other_service": 5,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      },
+      {
+        "steps": 240000,
+        "material": 108.24000000000001,
+        "other_service": 7,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "random_self0_seed1303",
+    "selection": "random",
+    "allow_self": false,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 123.2,
+        "other_service": 10,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      },
+      {
+        "steps": 240000,
+        "material": 103.6,
+        "other_service": 5,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "random_self0_seed1304",
+    "selection": "random",
+    "allow_self": false,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 2147.7599999999998,
+        "other_service": 603,
+        "self_service": 0,
+        "strict_feasible_other": 5
+      },
+      {
+        "steps": 240000,
+        "material": 190.16,
+        "other_service": 33,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "random_self0_seed1305",
+    "selection": "random",
+    "allow_self": false,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 3259.2799999999997,
+        "other_service": 1039,
+        "self_service": 0,
+        "strict_feasible_other": 91
+      },
+      {
+        "steps": 240000,
+        "material": 3542.3200000000006,
+        "other_service": 1161,
+        "self_service": 0,
+        "strict_feasible_other": 48
+      }
+    ]
+  },
+  {
+    "name": "learned_self0_seed1301",
+    "selection": "learned",
+    "allow_self": false,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 112.4,
+        "other_service": 15,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      },
+      {
+        "steps": 240000,
+        "material": 2252.88,
+        "other_service": 699,
+        "self_service": 0,
+        "strict_feasible_other": 2
+      }
+    ]
+  },
+  {
+    "name": "learned_self0_seed1302",
+    "selection": "learned",
+    "allow_self": false,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 149.2,
+        "other_service": 25,
+        "self_service": 0,
+        "strict_feasible_other": 4
+      },
+      {
+        "steps": 240000,
+        "material": 1352.4,
+        "other_service": 705,
+        "self_service": 0,
+        "strict_feasible_other": 6
+      }
+    ]
+  },
+  {
+    "name": "learned_self0_seed1303",
+    "selection": "learned",
+    "allow_self": false,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 120.8,
+        "other_service": 20,
+        "self_service": 0,
+        "strict_feasible_other": 2
+      },
+      {
+        "steps": 240000,
+        "material": 113.75999999999999,
+        "other_service": 18,
+        "self_service": 0,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_self0_seed1304",
+    "selection": "learned",
+    "allow_self": false,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 169.35999999999999,
+        "other_service": 33,
+        "self_service": 0,
+        "strict_feasible_other": 8
+      },
+      {
+        "steps": 240000,
+        "material": 144.32,
+        "other_service": 26,
+        "self_service": 0,
+        "strict_feasible_other": 2
+      }
+    ]
+  },
+  {
+    "name": "learned_self0_seed1305",
+    "selection": "learned",
+    "allow_self": false,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 2744.56,
+        "other_service": 823,
+        "self_service": 0,
+        "strict_feasible_other": 69
+      },
+      {
+        "steps": 240000,
+        "material": 1155.52,
+        "other_service": 1216,
+        "self_service": 0,
+        "strict_feasible_other": 8
+      }
+    ]
+  },
+  {
+    "name": "random_self1_seed1301",
+    "selection": "random",
+    "allow_self": true,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 4954.720000000006,
+        "other_service": 1657,
+        "self_service": 329,
+        "strict_feasible_other": 16
+      }
+    ]
+  },
+  {
+    "name": "random_self1_seed1302",
+    "selection": "random",
+    "allow_self": true,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 4924.320000000005,
+        "other_service": 1610,
+        "self_service": 316,
+        "strict_feasible_other": 33
+      }
+    ]
+  },
+  {
+    "name": "random_self1_seed1303",
+    "selection": "random",
+    "allow_self": true,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 4965.200000000006,
+        "other_service": 1600,
+        "self_service": 355,
+        "strict_feasible_other": 32
+      }
+    ]
+  },
+  {
+    "name": "random_self1_seed1304",
+    "selection": "random",
+    "allow_self": true,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 4936.560000000005,
+        "other_service": 1651,
+        "self_service": 312,
+        "strict_feasible_other": 32
+      }
+    ]
+  },
+  {
+    "name": "random_self1_seed1305",
+    "selection": "random",
+    "allow_self": true,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 4890.9600000000055,
+        "other_service": 1679,
+        "self_service": 304,
+        "strict_feasible_other": 25
+      }
+    ]
+  },
+  {
+    "name": "learned_self1_seed1301",
+    "selection": "learned",
+    "allow_self": true,
+    "seed": 1301,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 5629.120000000005,
+        "other_service": 19,
+        "self_service": 1687,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_self1_seed1302",
+    "selection": "learned",
+    "allow_self": true,
+    "seed": 1302,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 5583.520000000005,
+        "other_service": 21,
+        "self_service": 1695,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_self1_seed1303",
+    "selection": "learned",
+    "allow_self": true,
+    "seed": 1303,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 5638.720000000006,
+        "other_service": 20,
+        "self_service": 1586,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_self1_seed1304",
+    "selection": "learned",
+    "allow_self": true,
+    "seed": 1304,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 5638.960000000005,
+        "other_service": 21,
+        "self_service": 1622,
+        "strict_feasible_other": 0
+      }
+    ]
+  },
+  {
+    "name": "learned_self1_seed1305",
+    "selection": "learned",
+    "allow_self": true,
+    "seed": 1305,
+    "checkpoints": [
+      {
+        "steps": 120000,
+        "material": 5575.760000000005,
+        "other_service": 20,
+        "self_service": 1703,
+        "strict_feasible_other": 0
+      }
+    ]
+  }
+]
