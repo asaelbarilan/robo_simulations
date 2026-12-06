@@ -391,3 +391,19 @@ Plot inspected, mobile390 light/dark and desktop1280 layout passed.
 One trained population/condition, global histories, no convergence or
 intrinsic altruism claim; random-trained200k controls still pending.
 See [frozen200k comparison](../examples/graph_ipd_eval200000_comparison_v1/index.html).
+
+
+## Exhaustive200k player response diagnostic
+
+Session44177 exited0. Learned original9 alwaysC/18 alwaysD/5 conditional;
+corrected3C/4D/25conditional. Random original0C/31D/1conditional;
+corrected0C/32D/0conditional. All conditional players in these four
+populations are monotone nondecreasing under D-to-C history replacements.
+Up/down edges: learned original102/0, corrected448/0; random14/0 and0/0,
+out of2560 each. No policy changes; saved epsilon.05 retained.
+This is an exploratory finite input-output property, not visitation-weighted
+evidence or causal reciprocity. Repeated-future study still uses20k policies.
+Generic report generator validates source hash, population counts and epsilon.
+Initial layout check preceded HTML creation and failed FILE_NOT_FOUND; after
+generation,390 light/dark and1280 light passed. No result was changed.
+See [200k player diagnostic](../examples/graph_ipd_player_probe200000_v1/index.html).
