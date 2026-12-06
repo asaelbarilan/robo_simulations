@@ -1,0 +1,281 @@
+{
+  "status": "Diagnostic audit; no budget comparison or causal attribution",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "training_source_sha256": "ec3bc841c09de2c923bdd3ea245990a383d40ba8b1458723034f2987ba7a0aaa",
+  "evaluation_source_sha256": "e6f2fc6615fcf256db4bec65326ca4703ba46b0de16f2a96d76a1342082baa27",
+  "rows": [
+    {
+      "seed": 30,
+      "training_result_sha256": "899b30ef87f62eeba7063af0d58f708951662a59b054f561418d928875401f64",
+      "logged_agent": 0,
+      "updates": 100,
+      "updates_with_positive_mean_step_reward": 5,
+      "maximum_logged_mean_step_reward": 0.023625001311302185,
+      "evaluation_returns_by_world_and_agent": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 31,
+      "training_result_sha256": "ee5582257e4ff52416bc9c06c146ffd1e64fb35d29d73ae0c2d26885d6e6612d",
+      "logged_agent": 0,
+      "updates": 100,
+      "updates_with_positive_mean_step_reward": 19,
+      "maximum_logged_mean_step_reward": 0.016625000163912773,
+      "evaluation_returns_by_world_and_agent": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "seed": 32,
+      "training_result_sha256": "b885363ee20af26b7eb2ed68fe768d20004e3b7b0ccb65940658be28600ba226",
+      "logged_agent": 0,
+      "updates": 100,
+      "updates_with_positive_mean_step_reward": 10,
+      "maximum_logged_mean_step_reward": 0.0061250003054738045,
+      "evaluation_returns_by_world_and_agent": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "interpretation": "Positive material reward was discovered during each short training run by at least agent0. Zero final frozen return does not mean training never encountered reward. Logged values average across rollout steps/environments and only retain agent0, so these counts are not numbers of successful episodes or successful agents.",
+  "sampling_difference": "Independent training networks sample with a reused per-step JAX key. Current evaluation uses separate sequential keys per agent. Equal keys can correlate actions; this is not an explicit communication channel but is a shared randomness assumption.",
+  "planned_control": {
+    "checkpoints": "All three declared 800k and all three 8m final checkpoints, without performance selection",
+    "worlds": [
+      27001,
+      27002,
+      27003,
+      27004,
+      27005,
+      27006,
+      27007,
+      27008
+    ],
+    "intervention": "Reuse the first agent sampling key for all seven action distributions while consuming all seven original key splits, preserving reset/environment random-number streams. Compare against the stored independent-sampling evaluation.",
+    "invariants": [
+      "Frozen parameters and identical checkpoint hashes",
+      "Same private material rewards and observations",
+      "Same initial world and external random streams; diverging states are allowed consequences",
+      "No conclusion from merely more cleaning attempts"
+    ],
+    "limits": [
+      "Single-environment control matches cross-agent correlation, not bitwise batched training execution",
+      "Positive effect would identify sensitivity to sampling correlation, not intrinsic altruism or communication-free robustness",
+      "Do not modify active trainer or evaluator mid-study"
+    ]
+  }
+}
