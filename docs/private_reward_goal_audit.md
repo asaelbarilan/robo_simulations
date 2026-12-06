@@ -245,3 +245,19 @@ were not retrained. One successful seed out of3 remains a robustness gap.
 Raw reward sums, requested/executed action mapping, checkpoint/source
 hashes and fixed protocols passed. Mobile report and plot checked.
 See [cleaning report](../examples/socialjax_cleaning_ablation_v1/index.html).
+
+
+## Anchor initialization sensitivity completed
+
+All12 declared runs completed:3seeds x private/social x cold/warm.
+Same first executed step and motion/domain constraints verified; all raw
+records and metric contrasts audited. Cold social-minus-private minimum
+separation is+.012990/+.037209/+.046712. Warm shift-plus-Gaussian.02
+gives-.111590/-.048151/+.122335. Weighted exposure differences are
++.138033/+1.644540/-.059452 cold and+.288917/+.052768/+.734123 warm.
+The reconstructed separation advantage is not robust to this initialization
+change. This is not a refutation or full reproduction of the paper: only
+3seeds,15steps,one value profile,assumed parameters and4optimizer iterations.
+Warm shift/noise details are our convention; social utility remains prescribed.
+Historical pilot report now explicitly directs readers to current results.
+See [initialization report](../examples/anchor_warm_start_study_v1/index.html).
