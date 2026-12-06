@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-06",
+  "scope": "Focused extension of the existing review, screened through November2026; not a new systematic review or originality claim",
+  "queries": [
+    "multi agent reinforcement learning partner selection reciprocity cooperation individual rewards",
+    "reciprocity partner choice helping cooperation robots learning"
+  ],
+  "selection": "Inspect primary methods of direct partner-selection precedents before changing the robot task; retain contradictory findings and separate learned from prescribed selection",
+  "works": [
+    {
+      "id": "choice2020",
+      "title": "Partner Selection for the Emergence of Cooperation in Multi-Agent Systems Using Reinforcement Learning",
+      "url": "https://cdn.aaai.org/ojs/6190/6190-13-9415-1-10-20200516.pdf",
+      "year": 2020,
+      "inspection": "Primary methods and results",
+      "mechanism": "Separate learned choice and game policies; own game payoff only",
+      "information": "Other agents' recent actions visible; chosen agents cannot refuse",
+      "finding": "Cooperation emerges with selection in the reported repeated-dilemma experiments",
+      "limit": "Not a physical no-message robot experiment; interaction count and availability assumptions matter",
+      "resources": "Code link not found in inspected PDF; not reproduced"
+    },
+    {
+      "id": "topology2026",
+      "title": "The Role of Network Topology and Opponent Information in Shaping Cooperation in Multi-Agent Reinforcement Learning Systems",
+      "url": "https://arxiv.org/html/2608.28977v1",
+      "date": "2026-08-29",
+      "inspection": "Primary methods, results4.2, discussion5.2 and references",
+      "mechanism": "Independent DQN and learned partner selector",
+      "finding": "Binary identity reduced cooperation particularly with one-step action history; longer histories changed the effect",
+      "limit": "Static-graph repeated dilemma, not motion-dependent robot service",
+      "resources": "https://github.com/geronest/graph-ipd",
+      "code_license": "MIT file verified",
+      "readme_sha": "2a695997e3106984f7d8003bfc9e175c843bd144",
+      "config_sha": "6f8c378a265ad2563bfee67415345eba6ac6f026",
+      "code_inspection": "README and paper common config only; original dependency pins differ from modern stack; several optimizer settings are repository defaults rather than manuscript values",
+      "reproduced": false
+    },
+    {
+      "id": "dynamics2026",
+      "title": "The Dynamics of Policy Gradient in Social Dilemmas with Partner Selection",
+      "url": "https://arxiv.org/html/2605.18185v1",
+      "date": "2026-05-18",
+      "inspection": "Primary setup, selection rules and mean-dynamics derivation",
+      "mechanism": "Personal-return policy gradient under predefined stay/switch rules",
+      "finding": "Population variation and matching affect cooperation-promoting dynamics under the analyzed assumptions",
+      "limit": "The matching rule is prescribed, not learned; does not establish spontaneous acquisition of reciprocal partner selection",
+      "resources": "Runnable code not verified in inspected primary text; not reproduced"
+    }
+  ],
+  "citation_edges": [
+    {
+      "from": "topology2026",
+      "to": "choice2020",
+      "evidence": "Primary reference10 and sections2.3/5.2"
+    },
+    {
+      "from": "dynamics2026",
+      "to": "choice2020",
+      "evidence": "Primary reference1 and introduction"
+    }
+  ],
+  "screened_not_used": [
+    {
+      "title": "Learning partner-selection policies for cooperation in multichannel games with opting out",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0960077926011057",
+      "status": "Search result only; full methods/date not verified"
+    },
+    {
+      "title": "Ecology and the evolution of cooperation by partner choice and reciprocity",
+      "url": "https://www.nature.com/articles/s41598-025-87984-8",
+      "status": "Primary page inaccessible in this pass; not used for central claims"
+    }
+  ],
+  "local_inference": "Do not conflate recipient selectivity, observability, identity and learned partner choice. Identity is not guaranteed to help learning. A fixed ring tests dependency but not learned partner selection.",
+  "goal_status": "active"
+}
