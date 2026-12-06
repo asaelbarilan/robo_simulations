@@ -275,3 +275,14 @@ frame and all250 frames. MP4 metadata and mobile browser video loading passed.
 This is action replay in the official2D benchmark, not new policy evaluation,
 statistical evidence or the required native3D robotics demonstration.
 See [replay](../examples/socialjax_saved_replay_v2/index.html).
+
+
+## Fixed100k training prefix
+
+Both rep0 learned-matching checkpoints reached100k. Last1000 cooperation
+is .692109375 original and .76190625 corrected; last100 is .32875 and
+.8821875, respectively. Training remains visibly variable, not proven
+convergence. Every100-round action count and checkpoint hash validated.
+Frozen eight-world self/random evaluations are live, not complete.
+The report passed mobile/desktop checks and its plot was visually inspected.
+See [100k prefix](../examples/graph_ipd_milestone100000_v1/index.html).
