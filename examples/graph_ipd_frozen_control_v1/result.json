@@ -1,0 +1,121 @@
+{
+  "checks": {
+    "recorded_replay_outcomes_identical": true,
+    "all_64_initial_parameter_hashes_match": true,
+    "first_action_and_first_selection_per_actor_match": true,
+    "all_64_frozen_parameter_sets_unchanged": true,
+    "all_64_learning_parameter_sets_changed": true,
+    "every_payoff_row_matches_private_game": true
+  },
+  "series": {
+    "Learning (original code)": [
+      {
+        "round": 100,
+        "cooperation": 0.4734375,
+        "mean_payoff_per_action": -0.010624999999999997
+      },
+      {
+        "round": 200,
+        "cooperation": 0.45375,
+        "mean_payoff_per_action": -0.0185
+      },
+      {
+        "round": 300,
+        "cooperation": 0.39328125,
+        "mean_payoff_per_action": -0.042687499999999996
+      },
+      {
+        "round": 400,
+        "cooperation": 0.3296875,
+        "mean_payoff_per_action": -0.068125
+      },
+      {
+        "round": 500,
+        "cooperation": 0.29046875,
+        "mean_payoff_per_action": -0.0838125
+      },
+      {
+        "round": 600,
+        "cooperation": 0.30671875,
+        "mean_payoff_per_action": -0.07731249999999999
+      },
+      {
+        "round": 700,
+        "cooperation": 0.294375,
+        "mean_payoff_per_action": -0.08224999999999999
+      },
+      {
+        "round": 800,
+        "cooperation": 0.28515625,
+        "mean_payoff_per_action": -0.0859375
+      },
+      {
+        "round": 900,
+        "cooperation": 0.28984375,
+        "mean_payoff_per_action": -0.0840625
+      },
+      {
+        "round": 1000,
+        "cooperation": 0.28625,
+        "mean_payoff_per_action": -0.08549999999999999
+      }
+    ],
+    "Frozen initial policies": [
+      {
+        "round": 100,
+        "cooperation": 0.4846875,
+        "mean_payoff_per_action": -0.006125
+      },
+      {
+        "round": 200,
+        "cooperation": 0.47875,
+        "mean_payoff_per_action": -0.0085
+      },
+      {
+        "round": 300,
+        "cooperation": 0.47078125,
+        "mean_payoff_per_action": -0.0116875
+      },
+      {
+        "round": 400,
+        "cooperation": 0.47375,
+        "mean_payoff_per_action": -0.010500000000000002
+      },
+      {
+        "round": 500,
+        "cooperation": 0.4759375,
+        "mean_payoff_per_action": -0.009625
+      },
+      {
+        "round": 600,
+        "cooperation": 0.49578125,
+        "mean_payoff_per_action": -0.0016874999999999987
+      },
+      {
+        "round": 700,
+        "cooperation": 0.476875,
+        "mean_payoff_per_action": -0.009250000000000001
+      },
+      {
+        "round": 800,
+        "cooperation": 0.46546875,
+        "mean_payoff_per_action": -0.0138125
+      },
+      {
+        "round": 900,
+        "cooperation": 0.485625,
+        "mean_payoff_per_action": -0.005750000000000001
+      },
+      {
+        "round": 1000,
+        "cooperation": 0.49546875,
+        "mean_payoff_per_action": -0.0018124999999999999
+      }
+    ]
+  },
+  "limitations": [
+    "One seed, short budget, original code defects retained",
+    "Replay verifies recorded outcomes, not unrecorded complete distributed execution",
+    "Not a frozen evaluation of a trained checkpoint; this is learning versus no learning from matched initialization"
+  ]
+}
