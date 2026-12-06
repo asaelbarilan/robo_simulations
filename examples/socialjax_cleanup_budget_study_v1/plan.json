@@ -1,0 +1,35 @@
+{
+  "task": "cleanup",
+  "seeds": [
+    30,
+    31,
+    32
+  ],
+  "budgets": [
+    800000,
+    8000000
+  ],
+  "evaluation_seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "reward": "Own material reward only; all social reward flags false",
+  "selection": "Every declared seed, final fixed-budget checkpoint; no performance selection",
+  "reuse": "Existing seed30 800k run; all other conditions fresh training",
+  "primary": "Per-agent undiscounted evaluation returns; cleaning counts alone do not establish useful helping",
+  "limitations": [
+    "Author learning-rate annealing horizon changes with total steps: budget plus schedule comparison, not duration alone",
+    "8 environments, 16 minibatches, 7 independent networks; smaller batch and budget than paper",
+    "Same eight development evaluation worlds, not a protected test set",
+    "Three training seeds; evaluation worlds are not independent training replications",
+    "No intrinsic altruistic preference inferred from private-reward cooperation",
+    "Pinned source retains known agent-overlap issue"
+  ]
+}
