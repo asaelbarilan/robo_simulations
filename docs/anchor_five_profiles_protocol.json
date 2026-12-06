@@ -1,0 +1,25 @@
+{
+  "status": "Declared before execution; reconstruction with unresolved author parameters",
+  "source": "https://arxiv.org/html/2608.28409v1",
+  "profiles": [[1,1,1,1],[10,10,10,10],[50,50,50,50],[10,10,1,1],[50,50,10,10]],
+  "seeds": {"start_inclusive": 1701, "stop_exclusive": 1751},
+  "modes": ["private", "social"],
+  "steps": 15,
+  "iterations": 16,
+  "warm_start": true,
+  "warm_noise_std": 0.02,
+  "alpha": 0.1,
+  "beta": 0.1,
+  "rationale": "Published Figure2 profiles and 50 paired trials. Retain prior reconstruction duration, fields and noise. Use the intermediate budget of the prior 4/16/64 sensitivity, fixed for all profiles; no search for agreement with plotted outcomes.",
+  "total_rollouts": 500,
+  "metrics": ["mean_uncertainty", "raw_executed_exposure", "value_weighted_exposure", "minimum_executed_pairwise_distance"],
+  "analysis": "All 50 seeds retained for each profile/mode; means and sample standard errors, plus paired social-minus-private differences and their standard errors. No seed/checkpoint selection, no optional stopping based on outcome.",
+  "limits": [
+    "Not an exact reproduction: alpha/beta, duration, optimizer settings, quadrature, noise and metric aggregation are not recovered author settings",
+    "One sequential best-response sweep per execution step; no Nash convergence claim",
+    "Finite differences of declared utility and Dykstra projection differ from printed analytic-gradient implementation",
+    "Executed exposure uses past executed observations before the current sample; author aggregation timing unresolved",
+    "No RL, physical controllers, sampled agent loss or flight dynamics",
+    "Social weights are prescribed; this experiment cannot satisfy the private-reward emergence goal"
+  ]
+}
