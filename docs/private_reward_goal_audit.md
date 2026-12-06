@@ -286,3 +286,18 @@ convergence. Every100-round action count and checkpoint hash validated.
 Frozen eight-world self/random evaluations are live, not complete.
 The report passed mobile/desktop checks and its plot was visually inspected.
 See [100k prefix](../examples/graph_ipd_milestone100000_v1/index.html).
+
+
+## Complete frozen100k matching evaluation
+
+All32 worlds completed; sessions25231 and93488 exited0. All64 actor
+parameter hashes unchanged in every world and matched between self/random.
+Original cooperation .55794921875 versus .257662109375, mean personal
+returns46.359375 versus-193.8703125. Corrected cooperation .84409765625
+versus .707037109375, returns275.278125 versus165.6296875. All32 players
+improve mean return and mean payoff per interaction in each condition.
+Original cooperation fell from50k, corrected rose: no convergence claim,
+no general correction effect from one population. Random-trained100k
+control is still pending. Raw material accounting, checkpoint hashes,
+mobile/desktop layout and plot inspection passed.
+See [frozen100k report](../examples/graph_ipd_eval100000_comparison_v1/index.html).
