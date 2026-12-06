@@ -111,3 +111,20 @@ The20 frozen mixtures varied strongly, with no consistent direction of mean
 change across selection methods/checkpoints. Mixing can change compatibility
 without demonstrating learning-based adaptation to a new partner. The robotic
 requirement remains incomplete.
+
+## Matched 20k random-training control completed
+
+The fixed rep0 20k checkpoints were evaluated for eight worlds of 1000 rounds
+with frozen policies. Source and corrected conditions each retain one trained
+population per regime. LL/LR/RR cooperation is .3868/.1217/.1154 in the source
+and .7048/.3186/.0902 with both corrections. LL improves mean cumulative private
+return for all32 identities relative to RR in each condition. Under common
+random evaluation (LR versus RR), the corrected population improves all32
+identities' mean returns (+182.71 on average), while the original improves7
+and reduces25 (+5.04 overall average). Thus an aggregate gain does not imply
+every actor gains. Unlike the corrected5k result, the corrected20k checkpoint
+shows a transfer advantage under this matching rule. This is not a convergence,
+causal-mediation, intrinsic-preference or cross-seed generalization claim.
+
+All stored actor hashes remained unchanged; evaluation protocols and material
+payoff accounting passed. See [the20k training comparison](../examples/graph_ipd_training_control20000_v1/index.html).
