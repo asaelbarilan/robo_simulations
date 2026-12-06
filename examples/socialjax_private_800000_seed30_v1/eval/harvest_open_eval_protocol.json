@@ -1,0 +1,24 @@
+{
+  "seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "steps": 1000,
+  "checkpoint": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/socialjax_private_800000_seed30_v1/harvest_open_params.msgpack",
+  "effective_reward_flags": {
+    "shared_rewards": false,
+    "svo": false,
+    "interest": false,
+    "inequity_aversion": false
+  },
+  "checkpoint_sha256": "251e0d311579948acfa46edf8f384ab49aa0faeeff34e27116e6248a0fe9adb9",
+  "intervention": "none",
+  "selection": "Fixed final checkpoint at declared training budget; no return-based policy selection",
+  "training_provenance": "Our saved independent private-reward training run"
+}

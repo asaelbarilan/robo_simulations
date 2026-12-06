@@ -6,7 +6,13 @@ Uses isolated dependencies and the authors' reproduction release checkout.
 from pathlib import Path
 import os, sys, json, time, hashlib, importlib, subprocess
 GPU_CHECK='--gpu-check' in sys.argv
-os.environ['JAX_PLATFORMS']='cuda,cpu' if GPU_CHECK else 'cpu'
+GPU_TRAIN='--gpu-train' in sys.argv
+USE_GPU=GPU_CHECK or GPU_TRAIN
+def option(name, default):
+    return sys.argv[sys.argv.index(name)+1] if name in sys.argv else default
+SEED=int(option('--seed',42))
+TRAIN_STEPS=int(option('--steps',800000))
+os.environ['JAX_PLATFORMS']='cuda,cpu' if USE_GPU else 'cpu'
 os.environ.setdefault('XLA_PYTHON_CLIENT_PREALLOCATE','false')
 os.environ['WANDB_MODE']='disabled'
 ROOT=Path(__file__).resolve().parents[1]
@@ -22,6 +28,10 @@ if EPISODE_CHECK:
 if GPU_CHECK:
     assert INDEPENDENT and not EPISODE_CHECK
     OUT=ROOT/'examples/socialjax_gpu_feasibility_v1'
+if GPU_TRAIN:
+    assert INDEPENDENT and not EPISODE_CHECK and not GPU_CHECK
+    assert TRAIN_STEPS>0 and TRAIN_STEPS%8000==0
+    OUT=ROOT/f'examples/socialjax_private_{TRAIN_STEPS}_seed{SEED}_v1'
 sys.path.insert(0,str(SOURCE))
 import jax
 import numpy as np
@@ -41,34 +51,48 @@ def main():
     status=subprocess.check_output(['git','-c','core.autocrlf=true','-c','core.filemode=false',
                                    'status','--porcelain','--untracked-files=no'],cwd=SOURCE,text=True)
     assert not status.strip(),status
-    for name in (['cleanup'] if GPU_CHECK else ['cleanup','harvest_open']):
+    tasks=[option('--task','cleanup')] if '--task' in sys.argv else (['cleanup'] if GPU_CHECK else ['cleanup','harvest_open'])
+    assert all(t in ('cleanup','harvest_open') for t in tasks)
+    for name in tasks:
+        assert not (OUT/f'{name}_result.json').exists(), 'Completed results must not be overwritten'
         with initialize_config_dir(version_base=None,config_dir=str(SOURCE/'algorithms/IPPO/config')):
             cfg=compose(config_name=f'ippo_cnn_{name}',overrides=['reward=individual'])
         config=OmegaConf.to_container(cfg,resolve=True)
         original=json.loads(json.dumps(config))
         config.update(NUM_ENVS=2,NUM_STEPS=32,TOTAL_TIMESTEPS=128,NUM_MINIBATCHES=8,
-                      SEED=42,WANDB_MODE='disabled')
+                      SEED=SEED,WANDB_MODE='disabled')
         if EPISODE_CHECK:
             config.update(NUM_STEPS=250,TOTAL_TIMESTEPS=4000,NUM_MINIBATCHES=10)
-        if GPU_CHECK:
-            config.update(NUM_ENVS=8,NUM_STEPS=1000,TOTAL_TIMESTEPS=16000,NUM_MINIBATCHES=16)
+        if USE_GPU:
+            config.update(NUM_ENVS=8,NUM_STEPS=1000,TOTAL_TIMESTEPS=TRAIN_STEPS if GPU_TRAIN else 16000,NUM_MINIBATCHES=16)
             assert all(d.platform=='gpu' for d in jax.devices())
         assert not config['ENV_KWARGS']['shared_rewards']
         config['PARAMETER_SHARING']=not INDEPENDENT
         effective_reward_flags=require_private_reward(socialjax.make(config['ENV_NAME'],**config['ENV_KWARGS']))
         module=importlib.import_module(f'algorithms.IPPO.ippo_cnn_{name}')
         protocol=dict(source_commit=commit,source_dirty=False,task=name,
-            status='GPU reduced-batch feasibility only; no convergence claim' if GPU_CHECK else 'CPU integration smoke only; no convergence or cooperation claim',
+            status='Adapted GPU private-reward training; batch and LR horizon differ from paper' if GPU_TRAIN else ('GPU reduced-batch feasibility only; no convergence claim' if GPU_CHECK else 'CPU integration smoke only; no convergence or cooperation claim'),
             original_config=original,executed_config=config,
             effective_reward_flags=effective_reward_flags,
-            seed_call='jax.random.split(PRNGKey(42),1)[0], matching author runner',
+            seed_call=f'jax.random.split(PRNGKey({SEED}),1)[0], matching author runner',
             code_sha256=hashlib.sha256(Path(module.__file__).read_bytes()).hexdigest(),
             jax_version=jax.__version__,devices=[str(x) for x in jax.devices()])
         (OUT/f'{name}_protocol.json').write_text(json.dumps(protocol,indent=2),encoding='utf-8')
         wandb.init(project='socialjax-local-reproduction',mode='disabled')
         start=time.monotonic()
+        original_log=wandb.log
+        if GPU_TRAIN:
+            def log_progress(metric):
+                original_log(metric)
+                update=int(metric['update_step'])
+                if update%10==0:
+                    progress=dict(task=name,updates=update,env_steps=int(metric['env_step']),
+                                  seconds=time.monotonic()-start,status='running; agent-0 metrics only')
+                    (OUT/f'{name}_progress.json').write_text(json.dumps(progress,indent=2))
+                    print(json.dumps(progress),flush=True)
+            wandb.log=log_progress
         print(f'START {name}: 7 agents, private rewards, sharing={not INDEPENDENT}, {config["TOTAL_TIMESTEPS"]} steps',flush=True)
-        output=jax.jit(module.make_train(config))(jax.random.split(jax.random.PRNGKey(42),1)[0])
+        output=jax.jit(module.make_train(config))(jax.random.split(jax.random.PRNGKey(SEED),1)[0])
         output=jax.block_until_ready(output)
         state=output['runner_state'][0]
         states=state if INDEPENDENT else [state]
@@ -85,7 +109,11 @@ def main():
         result['final_returned_episode_returns']=np.asarray(env_state.returned_episode_returns).tolist()
         result['final_returned_episode_lengths']=np.asarray(env_state.returned_episode_lengths).tolist()
         (OUT/f'{name}_result.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
+        if GPU_TRAIN:
+            (OUT/f'{name}_progress.json').write_text(json.dumps(dict(task=name,status='completed',
+                env_steps=config['TOTAL_TIMESTEPS'],seconds=result['elapsed_seconds']),indent=2))
         print(json.dumps({k:result[k] for k in ['task','elapsed_seconds','optimizer_steps']}),flush=True)
+        wandb.log=original_log
         wandb.finish()
 
 if __name__=='__main__':main()

@@ -1,0 +1,45 @@
+{
+  "stage": "adapted-budget paper baseline, not paper curve replication",
+  "tasks": [
+    "cleanup",
+    "harvest_open"
+  ],
+  "training_seed": 30,
+  "training_steps_per_task": 800000,
+  "environments": 8,
+  "steps_per_rollout": 1000,
+  "independent_networks": 7,
+  "reward": "own material reward only; runtime flags must all be false",
+  "checkpoint_selection": "final at fixed budget; no social or group-return selection",
+  "evaluation_seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "evaluation_steps": 1000,
+  "comparators": [
+    "same-seed initialization",
+    "final learned policy"
+  ],
+  "evaluation_information": "no updates; same environment/action RNG seeds within each initial/trained comparison",
+  "primary_outputs": [
+    "all seven individual material returns",
+    "cleaning action attempts for cleanup",
+    "paired changes for each evaluation world"
+  ],
+  "limits": [
+    "One training seed cannot establish robustness",
+    "Batch reduced from 256 to 8; minibatches 500 to 16",
+    "LR anneals over 800k steps instead of paper 300M",
+    "No inference of altruistic preferences or causal personal cost from cleaning counts",
+    "Original release has author-reported agent overlap bug",
+    "These are abstract gridworld social dilemmas, not UAV dynamics",
+    "Original feedforward CNN has no explicit episode history or partner memory; repeated training episodes are not a test of learned repeated-game reciprocity."
+  ],
+  "next_decision": "Use measured runtime and frozen evaluation to plan larger budgets and multiple training seeds; never declare goal complete from this pilot."
+}

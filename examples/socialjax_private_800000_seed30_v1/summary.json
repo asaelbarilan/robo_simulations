@@ -1,0 +1,114 @@
+[
+  {
+    "task": "cleanup",
+    "training_seconds": 180.17503471600003,
+    "training_seed": 30,
+    "evaluation_worlds": 8,
+    "mean_initial_team_return": 0.0,
+    "mean_trained_team_return": 0.0,
+    "mean_return_change_by_agent": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_team_return_changes": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gamma": 0.99,
+    "mean_discounted_initial_by_agent": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_discounted_trained_by_agent": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_discounted_change_by_agent": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mean_initial_clean_attempts": 108.91071428571429,
+    "mean_trained_clean_attempts": 133.64285714285714
+  },
+  {
+    "task": "harvest_open",
+    "training_seconds": 178.65858163400003,
+    "training_seed": 30,
+    "evaluation_worlds": 8,
+    "mean_initial_team_return": 1022.875,
+    "mean_trained_team_return": 702.625,
+    "mean_return_change_by_agent": [
+      -88.375,
+      -73.5,
+      -61.25,
+      -18.375,
+      0.0,
+      -3.5,
+      -75.25
+    ],
+    "paired_team_return_changes": [
+      -280.0,
+      -490.0,
+      161.0,
+      -266.0,
+      -434.0,
+      -469.0,
+      -644.0,
+      -140.0
+    ],
+    "gamma": 0.99,
+    "mean_discounted_initial_by_agent": [
+      20.73380108192402,
+      19.121346809469276,
+      8.34611738450933,
+      11.772448238771197,
+      4.40925243428965,
+      3.070739030807939,
+      12.796593119944122
+    ],
+    "mean_discounted_trained_by_agent": [
+      61.160943486011405,
+      69.40133391571491,
+      37.17424988651248,
+      57.522566577939926,
+      59.97442502002681,
+      57.02491383988821,
+      66.63899532825421
+    ],
+    "mean_discounted_change_by_agent": [
+      40.427142404087384,
+      50.27998710624564,
+      28.828132502003147,
+      45.75011833916873,
+      55.56517258573716,
+      53.95417480908027,
+      53.84240220831009
+    ]
+  }
+]

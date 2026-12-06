@@ -1,0 +1,37 @@
+[
+  {
+    "policy": "initial",
+    "zero_stock_episodes": 0,
+    "first_zero_steps": [],
+    "mean_final_stock": 46.0,
+    "mean_team_return_per_200_steps": [
+      190.75,
+      173.25,
+      240.625,
+      224.875,
+      193.375
+    ]
+  },
+  {
+    "policy": "trained_800000",
+    "zero_stock_episodes": 8,
+    "first_zero_steps": [
+      634,
+      401,
+      513,
+      302,
+      207,
+      399,
+      547,
+      340
+    ],
+    "mean_final_stock": 0.0,
+    "mean_team_return_per_200_steps": [
+      625.625,
+      56.875,
+      19.25,
+      0.875,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "training_runs": 2,
+  "training_seeds": [
+    30
+  ],
+  "primary_evaluation_episodes": 32,
+  "additional_diagnostic_replays": 16,
+  "checks": [
+    "Effective social reward flags disabled",
+    "Separate networks and optimizer step counts",
+    "Fixed checkpoint hashes match evaluation",
+    "Evaluation rewards match saved per-agent returns",
+    "Exactly one terminal step at index 999 per episode",
+    "Cleaning attempts match actions",
+    "Ecological replay actions and rewards identical to original evaluation",
+    "Zero resource stock stays zero through remaining preterminal states"
+  ],
+  "limitation": "Diagnostic replays are repeated trajectories, not additional independent samples."
+}

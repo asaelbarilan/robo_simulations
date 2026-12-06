@@ -7,6 +7,15 @@ single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
 
 ## Paper reproduction first (6 December 2026)
 
+The [800k-step private-reward baseline report](examples/socialjax_private_800000_seed30_v1/index.html)
+adds two trained tasks, seven separate networks, one training seed, and eight
+fixed evaluation seeds. Clean Up remains at zero return. Harvest Open depletes
+its resource in all eight trained-policy episodes (none at initialization),
+with 31% lower undiscounted return but higher mean discounted return for every
+agent at the training discount gamma=0.99. These are adapted-budget findings,
+not full paper replication or evidence of learned altruism. Exact trajectory
+replays verify the resource-stock diagnostic without altering actions/rewards.
+
 The [anchor reconstruction](examples/anchor_reconstruction_pilot_v1/index.html)
 is explicitly partial; it does not reproduce the published figures.
 The [SocialJax execution audit](examples/socialjax_official_smoke_v1/index.html)

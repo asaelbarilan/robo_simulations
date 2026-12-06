@@ -1,0 +1,13 @@
+{
+  "source": "https://arxiv.org/html/2503.14576v3",
+  "checked": "2026-12-06",
+  "location": "Table 4 and Figure 2 caption",
+  "paper_reports": {
+    "clean_up_individual_reward_mean": 0,
+    "clean_up_individual_reward_std": 0,
+    "harvest_open_individual_reward_mean": 67,
+    "harvest_open_individual_reward_std": 0
+  },
+  "interpretation": "The paper itself reports failure of its individual-reward baseline on Clean Up. A local zero result is qualitatively compatible, not proof of numerical reproduction or impossibility of learning cooperation. Do not compare raw numbers without matching aggregation, budget, sharing and reward scaling.",
+  "next_research_distinction": "Increasing training budget alone versus changing memory/learning/interaction structure while retaining own rewards."
+}
