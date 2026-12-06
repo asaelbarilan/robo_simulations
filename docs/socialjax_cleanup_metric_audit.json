@@ -1,0 +1,50 @@
+{
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "source_path": "research\\external\\SocialJax_v1_1_0\\socialjax\\environments\\cleanup\\clean_up.py",
+  "source_sha256": "cb8bb12c6090ed2f086711f9ab06d3e65035a851728d9189435e7a0337602d1b",
+  "claims": [
+    {
+      "id": "attempt_count",
+      "lines": [
+        1462
+      ],
+      "code": [
+        "info[\"clean_action_info\"] = jnp.where(actions == Actions.zap_clean, 1, 0).squeeze()"
+      ],
+      "interpretation": "Indicator that the selected action is zap_clean; does not establish beam contact, removed waste, or beneficiary return."
+    },
+    {
+      "id": "stock_not_flow",
+      "lines": [
+        1464
+      ],
+      "code": [
+        "info[\"waste_cleared\"] = jnp.array([len(state.potential_dirt_and_dirt_label) - dirtCount] * self.num_agents).squeeze()"
+      ],
+      "interpretation": "Same value as cleaned_water, replicated for every agent: number of potential dirt sites minus dirtCount computed at the beginning of _step. It is not waste removed this step and not an individual contribution."
+    },
+    {
+      "id": "pre_action_dirt",
+      "lines": [
+        1200
+      ],
+      "code": [
+        "dirtCount = jnp.sum(state.potential_dirt_and_dirt_label == Items.dirt)"
+      ],
+      "interpretation": "Computed before dirt spawning and the cleaning interaction. Therefore waste_cleared also uses a pre-interaction stock."
+    },
+    {
+      "id": "private_reward",
+      "lines": [
+        1456
+      ],
+      "code": [
+        "rewards = jnp.where(apple_matches, 1, rewards) * self.num_agents"
+      ],
+      "interpretation": "Private branch rewards own apple collection, scaled by agent count. No direct cleaning bonus in this branch."
+    }
+  ],
+  "consequence": "Retain clean_actions as attempts only. Do not use waste_cleared as individual helping or a causal cleaning-flow measure. Existing frozen evaluation return accounting is unaffected.",
+  "next_measurement": "For useful cleaning, record actual dirt transitions separately from spawning, or compare same-state actions with common random numbers; measure downstream personal and beneficiary returns.",
+  "scope": "Static source audit of pinned release; does not itself establish observed useful cleaning or a learning result."
+}
