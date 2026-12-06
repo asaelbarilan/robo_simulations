@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "actors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "schedules": [
+    "new_high",
+    "partners_high"
+  ],
+  "steps": 30000,
+  "source_checkpoint": 120000,
+  "exploration": "new_high: newcomer restarts .6->.05, others constant .05; partners_high reverses this; all actors update",
+  "reward": "own material only",
+  "intervention": "focal Q reset in all runs; complete factorial with stored both-high and both-low controls",
+  "evaluation_worlds": [
+    4000000,
+    4000001,
+    4000002,
+    4000003,
+    4000004
+  ],
+  "seconds": 1920,
+  "limitations": "new world; same three source seeds; correlated actor/run replicates; matched RNG seeds may diverge after different trajectories",
+  "hashes": {
+    "src/uavsim/directed_asymmetric.py": "46f4db1c3e9c3bc2b8312d1655b864e8246f721bcd020b9ce0a4841f39b1c491",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}
