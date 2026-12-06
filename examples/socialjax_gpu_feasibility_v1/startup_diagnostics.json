@@ -1,0 +1,15 @@
+{
+  "startup_failures": [
+    {
+      "stage": "source_integrity_check",
+      "error": "Windows CRLF checkout appeared modified under default Linux Git settings",
+      "resolution": "Use per-command core.autocrlf=true and core.filemode=false; no repository config or source modifications"
+    },
+    {
+      "stage": "original_jax_debug_callback",
+      "error": "JAX_PLATFORMS=cuda excluded CPU required for callback inputs",
+      "resolution": "Use cuda,cpu; GPU remains default computation backend"
+    }
+  ],
+  "cold_start_observation": "First full dependency loading from Windows-mounted venv took roughly five minutes; not included in training timer."
+}

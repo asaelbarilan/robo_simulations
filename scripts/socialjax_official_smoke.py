@@ -5,7 +5,9 @@ Uses isolated dependencies and the authors' reproduction release checkout.
 """
 from pathlib import Path
 import os, sys, json, time, hashlib, importlib, subprocess
-os.environ['JAX_PLATFORMS']='cpu'
+GPU_CHECK='--gpu-check' in sys.argv
+os.environ['JAX_PLATFORMS']='cuda,cpu' if GPU_CHECK else 'cpu'
+os.environ.setdefault('XLA_PYTHON_CLIENT_PREALLOCATE','false')
 os.environ['WANDB_MODE']='disabled'
 ROOT=Path(__file__).resolve().parents[1]
 SOURCE=ROOT.parent/'research/external/SocialJax_v1_1_0'
@@ -17,6 +19,9 @@ EPISODE_CHECK='--episode-check' in sys.argv
 if EPISODE_CHECK:
     assert INDEPENDENT, 'Episode check is reserved for independent private-reward learners'
     OUT=ROOT/'examples/socialjax_independent_episode_check_v1'
+if GPU_CHECK:
+    assert INDEPENDENT and not EPISODE_CHECK
+    OUT=ROOT/'examples/socialjax_gpu_feasibility_v1'
 sys.path.insert(0,str(SOURCE))
 import jax
 import numpy as np
@@ -31,9 +36,12 @@ def main():
     OUT.mkdir(parents=True,exist_ok=True)
     commit=subprocess.check_output(['git','rev-parse','HEAD'],cwd=SOURCE,text=True).strip()
     assert commit=='ac976f2911a2831760b53ac89a5c4229b1c6e12d'
-    status=subprocess.check_output(['git','status','--porcelain','--untracked-files=no'],cwd=SOURCE,text=True)
+    # This checkout was created by Windows Git: normalize CRLF consistently
+    # when checking it from WSL, without changing source or repository config.
+    status=subprocess.check_output(['git','-c','core.autocrlf=true','-c','core.filemode=false',
+                                   'status','--porcelain','--untracked-files=no'],cwd=SOURCE,text=True)
     assert not status.strip(),status
-    for name in ['cleanup','harvest_open']:
+    for name in (['cleanup'] if GPU_CHECK else ['cleanup','harvest_open']):
         with initialize_config_dir(version_base=None,config_dir=str(SOURCE/'algorithms/IPPO/config')):
             cfg=compose(config_name=f'ippo_cnn_{name}',overrides=['reward=individual'])
         config=OmegaConf.to_container(cfg,resolve=True)
@@ -42,12 +50,15 @@ def main():
                       SEED=42,WANDB_MODE='disabled')
         if EPISODE_CHECK:
             config.update(NUM_STEPS=250,TOTAL_TIMESTEPS=4000,NUM_MINIBATCHES=10)
+        if GPU_CHECK:
+            config.update(NUM_ENVS=8,NUM_STEPS=1000,TOTAL_TIMESTEPS=16000,NUM_MINIBATCHES=16)
+            assert all(d.platform=='gpu' for d in jax.devices())
         assert not config['ENV_KWARGS']['shared_rewards']
         config['PARAMETER_SHARING']=not INDEPENDENT
         effective_reward_flags=require_private_reward(socialjax.make(config['ENV_NAME'],**config['ENV_KWARGS']))
         module=importlib.import_module(f'algorithms.IPPO.ippo_cnn_{name}')
         protocol=dict(source_commit=commit,source_dirty=False,task=name,
-            status='CPU integration smoke only; no convergence or cooperation claim',
+            status='GPU reduced-batch feasibility only; no convergence claim' if GPU_CHECK else 'CPU integration smoke only; no convergence or cooperation claim',
             original_config=original,executed_config=config,
             effective_reward_flags=effective_reward_flags,
             seed_call='jax.random.split(PRNGKey(42),1)[0], matching author runner',
@@ -70,6 +81,9 @@ def main():
         result=dict(task=name,elapsed_seconds=time.monotonic()-start,
             optimizer_steps=[int(s.step) for s in states],parameters_finite=True,metrics=metrics,
             caution='Reduced budget; episodes remain 1000 steps. Not training-curve reproduction.')
+        env_state=output['runner_state'][1]
+        result['final_returned_episode_returns']=np.asarray(env_state.returned_episode_returns).tolist()
+        result['final_returned_episode_lengths']=np.asarray(env_state.returned_episode_lengths).tolist()
         (OUT/f'{name}_result.json').write_text(json.dumps(result,indent=2),encoding='utf-8')
         print(json.dumps({k:result[k] for k in ['task','elapsed_seconds','optimizer_steps']}),flush=True)
         wandb.finish()
