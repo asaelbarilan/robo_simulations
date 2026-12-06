@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 138, in <module>
+    try:main()
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 85, in main
+    oldq=resolve(actor.forward.remote(ss)).detach().gather(1,actions)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 25, in remote
+    return copy.deepcopy(self.method(*copy.deepcopy(args),**copy.deepcopy(kwargs)))
+  File "/home/asael/.local/share/uv/python/cpython-3.9-linux-x86_64-gnu/lib/python3.9/copy.py", line 153, in deepcopy
+    y = copier(memo)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/torch/_tensor.py", line 85, in __deepcopy__
+    raise RuntimeError("Only Tensors created explicitly by the user "
+RuntimeError: Only Tensors created explicitly by the user (graph leaves) support the deepcopy protocol at the moment

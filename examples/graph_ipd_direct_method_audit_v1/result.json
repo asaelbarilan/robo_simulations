@@ -1,0 +1,1838 @@
+{
+  "protocol": "protocol.json",
+  "records": [
+    {
+      "round": 0,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 0,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 0,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 1,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.3
+      ],
+      "aligned_rewards": [
+        0.2,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 1,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 1,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 2,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 2,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 2,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 3,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.3
+      ],
+      "aligned_rewards": [
+        0.2,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 3,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 3,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 4,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 4,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 4,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 5,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 5,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 5,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 6,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 6,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 6,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 7,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 7,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 7,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 8,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 8,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 8,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 9,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.3
+      ],
+      "aligned_rewards": [
+        0.2,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 9,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        1
+      ],
+      "observed_rewards": [
+        0.2,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 9,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 10,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 10,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        -0.2
+      ],
+      "aligned_rewards": [
+        -0.2,
+        0.3
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 10,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        -0.2,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.2
+      ],
+      "numeric_mismatch": true
+    },
+    {
+      "round": 11,
+      "agent": 0,
+      "state_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "actions": [
+        1,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "aligned_rewards": [
+        -0.3,
+        -0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 11,
+      "agent": 1,
+      "state_events": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        0
+      ],
+      "observed_rewards": [
+        0.3,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        0.3
+      ],
+      "numeric_mismatch": false
+    },
+    {
+      "round": 11,
+      "agent": 2,
+      "state_events": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "reward_events": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "actions": [
+        0,
+        1
+      ],
+      "observed_rewards": [
+        -0.3,
+        0.3
+      ],
+      "aligned_rewards": [
+        0.3,
+        -0.3
+      ],
+      "numeric_mismatch": true
+    }
+  ],
+  "loss_checks": [
+    {
+      "round": 1,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.1022922471165657,
+      "broadcast_loss": 0.1022922471165657,
+      "aligned_loss": 0.10246780514717102,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 1,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.0630161240696907,
+      "broadcast_loss": 0.0630161240696907,
+      "aligned_loss": 0.06443436443805695,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 1,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.0398947075009346,
+      "broadcast_loss": 0.0398947075009346,
+      "aligned_loss": 0.026928488165140152,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 2,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.0736733227968216,
+      "broadcast_loss": 0.0736733227968216,
+      "aligned_loss": 0.08275400847196579,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 2,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.03450417146086693,
+      "broadcast_loss": 0.03450417146086693,
+      "aligned_loss": 0.026099927723407745,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 2,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.059154119342565536,
+      "broadcast_loss": 0.059154119342565536,
+      "aligned_loss": 0.04873703792691231,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 3,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.08200544118881226,
+      "broadcast_loss": 0.08200544118881226,
+      "aligned_loss": 0.08200544118881226,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 3,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.059733256697654724,
+      "broadcast_loss": 0.059733256697654724,
+      "aligned_loss": 0.054490819573402405,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 3,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.06567098200321198,
+      "broadcast_loss": 0.06567098200321198,
+      "aligned_loss": 0.05854855105280876,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 4,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.06309624016284943,
+      "broadcast_loss": 0.06309624016284943,
+      "aligned_loss": 0.06309624016284943,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 4,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.032786302268505096,
+      "broadcast_loss": 0.032786302268505096,
+      "aligned_loss": 0.02464141696691513,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 4,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.0654381588101387,
+      "broadcast_loss": 0.0654381588101387,
+      "aligned_loss": 0.06492821127176285,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 5,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.07474783807992935,
+      "broadcast_loss": 0.07474783807992935,
+      "aligned_loss": 0.07474783807992935,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 5,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.05011998862028122,
+      "broadcast_loss": 0.05011998862028122,
+      "aligned_loss": 0.035126760601997375,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 5,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08445222675800323,
+      "broadcast_loss": 0.08445222675800323,
+      "aligned_loss": 0.08505174517631531,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 6,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.06865633279085159,
+      "broadcast_loss": 0.06865633279085159,
+      "aligned_loss": 0.06865633279085159,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 6,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.054206814616918564,
+      "broadcast_loss": 0.054206814616918564,
+      "aligned_loss": 0.043473564088344574,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 6,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08184777200222015,
+      "broadcast_loss": 0.08184777200222015,
+      "aligned_loss": 0.09909051656723022,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 7,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.06307161599397659,
+      "broadcast_loss": 0.06307161599397659,
+      "aligned_loss": 0.06307161599397659,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 7,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.054041773080825806,
+      "broadcast_loss": 0.054041773080825806,
+      "aligned_loss": 0.04332452639937401,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 7,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08173523843288422,
+      "broadcast_loss": 0.08173523843288422,
+      "aligned_loss": 0.09883393347263336,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 8,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.057948388159275055,
+      "broadcast_loss": 0.057948388159275055,
+      "aligned_loss": 0.057948388159275055,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 8,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.05389443784952164,
+      "broadcast_loss": 0.05389443784952164,
+      "aligned_loss": 0.04318130761384964,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 8,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08162900805473328,
+      "broadcast_loss": 0.08162900805473328,
+      "aligned_loss": 0.0985860750079155,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 9,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.05324608087539673,
+      "broadcast_loss": 0.05324608087539673,
+      "aligned_loss": 0.05324608087539673,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 9,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.05375909060239792,
+      "broadcast_loss": 0.05375909060239792,
+      "aligned_loss": 0.04305337369441986,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 9,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08152872323989868,
+      "broadcast_loss": 0.08152872323989868,
+      "aligned_loss": 0.09834650158882141,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 10,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.06332959979772568,
+      "broadcast_loss": 0.06332959979772568,
+      "aligned_loss": 0.06332959979772568,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 10,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.03257082402706146,
+      "broadcast_loss": 0.03257082402706146,
+      "aligned_loss": 0.02083006501197815,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 10,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08143401890993118,
+      "broadcast_loss": 0.08143401890993118,
+      "aligned_loss": 0.09811481833457947,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 11,
+      "agent": 0,
+      "batch": 2,
+      "actual_loss": 0.049457255750894547,
+      "broadcast_loss": 0.049457255750894547,
+      "aligned_loss": 0.049457255750894547,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 11,
+      "agent": 1,
+      "batch": 2,
+      "actual_loss": 0.053684819489717484,
+      "broadcast_loss": 0.053684819489717484,
+      "aligned_loss": 0.04309768229722977,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    },
+    {
+      "round": 11,
+      "agent": 2,
+      "batch": 2,
+      "actual_loss": 0.08134457468986511,
+      "broadcast_loss": 0.08134457468986511,
+      "aligned_loss": 0.09789060056209564,
+      "target_shape": [
+        2
+      ],
+      "prediction_shape": [
+        2,
+        1
+      ]
+    }
+  ],
+  "mismatched_numeric_reward_buffers": 23,
+  "losses_differing_from_per_transition": 24,
+  "status": "Original class methods executed directly",
+  "limitation": "Diagnostic matching only; no cooperation or paper replication claim"
+}

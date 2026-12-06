@@ -1,0 +1,21 @@
+{
+  "python": "3.9.25",
+  "platform": "Ubuntu WSL, CPU only",
+  "author_requirements_sha256": "5069b9d661d085aa2bea0637934e91a5233e5a44b961b57c10d5e45a496551f8",
+  "core_pins": "All direct author requirement versions installed; torch CPU local version 1.10.2+cpu satisfies torch==1.10.2",
+  "added_dependency": {
+    "setuptools": "65.5.1",
+    "reason": "Pinned torch1.10.2 imports pkg_resources; clean uv venv lacked it and initial pytest collection failed"
+  },
+  "limitation": "Author requirements do not freeze transitive dependencies; this is not a bit-for-bit historical environment.",
+  "transitive_compatibility_pin": {
+    "pydantic": "1.10.13",
+    "reason": "Actual Ray2.0.1 actor creation failed because Pydantic2 lacks fields.ModelField. Original requirements did not constrain this transitive dependency."
+  },
+  "psutil_diagnostic": {
+    "external_package": "5.9.4 (previously 7.2.2)",
+    "ray_imported_package": "ray/thirdparty_files/psutil, version 5.9.2",
+    "result": "External package downgrade did not change the bundled import and did not repair startup. Ray watchdog failure remains unresolved."
+  },
+  "distributed_status": "Failed before actors ran; not a learning result"
+}

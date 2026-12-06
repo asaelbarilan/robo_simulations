@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 103, in <module>
+    try:main()
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 40, in main
+    actors=[RayDQNAgent.options(num_gpus=0,num_cpus=.01).remote(i,game,cfg,stm,seed_modifier=i) for i in range(3)]
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 40, in <listcomp>
+    actors=[RayDQNAgent.options(num_gpus=0,num_cpus=.01).remote(i,game,cfg,stm,seed_modifier=i) for i in range(3)]
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/actor.py", line 637, in remote
+    return actor_cls._remote(args=args, kwargs=kwargs, **updated_options)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/util/tracing/tracing_helper.py", line 387, in _invocation_actor_class_remote_span
+    return method(self, args, kwargs, *_args, **_kwargs)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/actor.py", line 966, in _remote
+    actor_id = worker.core_worker.create_actor(
+  File "python/ray/_raylet.pyx", line 1603, in ray._raylet.CoreWorker.create_actor
+  File "python/ray/_raylet.pyx", line 1608, in ray._raylet.CoreWorker.create_actor
+  File "python/ray/_raylet.pyx", line 385, in ray._raylet.prepare_args_and_increment_put_refs
+  File "python/ray/_raylet.pyx", line 376, in ray._raylet.prepare_args_and_increment_put_refs
+  File "python/ray/_raylet.pyx", line 418, in ray._raylet.prepare_args_internal
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/_private/worker.py", line 536, in get_serialization_context
+    context_map[job_id] = serialization.SerializationContext(self)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/_private/serialization.py", line 124, in __init__
+    serialization_addons.apply(self)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/util/serialization_addons.py", line 56, in apply
+    register_pydantic_serializer(serialization_context)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/util/serialization_addons.py", line 19, in register_pydantic_serializer
+    pydantic.fields.ModelField,
+AttributeError: module 'pydantic.fields' has no attribute 'ModelField'

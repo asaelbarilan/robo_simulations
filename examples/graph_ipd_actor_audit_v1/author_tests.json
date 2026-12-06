@@ -1,0 +1,9 @@
+{
+  "command": "python -m pytest tests/test_states.py tests/test_env.py -q",
+  "working_directory": "research/external/graph_ipd",
+  "status": "passed",
+  "passed": 4,
+  "warnings": 9,
+  "seconds": 22.4,
+  "scope": "Original state and environment tests only; not actor learning tests or paper results"
+}

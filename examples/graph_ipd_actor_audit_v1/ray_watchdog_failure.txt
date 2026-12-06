@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 103, in <module>
+    try:main()
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_actor_audit.py", line 43, in main
+    ray.get(actor.store.remote('actions',[(i>>shift)&1,0]))
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/_private/client_mode_hook.py", line 105, in wrapper
+    return func(*args, **kwargs)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/.venv_graph_ipd_original/lib/python3.9/site-packages/ray/_private/worker.py", line 2282, in get
+    raise value
+ray.exceptions.RayActorError: The actor died unexpectedly before finishing this task.
+	class_name: RayDQNAgent
+	actor_id: eb579248e926559c18f58c0001000000
+	pid: 619
+	namespace: 5f1497c1-f7dc-4dff-9f59-edc37a4dae74
+	ip: 192.168.81.61
+The actor is dead because its node has died. Node Id: 0baea4fcfd20505168a86743ce6b1e748ec1e0a798a74945c72f94be
+The actor never ran - it was cancelled before it started running.
