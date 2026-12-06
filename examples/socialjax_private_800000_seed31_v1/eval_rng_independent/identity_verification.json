@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "identical_episode_traces": 16,
+  "checkpoint_sha256": "6297b280816247104b5fd2e313298a8516c153512b782e1885111af0824817cf",
+  "reference_result_sha256": "4b7593f951e26643b35bcdcd6d4af8b4c56325bfe4221b7d038dc6e16864d7da",
+  "instrumented_result_sha256": "db50719b005300053ba8a3c05ff19e44a1c5b5ea4134d3f61928fe9211ba0552",
+  "scope": "Exact original rewards, actions, intended actions and done flags for initial and trained policies in all eight worlds. Added environment RNG trace only."
+}

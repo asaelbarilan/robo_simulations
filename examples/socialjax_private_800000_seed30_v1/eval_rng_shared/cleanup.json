@@ -1,0 +1,566 @@
+{
+  "status": "Reduced-budget frozen evaluation; no convergence or altruism claim",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "7621749176175312fa18b857ffd3670ae2a3b424c00cf7b4519128d060301c44",
+  "task": "cleanup",
+  "seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "steps_per_episode": 1000,
+  "intervention": "Shared first-agent sampling key; all seven splits retained; environment RNG stream unchanged",
+  "rng": "Shared first-agent sampling key; all seven splits retained; environment RNG stream unchanged",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "cleanup",
+      "seed": 27001,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 17.960500605999187,
+      "clean_actions_by_agent": [
+        123,
+        123,
+        123,
+        123,
+        123,
+        123,
+        123
+      ],
+      "requested_clean_actions_by_agent": [
+        123,
+        123,
+        123,
+        123,
+        123,
+        123,
+        123
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27001,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8015896179995252,
+      "clean_actions_by_agent": [
+        238,
+        158,
+        157,
+        99,
+        105,
+        104,
+        136
+      ],
+      "requested_clean_actions_by_agent": [
+        238,
+        158,
+        157,
+        99,
+        105,
+        104,
+        136
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27002,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8294932819999303,
+      "clean_actions_by_agent": [
+        113,
+        113,
+        112,
+        113,
+        113,
+        112,
+        112
+      ],
+      "requested_clean_actions_by_agent": [
+        113,
+        113,
+        112,
+        113,
+        113,
+        112,
+        112
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27002,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.858784803999697,
+      "clean_actions_by_agent": [
+        213,
+        160,
+        173,
+        82,
+        93,
+        99,
+        136
+      ],
+      "requested_clean_actions_by_agent": [
+        213,
+        160,
+        173,
+        82,
+        93,
+        99,
+        136
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27003,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7828449659991747,
+      "clean_actions_by_agent": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95
+      ],
+      "requested_clean_actions_by_agent": [
+        95,
+        95,
+        95,
+        95,
+        95,
+        95,
+        95
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27003,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7956754879996879,
+      "clean_actions_by_agent": [
+        233,
+        124,
+        142,
+        75,
+        76,
+        82,
+        113
+      ],
+      "requested_clean_actions_by_agent": [
+        233,
+        124,
+        142,
+        75,
+        76,
+        82,
+        113
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27004,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7515802810003152,
+      "clean_actions_by_agent": [
+        106,
+        106,
+        106,
+        106,
+        106,
+        106,
+        106
+      ],
+      "requested_clean_actions_by_agent": [
+        106,
+        106,
+        106,
+        106,
+        106,
+        106,
+        106
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27004,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8330827119998503,
+      "clean_actions_by_agent": [
+        189,
+        154,
+        154,
+        96,
+        96,
+        95,
+        147
+      ],
+      "requested_clean_actions_by_agent": [
+        189,
+        154,
+        154,
+        96,
+        96,
+        95,
+        147
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27005,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7960049110006366,
+      "clean_actions_by_agent": [
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98
+      ],
+      "requested_clean_actions_by_agent": [
+        98,
+        98,
+        98,
+        98,
+        98,
+        98,
+        98
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27005,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8200264830002197,
+      "clean_actions_by_agent": [
+        200,
+        132,
+        133,
+        80,
+        87,
+        80,
+        127
+      ],
+      "requested_clean_actions_by_agent": [
+        200,
+        132,
+        133,
+        80,
+        87,
+        80,
+        127
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27006,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8201663400004691,
+      "clean_actions_by_agent": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ],
+      "requested_clean_actions_by_agent": [
+        115,
+        115,
+        115,
+        115,
+        115,
+        115,
+        115
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27006,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.832282450999628,
+      "clean_actions_by_agent": [
+        214,
+        170,
+        152,
+        97,
+        98,
+        104,
+        155
+      ],
+      "requested_clean_actions_by_agent": [
+        214,
+        170,
+        152,
+        97,
+        98,
+        104,
+        155
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27007,
+      "policy": "initial",
+      "returns_by_agent": [
+        21.0,
+        21.0,
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        35.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7870193710004969,
+      "clean_actions_by_agent": [
+        118,
+        118,
+        118,
+        118,
+        118,
+        119,
+        118
+      ],
+      "requested_clean_actions_by_agent": [
+        118,
+        118,
+        118,
+        118,
+        118,
+        119,
+        118
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27007,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        7.0,
+        7.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8135244600007354,
+      "clean_actions_by_agent": [
+        222,
+        163,
+        166,
+        105,
+        108,
+        100,
+        160
+      ],
+      "requested_clean_actions_by_agent": [
+        222,
+        163,
+        166,
+        105,
+        108,
+        100,
+        160
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27008,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.7886526129996128,
+      "clean_actions_by_agent": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "requested_clean_actions_by_agent": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 27008,
+      "policy": "trained_800000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 0.8172959149997041,
+      "clean_actions_by_agent": [
+        258,
+        148,
+        159,
+        96,
+        89,
+        91,
+        137
+      ],
+      "requested_clean_actions_by_agent": [
+        258,
+        148,
+        159,
+        96,
+        89,
+        91,
+        137
+      ]
+    }
+  ]
+}

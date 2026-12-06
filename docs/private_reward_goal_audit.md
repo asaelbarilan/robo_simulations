@@ -142,3 +142,26 @@ does not support monotonicity or a general effect of the code corrections.
 The50k random-trained baseline is not ready, so no50k LL/LR/RR claim is made.
 All actor hashes and material-payoff accounting passed. See
 [the50k evaluation](../examples/graph_ipd_eval50000_comparison_v1/index.html).
+
+## CleanUp action-sampling control: three short-budget seeds
+
+All three800k seeds30/31/32 completed independent/shared action-key evaluation
+for both initial and trained policies over the same eight worlds. Instrumented
+independent evaluation exactly reproduced48 stored baseline traces. Shared
+action sampling retained all seven RNG splits and matched all48 external
+environment-key sequences. No reward or policy weights changed.
+
+Independent sampling returned zero in all cases. Shared sampling mean team
+return was17.2083 before training and3.7917 after training. Initial seed means
+were10.5/16.625/24.5; trained2.625/1.75/7.0. Every short-budget trained policy
+underperformed its initialization under shared sampling in mean team return.
+All three positive initial runs used world27007; trained positive runs used
+27007 plus one27006 occurrence. These are24 runs over eight repeated worlds,
+not24 independent world designs or training seeds. High action agreement
+under shared sampling is not evidence of useful learned helping.
+
+Training agent0 metrics did contain positive material rewards in each seed,
+so an explanation of literally no reward discovery is ruled out. Aggregate
+logged metrics cannot identify every actor or successful episode. The longer
+budget study and its sampling control remain incomplete. See
+[the sampling control](../examples/socialjax_rng_control_800000_v1/index.html).
