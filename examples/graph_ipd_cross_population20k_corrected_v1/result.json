@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "cases": [
+    {
+      "name": "self1",
+      "mode": "self",
+      "primary": 1,
+      "output": "graph_ipd_cross20k_corrected_self1_v1"
+    },
+    {
+      "name": "mix_p0_d1",
+      "mode": "mixed",
+      "primary": 0,
+      "donor": 1,
+      "output": "graph_ipd_cross20k_corrected_mix_p0_d1_v1"
+    },
+    {
+      "name": "mix_p1_d0",
+      "mode": "mixed",
+      "primary": 1,
+      "donor": 0,
+      "output": "graph_ipd_cross20k_corrected_mix_p1_d0_v1"
+    }
+  ]
+}

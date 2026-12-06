@@ -455,3 +455,32 @@ parallel environments than the publication; anchor reconstruction still lacks
 verified optimizer parameters and the full five-profile/50-trial study.
 Existing3D facility work is an original exploratory environment, not a paper
 reproduction. No successful benchmark run by itself closes the active goal.
+
+## Completed20k cross-population frozen compatibility
+
+Sessions44151/6402 exited0, all3 new cases each completed. Analysis verified
+64 evaluation worlds including reused source0 baselines, both source1 baselines
+and both mixtures. Every player and selector matched its declared source hash;
+all policy weights unchanged, selection counts and private payoff accounts passed.
+Two populations/condition, fixed20k checkpoint,8 worlds x1000 rounds per case.
+
+Original source0/source1 cooperative-action fractions .386803/.609145;
+mixtures low1/high0 .482457 and low0/high1 .548533. Against each player's own
+source-population baseline, each mixture has16 positive and16 negative player
+mean private-return changes; population mean changes -1.075781/+29.110156.
+Corrected source0/source1 .704834/.695779; mixtures .628773/.767650.
+Corrected low1/high0 has6 positive/26 negative player mean changes, mean-31.960938;
+low0/high1 has28 positive/4 negative, mean+28.609375.
+Cross-origin selection fractions .513297/.515793 original and .515270/.516156
+corrected. For context, uniform choice among31 candidates would cross origin
+with probability16/31=.516129; these fractions alone do not show a preference
+for unfamiliar partners. Origins are not an explicit observed group label.
+
+Interpretation: cooperation persists in these mixtures, but composition changes
+who benefits and can reduce individual returns. This is not a universal failure
+or success of transfer, and not costly helping: the intervention changes the
+whole partner population, not a single help action. We did not test continued
+learning, mid-episode partner replacement, local sensing or3D robots here.
+Only two training populations at an early checkpoint;8 evaluation worlds are
+not8 training replicates. Graph inspected;390 light/dark and1280 layout passed.
+See [complete cross-population report](../examples/graph_ipd_cross_population20k_analysis_v1/index.html).

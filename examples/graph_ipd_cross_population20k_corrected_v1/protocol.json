@@ -1,0 +1,79 @@
+{
+  "status": "Fixed before new cross-population evaluation; prior seed0 outcomes already inspected",
+  "parent_protocol": "docs/graph_ipd_policy_evaluation_protocol.json",
+  "conditions": [
+    "original",
+    "corrected"
+  ],
+  "training_round": 20000,
+  "training_repetitions": [
+    0,
+    1
+  ],
+  "worlds": [
+    10000,
+    10001,
+    10002,
+    10003,
+    10004,
+    10005,
+    10006,
+    10007
+  ],
+  "rounds": 1000,
+  "learning": false,
+  "new_cases": [
+    {
+      "name": "self1",
+      "mode": "self",
+      "primary": 1
+    },
+    {
+      "name": "mix_p0_d1",
+      "mode": "mixed",
+      "primary": 0,
+      "donor": 1
+    },
+    {
+      "name": "mix_p1_d0",
+      "mode": "mixed",
+      "primary": 1,
+      "donor": 0
+    }
+  ],
+  "existing_self0": "examples/graph_ipd_eval20000_{condition}_self_v1",
+  "mixing": "Replace players0..15 and their selectors with donor; retain16..31 from primary. Test both directions; no outcome-based selection.",
+  "baseline_for_individual": "Compare each mixed player to the same player identity in its own training-population self evaluation, paired by world. Low half uses donor baseline, high half primary baseline.",
+  "checks": [
+    "checkpoint and evaluator hashes",
+    "all64 policy hashes must match the specified origin",
+    "no policy updates",
+    "raw private material payoff accounting",
+    "all worlds retained",
+    "partner-selection counts and cross-origin interaction fraction"
+  ],
+  "measurements": [
+    "cooperation",
+    "private cumulative return and return per interaction per agent",
+    "interaction counts",
+    "own-origin baseline differences",
+    "cross-origin selection fraction"
+  ],
+  "limits": [
+    "Two training populations per code condition, not robust population statistics",
+    "Frozen compatibility, not continued learning or adaptation",
+    "History access remains global; not communication-free robotics",
+    "Fresh histories at evaluation start; not mid-episode replacement",
+    "Mix players and selectors together; no isolated player-versus-selector mechanism claim",
+    "20k is an early fixed snapshot, not convergence",
+    "Comparison worlds reused from previous protocol; exploratory not untouched confirmation",
+    "No intrinsic altruistic motive or causal individual sacrifice inference"
+  ],
+  "checkpoint_sha256": {
+    "examples/graph_ipd_long_original_v1/policy_rep0_round20000.pt": "38f612990166874c6e58c674b7093f3d6fa9cff076febaf216c17d6b617e628a",
+    "examples/graph_ipd_long_original_v1/policy_rep1_round20000.pt": "f3b721e579f43b363fd97040ae6f9485aa771b45252895d55b70c3e5ada29325",
+    "examples/graph_ipd_long_corrected_v1/policy_rep0_round20000.pt": "24e7a809260ed7d953496d7e4c7129809aeb3f958bad3f711128cd879dc9ce94",
+    "examples/graph_ipd_long_corrected_v1/policy_rep1_round20000.pt": "cb895bd2710a6ca06308ee37d5e6cbe74a947f3429ff532195cd652e67ededb4"
+  },
+  "evaluator_sha256": "5f2283edbd5dc7971bc1f04cb631239ba91e43d53ca389fe080e3a4f2fa1c5d1"
+}
