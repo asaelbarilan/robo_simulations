@@ -198,3 +198,17 @@ changes learning-rate annealing; training batch/budget still differ from paper.
 The all-three-seed8M RNG control has launched; cleaning availability control
 is ready but not yet run. No inference of useful cleaning or altruistic motive.
 See [budget report](../examples/socialjax_cleanup_budget_study_v1/index.html).
+
+
+## Complete 8M CleanUp sampling control
+
+All3 long-budget seeds completed exact independent replay and shared-key
+evaluation. All48 baseline traces and48 paired environmental key sequences
+passed. Trained independent seed means are0/209.125/0; shared0/166.25/0.
+The only positive trained seed remains31, with8/8 positive worlds under
+independent sampling and7/8 under shared sampling. Untrained shared means
+remain10.5/16.625/24.5, each positive only in world27007.
+Shared randomness does not rescue the two unsuccessful long runs.
+This is not a causal attribution to cleaning or intrinsic altruism.
+All-six-checkpoint cleaning ablation is now active; no outcomes claimed yet.
+See [long sampling report](../examples/socialjax_rng_control_8000000_v1/index.html).

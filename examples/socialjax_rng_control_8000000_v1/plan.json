@@ -1,0 +1,33 @@
+{
+  "budget": 8000000,
+  "seeds": [
+    30,
+    31,
+    32
+  ],
+  "worlds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "selection": "All declared final checkpoints; no return-based choice",
+  "protocol": "../../docs/socialjax_cleanup_reward_discovery_audit.json",
+  "conditions": [
+    "independent exact-replay control",
+    "shared action-key control"
+  ],
+  "policies": [
+    "initial",
+    "trained"
+  ],
+  "limitations": [
+    "Three training seeds; eight evaluation worlds are not eight training seeds",
+    "Shared randomness is an explicit coordination assumption",
+    "No intrinsic altruistic motivation inference"
+  ]
+}

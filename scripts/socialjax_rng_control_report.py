@@ -42,7 +42,9 @@ for ax,label in zip(axes,labels):
         ax.scatter([x-.06,x,x+.06],vals,c=['#a64712','#222222','#6c3ca0'],zorder=3)
     ax.set(xticks=[0,1],xticklabels=['Independent draws','Shared draws'],
            title='Initial policies' if label=='initial' else f'Trained {budget:,} steps',ylabel='Mean team return over 8 worlds')
-    ax.set_ylim(bottom=0)
+maximum = max(v for policy in aggregates.values() for condition in policy.values()
+              for v in condition['seed_mean_team_returns'])
+axes[0].set_ylim(0, max(1., maximum*1.1))
 fig.tight_layout()
 fig.savefig(out/'comparison.png',dpi=160)
 result=dict(status='Completed three-seed sampling control at fixed budget',budget=budget,

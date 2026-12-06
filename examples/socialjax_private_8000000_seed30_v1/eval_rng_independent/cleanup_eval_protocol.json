@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "steps": 1000,
+  "checkpoint": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/socialjax_private_8000000_seed30_v1/cleanup_params.msgpack",
+  "effective_reward_flags": {
+    "shared_rewards": false,
+    "svo": false,
+    "interest": false,
+    "inequity_aversion": false,
+    "cf": false
+  },
+  "checkpoint_sha256": "2b79af3ca39b988a6ba695897a2afa6400794c05dc80288ac94a1c3a81319f21",
+  "intervention": "Independent per-agent sampling; instrumented identity control",
+  "selection": "Fixed final checkpoint at declared training budget; no return-based policy selection",
+  "training_provenance": "Our saved independent private-reward training run"
+}

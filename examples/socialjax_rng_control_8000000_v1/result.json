@@ -1,0 +1,2178 @@
+{
+  "status": "Completed three-seed sampling control at fixed budget",
+  "budget": 8000000,
+  "aggregates": {
+    "initial": {
+      "independent": {
+        "seed_mean_team_returns": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mean_team_return": 0.0,
+        "positive_worlds": 0,
+        "total_worlds": 24,
+        "positive_world_ids": [],
+        "mean_action_agreement": 0.11202579365079364
+      },
+      "shared": {
+        "seed_mean_team_returns": [
+          10.5,
+          16.625,
+          24.5
+        ],
+        "mean_team_return": 17.208333333333332,
+        "positive_worlds": 3,
+        "total_worlds": 24,
+        "positive_world_ids": [
+          27007
+        ],
+        "mean_action_agreement": 0.999424603174603
+      }
+    },
+    "trained_8000000": {
+      "independent": {
+        "seed_mean_team_returns": [
+          0.0,
+          209.125,
+          0.0
+        ],
+        "mean_team_return": 69.70833333333333,
+        "positive_worlds": 8,
+        "total_worlds": 24,
+        "positive_world_ids": [
+          27001,
+          27002,
+          27003,
+          27004,
+          27005,
+          27006,
+          27007,
+          27008
+        ],
+        "mean_action_agreement": 0.12387103174603176
+      },
+      "shared": {
+        "seed_mean_team_returns": [
+          0.0,
+          166.25,
+          0.0
+        ],
+        "mean_team_return": 55.416666666666664,
+        "positive_worlds": 7,
+        "total_worlds": 24,
+        "positive_world_ids": [
+          27002,
+          27003,
+          27004,
+          27005,
+          27006,
+          27007,
+          27008
+        ],
+        "mean_action_agreement": 0.4901230158730159
+      }
+    }
+  },
+  "records": [
+    {
+      "seed": 30,
+      "directory": "socialjax_private_8000000_seed30_v1",
+      "status": "Single-checkpoint paired sampling control; not complete six-checkpoint study",
+      "rows": [
+        {
+          "world": 27001,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11133333333333334
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 1.0
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27001,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11795238095238095
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.49128571428571427
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11166666666666665
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9991428571428569
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11866666666666667
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.513952380952381
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.10776190476190475
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9988571428571428
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11823809523809523
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4869523809523809
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11333333333333336
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9997142857142857
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11490476190476191
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.503095238095238
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11614285714285714
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9991428571428569
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11638095238095238
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4818095238095238
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11190476190476191
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9997142857142857
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11038095238095239
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4891904761904762
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11195238095238096
+            },
+            "shared": {
+              "returns_by_agent": [
+                21.0,
+                21.0,
+                0.0,
+                0.0,
+                0.0,
+                7.0,
+                35.0
+              ],
+              "team_return": 84.0,
+              "mean_pairwise_action_agreement": 0.9991428571428569
+            }
+          },
+          "return_delta_by_agent": [
+            21.0,
+            21.0,
+            0.0,
+            0.0,
+            0.0,
+            7.0,
+            35.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11714285714285715
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.47257142857142853
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11200000000000002
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9995238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11461904761904762
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.496
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "summary": {
+        "initial": {
+          "independent": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.11201190476190476
+          },
+          "shared": {
+            "mean_team_return": 10.5,
+            "mean_pairwise_action_agreement": 0.9994047619047618
+          }
+        },
+        "trained_8000000": {
+          "independent": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.1160357142857143
+          },
+          "shared": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.4918571428571428
+          }
+        }
+      },
+      "verified": {
+        "identical_baseline_traces": 16,
+        "identical_environment_key_sequences": 16,
+        "frozen_checkpoint_sha256": "2b79af3ca39b988a6ba695897a2afa6400794c05dc80288ac94a1c3a81319f21"
+      },
+      "limits": [
+        "One trained population; eight worlds are not independent training seeds",
+        "Shared sampling randomness is a coordination assumption, not evidence of autonomous altruistic preferences",
+        "Initial-policy comparison must be retained: gains from the sampler alone are not learned helping",
+        "Joint action correlation control, not bitwise reproduction of batched training"
+      ]
+    },
+    {
+      "seed": 31,
+      "directory": "socialjax_private_8000000_seed31_v1",
+      "status": "Single-checkpoint paired sampling control; not complete six-checkpoint study",
+      "rows": [
+        {
+          "world": 27001,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11152380952380953
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9992380952380951
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27001,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                70.0,
+                35.0,
+                63.0,
+                77.0,
+                14.0,
+                56.0,
+                42.0
+              ],
+              "team_return": 357.0,
+              "mean_pairwise_action_agreement": 0.1381904761904762
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.5238571428571428
+            }
+          },
+          "return_delta_by_agent": [
+            -70.0,
+            -35.0,
+            -63.0,
+            -77.0,
+            -14.0,
+            -56.0,
+            -42.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11161904761904762
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 1.0
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                49.0,
+                14.0,
+                42.0,
+                112.0,
+                7.0,
+                28.0,
+                21.0
+              ],
+              "team_return": 273.0,
+              "mean_pairwise_action_agreement": 0.13461904761904764
+            },
+            "shared": {
+              "returns_by_agent": [
+                49.0,
+                14.0,
+                0.0,
+                63.0,
+                49.0,
+                56.0,
+                77.0
+              ],
+              "team_return": 308.0,
+              "mean_pairwise_action_agreement": 0.5843809523809524
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            -42.0,
+            -49.0,
+            42.0,
+            28.0,
+            56.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.10766666666666667
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9995238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                49.0,
+                21.0,
+                21.0,
+                91.0,
+                42.0,
+                70.0,
+                84.0
+              ],
+              "team_return": 378.0,
+              "mean_pairwise_action_agreement": 0.12642857142857145
+            },
+            "shared": {
+              "returns_by_agent": [
+                21.0,
+                7.0,
+                42.0,
+                21.0,
+                0.0,
+                7.0,
+                14.0
+              ],
+              "team_return": 112.0,
+              "mean_pairwise_action_agreement": 0.5773333333333333
+            }
+          },
+          "return_delta_by_agent": [
+            -28.0,
+            -14.0,
+            21.0,
+            -70.0,
+            -42.0,
+            -63.0,
+            -70.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11328571428571428
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9997142857142857
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                42.0,
+                0.0,
+                42.0,
+                63.0,
+                7.0,
+                14.0,
+                35.0
+              ],
+              "team_return": 203.0,
+              "mean_pairwise_action_agreement": 0.13471428571428573
+            },
+            "shared": {
+              "returns_by_agent": [
+                49.0,
+                49.0,
+                28.0,
+                63.0,
+                21.0,
+                56.0,
+                42.0
+              ],
+              "team_return": 308.0,
+              "mean_pairwise_action_agreement": 0.6055238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            7.0,
+            49.0,
+            -14.0,
+            0.0,
+            14.0,
+            42.0,
+            7.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11599999999999999
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9995238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                7.0,
+                14.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 21.0,
+              "mean_pairwise_action_agreement": 0.17666666666666667
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                7.0,
+                0.0,
+                0.0,
+                14.0,
+                0.0
+              ],
+              "team_return": 21.0,
+              "mean_pairwise_action_agreement": 0.4612380952380952
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            -14.0,
+            0.0,
+            14.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11185714285714286
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9988571428571427
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                28.0,
+                21.0,
+                14.0,
+                49.0,
+                35.0,
+                28.0,
+                7.0
+              ],
+              "team_return": 182.0,
+              "mean_pairwise_action_agreement": 0.14
+            },
+            "shared": {
+              "returns_by_agent": [
+                28.0,
+                56.0,
+                7.0,
+                28.0,
+                21.0,
+                91.0,
+                49.0
+              ],
+              "team_return": 280.0,
+              "mean_pairwise_action_agreement": 0.5926666666666667
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            35.0,
+            -7.0,
+            -21.0,
+            -14.0,
+            63.0,
+            42.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11214285714285714
+            },
+            "shared": {
+              "returns_by_agent": [
+                56.0,
+                42.0,
+                0.0,
+                14.0,
+                0.0,
+                14.0,
+                7.0
+              ],
+              "team_return": 133.0,
+              "mean_pairwise_action_agreement": 0.9984761904761905
+            }
+          },
+          "return_delta_by_agent": [
+            56.0,
+            42.0,
+            0.0,
+            14.0,
+            0.0,
+            14.0,
+            7.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                21.0,
+                28.0,
+                28.0,
+                35.0,
+                28.0
+              ],
+              "team_return": 140.0,
+              "mean_pairwise_action_agreement": 0.13071428571428573
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                49.0,
+                0.0,
+                21.0,
+                21.0,
+                35.0,
+                14.0
+              ],
+              "team_return": 140.0,
+              "mean_pairwise_action_agreement": 0.5317619047619047
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            49.0,
+            -21.0,
+            -7.0,
+            -7.0,
+            0.0,
+            -14.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11200000000000002
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9995238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                21.0,
+                14.0,
+                35.0,
+                35.0,
+                0.0,
+                14.0,
+                0.0
+              ],
+              "team_return": 119.0,
+              "mean_pairwise_action_agreement": 0.13676190476190478
+            },
+            "shared": {
+              "returns_by_agent": [
+                14.0,
+                21.0,
+                14.0,
+                63.0,
+                21.0,
+                28.0,
+                0.0
+              ],
+              "team_return": 161.0,
+              "mean_pairwise_action_agreement": 0.578095238095238
+            }
+          },
+          "return_delta_by_agent": [
+            -7.0,
+            7.0,
+            -21.0,
+            28.0,
+            21.0,
+            14.0,
+            0.0
+          ]
+        }
+      ],
+      "summary": {
+        "initial": {
+          "independent": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.11201190476190476
+          },
+          "shared": {
+            "mean_team_return": 16.625,
+            "mean_pairwise_action_agreement": 0.9993571428571428
+          }
+        },
+        "trained_8000000": {
+          "independent": {
+            "mean_team_return": 209.125,
+            "mean_pairwise_action_agreement": 0.13976190476190475
+          },
+          "shared": {
+            "mean_team_return": 166.25,
+            "mean_pairwise_action_agreement": 0.5568571428571428
+          }
+        }
+      },
+      "verified": {
+        "identical_baseline_traces": 16,
+        "identical_environment_key_sequences": 16,
+        "frozen_checkpoint_sha256": "2fce8996933b46b6bc26bdafd273ad0df97da5085082d60f9fdbfc0e49f05ef8"
+      },
+      "limits": [
+        "One trained population; eight worlds are not independent training seeds",
+        "Shared sampling randomness is a coordination assumption, not evidence of autonomous altruistic preferences",
+        "Initial-policy comparison must be retained: gains from the sampler alone are not learned helping",
+        "Joint action correlation control, not bitwise reproduction of batched training"
+      ]
+    },
+    {
+      "seed": 32,
+      "directory": "socialjax_private_8000000_seed32_v1",
+      "status": "Single-checkpoint paired sampling control; not complete six-checkpoint study",
+      "rows": [
+        {
+          "world": 27001,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.1112857142857143
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 1.0
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27001,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11561904761904764
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4376666666666667
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11157142857142857
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9994285714285712
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27002,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11319047619047617
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4331904761904762
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.10771428571428569
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9997142857142857
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27003,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11476190476190477
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4624761904761904
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11342857142857143
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9992380952380951
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27004,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11552380952380951
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4105714285714286
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11623809523809522
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9994285714285712
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27005,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11519047619047618
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.3828095238095238
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11190476190476191
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9995238095238093
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27006,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11804761904761905
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4290952380952381
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11223809523809525
+            },
+            "shared": {
+              "returns_by_agent": [
+                77.0,
+                35.0,
+                28.0,
+                0.0,
+                0.0,
+                0.0,
+                56.0
+              ],
+              "team_return": 196.0,
+              "mean_pairwise_action_agreement": 0.9995238095238095
+            }
+          },
+          "return_delta_by_agent": [
+            77.0,
+            35.0,
+            28.0,
+            0.0,
+            0.0,
+            0.0,
+            56.0
+          ]
+        },
+        {
+          "world": 27007,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.1141904761904762
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4019999999999999
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "initial",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.11204761904761906
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.9992380952380954
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "world": 27008,
+          "policy": "trained_8000000",
+          "conditions": {
+            "independent": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.12
+            },
+            "shared": {
+              "returns_by_agent": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "team_return": 0.0,
+              "mean_pairwise_action_agreement": 0.4154285714285714
+            }
+          },
+          "return_delta_by_agent": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "summary": {
+        "initial": {
+          "independent": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.11205357142857143
+          },
+          "shared": {
+            "mean_team_return": 24.5,
+            "mean_pairwise_action_agreement": 0.9995119047619047
+          }
+        },
+        "trained_8000000": {
+          "independent": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.11581547619047619
+          },
+          "shared": {
+            "mean_team_return": 0.0,
+            "mean_pairwise_action_agreement": 0.4216547619047619
+          }
+        }
+      },
+      "verified": {
+        "identical_baseline_traces": 16,
+        "identical_environment_key_sequences": 16,
+        "frozen_checkpoint_sha256": "9fbb6aeadabea32ba754ac793a7edc3da9bc64d8df06ecf11efd7644da10517f"
+      },
+      "limits": [
+        "One trained population; eight worlds are not independent training seeds",
+        "Shared sampling randomness is a coordination assumption, not evidence of autonomous altruistic preferences",
+        "Initial-policy comparison must be retained: gains from the sampler alone are not learned helping",
+        "Joint action correlation control, not bitwise reproduction of batched training"
+      ]
+    }
+  ],
+  "independent_training_seeds": 3,
+  "verified_identity_traces": 48,
+  "verified_environment_key_pairs": 48,
+  "limits": [
+    "Three training seeds; eight evaluation worlds are not eight training seeds",
+    "Shared randomness is an explicit coordination assumption",
+    "No intrinsic altruistic motivation inference",
+    "Not a budget comparison; longer-budget study reported separately",
+    "Identical action draws are a coordination device; agreement itself is not helpful behavior",
+    "Initialization results are essential controls; rare positive worlds do not establish robust learned cooperation"
+  ]
+}
