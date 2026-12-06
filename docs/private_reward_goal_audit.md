@@ -484,3 +484,23 @@ learning, mid-episode partner replacement, local sensing or3D robots here.
 Only two training populations at an early checkpoint;8 evaluation worlds are
 not8 training replicates. Graph inspected;390 light/dark and1280 layout passed.
 See [complete cross-population report](../examples/graph_ipd_cross_population20k_analysis_v1/index.html).
+
+## Post-hoc decomposition of cross-population private returns
+
+Exact paired-world accounting verified for1024 player/world comparisons:
+DeltaR = DeltaN * mean(payoff rate) + mean(N) *
+(-.1 Delta ownC + .5 Delta receivedC). Average only after individual
+decomposition. This is descriptive symmetric accounting, not causal mediation.
+Every player's sign of mean return change matches its mean payoff-rate change
+in all four mixtures. Thus the findings are not only a change in contact counts.
+Corrected low1/high0 mean components: contacts+11.759590,
+own-cost+6.916972,received-benefit-50.637499,total-31.960938.
+Corrected low0/high1: contacts-14.189669,own-cost-6.745773,
+received-benefit+49.544817,total+28.609375.
+A positive own-cost component means reduced cooperation expenditure, not more
+help. More encounters can be costly if average payoff is negative. Own-source
+baselines combine population subsets; their aggregate contact counts need not
+equal a complete32-player population. No losses of agents were simulated here.
+Same two populations, same20k snapshot; no new independent evidence or experiment.
+Mobile390 light/dark and1280 layout passed.
+See [return decomposition](../examples/graph_ipd_cross_return_decomposition_v1/index.html).
