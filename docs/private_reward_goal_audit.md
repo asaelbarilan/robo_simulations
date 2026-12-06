@@ -183,3 +183,18 @@ inference of stable sacrifice, intrinsic preferences or adaptive reciprocity.
 All forced contrasts, including states where policies did not select helping,
 remain in the artifact. Repeated-future design is documented but not run.
 See [the report](../examples/graph_ipd_action_study20k_analysis_v1/index.html).
+
+
+## Complete CleanUp training-budget study
+
+All six runs and frozen independent-sampling evaluations completed. The analyzer
+verified private reward flags, config differences, checkpoint hashes, raw reward
+and action traces, and identical initial-policy traces across paired budgets.
+At800k all three seeds return zero. At8M mean team returns by seeds30/31/32
+are0/209.125/0. Seed31 private means are32.375,13.125,30.625,58.625,
+16.625,30.625,27.125; the other two are zero for every player.
+This is one successful training seed, not consistent cooperation. Budget also
+changes learning-rate annealing; training batch/budget still differ from paper.
+The all-three-seed8M RNG control has launched; cleaning availability control
+is ready but not yet run. No inference of useful cleaning or altruistic motive.
+See [budget report](../examples/socialjax_cleanup_budget_study_v1/index.html).
