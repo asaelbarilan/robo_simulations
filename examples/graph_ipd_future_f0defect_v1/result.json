@@ -1,0 +1,1356 @@
+{
+  "status": "completed frozen-policy evaluation",
+  "plumbing_only": false,
+  "worlds": [
+    {
+      "seed": 10000,
+      "actors": [
+        {
+          "name": "dqn",
+          "policy_sha256": "0a6a423ffde01b3c031d16d91dbcfe2d6002b46256ae63c7451de014a392ec84",
+          "decision_sha256": {
+            "act": "4acfb687e463bd597e474db9e336a8f969984f2baddce5e093db3cfe2aa515e1"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              0,
+              1,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "73812d075500ed5bcda60b961b251722149c11f02852cbf9a8a06a52c558ff36",
+          "decision_sha256": {
+            "select_partner": "9b4bdf5ef875376e082101648c17d5225f2d8badbfca975d0c2d8f5ee2919a64"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              19,
+              11,
+              10,
+              10,
+              11,
+              7,
+              19,
+              10,
+              3
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "35907394e5403a853428e9780c7af534ad8b4febe51431403c02a65a7b7a602b",
+          "decision_sha256": {
+            "act": "0973122ab90be4487ec540871be1ab94c5a926cc56fa821ca8d919b6783780b1"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "35694db89b0a64e6cc76829bd5ba457360c9178948cffa4b38a45dd8827157c5",
+          "decision_sha256": {
+            "select_partner": "2c9bc8a9ff064d988fd9175c57ae544ddb0912077db72ab7d29dd31aa544750b"
+          },
+          "first_decisions": {
+            "select_partner": [
+              30,
+              31,
+              14,
+              11,
+              19,
+              11,
+              10,
+              30,
+              11,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "bb6269104e3636376682eedf0c4b75d1869167bef8e2d890ea7fd24d3cae19ee",
+          "decision_sha256": {
+            "act": "7479649f4176c2a256e12d26259cba094d654d57dc58cf51fbe25c14e67c7fd9"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "6ea8473acfc728d83491d8ce85829fb593519bbb4901f19b653f233f4d19981f",
+          "decision_sha256": {
+            "select_partner": "cc5332ef4ecb76c6a8806498161de79f88d9baf0b3c45b4a60bdeb0db1bda8fe"
+          },
+          "first_decisions": {
+            "select_partner": [
+              30,
+              30,
+              19,
+              10,
+              10,
+              4,
+              19,
+              10,
+              10,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "66dbadab472b30823a8263f04ecd34569bd09a920623a5d5b44c4d2fafa378d3",
+          "decision_sha256": {
+            "act": "12a4853e35f87694c4ac41f3b45be15ffa7ee995591d0fc530c3ad813bd4ab90"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "9b3722c32394f9e8cbaddc32a6dc5f02c992502516d37d3ff6b31b8c5619d7cc",
+          "decision_sha256": {
+            "select_partner": "21da88328f8263f86a7dfb1571df8f20ee322999f87d7fa989a3fe93ca7eb10b"
+          },
+          "first_decisions": {
+            "select_partner": [
+              23,
+              30,
+              19,
+              7,
+              10,
+              6,
+              19,
+              10,
+              10,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "be7087c8ff14b282e1cb09d8f7e48610f191ad5a94ce2195426dca6cd35cf434",
+          "decision_sha256": {
+            "act": "5fa85b1697f41164ae66e628d4bd87ffdfe605bdedb7aac3f12ec33650970fa0"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "aafbc9b5eba92f3715e53224b4b37e525b0406973c644fa01f29e1975201525d",
+          "decision_sha256": {
+            "select_partner": "ceed073001113fb1d702d7a705a9fcea5eae8678556cfafe4cd4de6a75974a66"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              19,
+              11,
+              3,
+              3,
+              13,
+              3,
+              11,
+              3
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "92ab1dfe2b1a3220f719c92c6ff00ee70188e19d474c4db9ef734edbdc6235a0",
+          "decision_sha256": {
+            "act": "c96452302ac6fb699d66fc80d999adc02a552eb7db4f841f003886120566b72b"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "d6bcc2ccdbfe296a57ea0a6f787acf97a682a74770e6853e9114d7b797a2e5c5",
+          "decision_sha256": {
+            "select_partner": "cefc49ddc205e27a7bca5d7741f2b75bf55d6d5df912b5935f9a1d3602dfc7ae"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              11,
+              30,
+              10,
+              19,
+              0,
+              7,
+              30,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "44b6030ee9034c45ce78e93490a2e1a89ed1aebb2123b8cc9205002605d70b97",
+          "decision_sha256": {
+            "act": "feae00c82a0d277f5c54414852d7d2214edaa632d56e1cb45b5d224993fc1fed"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "b6d8def71d32fc0aac47cc1fee12883956c21110f58480515402205921171a53",
+          "decision_sha256": {
+            "select_partner": "fc5faa959f575ab3cfe2859380fdb5e83db45bf2f463a4b17eafa048a1a560a0"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              10,
+              10,
+              11,
+              14,
+              30,
+              4,
+              11,
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "b164b93bfe5e7896a5b421ceb6a91f8a1c99688ea3a80a5403a75ff73e9fb8fd",
+          "decision_sha256": {
+            "act": "20ac78c2883eeda2be9b88f19b23a04b2ad6a35ff4c430b882347fd047cacc2c"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "1e2298587e4a65899a41b79686140166682fbd8de9205e8d7b8fd01919cb5cae",
+          "decision_sha256": {
+            "select_partner": "8d63af3dd28e32dbb89ee2d80bf4ad3eda6b0cea08f79037c1b09335efb54139"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              1,
+              11,
+              10,
+              11,
+              27,
+              0,
+              11,
+              30,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "fa3703d47b50056a754aa12a8bf62098590fba7536d263d515fac671cbc4fc65",
+          "decision_sha256": {
+            "act": "1478f807530a07bd1edcfebce832e36f70d5120b82e45fcac61f0e45e1158bf9"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "aa7cc0b509174faceba7e1e02539c201e57bc1a08817cb4a765d2dcae3e5bbd1",
+          "decision_sha256": {
+            "select_partner": "0fce003cbc0d57cd4b3a2ec078ce055d168ad67138142c10d1de6d4a17f5665f"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              11,
+              10,
+              10,
+              27,
+              0,
+              10,
+              30,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "392a551d77a2797203015b92d0c445ea7f2abb5aec2b858876f0730d74126372",
+          "decision_sha256": {
+            "act": "29e5483b6d7b64b87b713adb1212b2a29a13601d17eec245fd6fdf4a5b6ecd1b"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "41a47d50fa5bace9ce1237b07e9a4682a6b7699697ceaaf4e1c9208484d3922a",
+          "decision_sha256": {
+            "select_partner": "023e46d219d684d20b0859c00687a88b59c3f56927a88598cb7c5bcd71a8431a"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              30,
+              19,
+              27,
+              10,
+              3,
+              13,
+              3,
+              27,
+              27
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "d00d710776b76809b1bfaddcb583b5d8586297085fdddf0c270a96ed5eee5902",
+          "decision_sha256": {
+            "act": "38cde358af047d7fd96a446607a6aad5b984f73a49a7831c8726d61c09bf6921"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "b139815778676f996d94a2379c2da149bd09c146eeadc1ce06d78f60150fc674",
+          "decision_sha256": {
+            "select_partner": "bbe85b213d9f1e3fdcc1dc264d3ee67c101ddbe87624295c10ea9d17bfd73620"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              19,
+              3,
+              30,
+              19,
+              6,
+              11,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "7d9808a7e4ca6151f0960aefbfa291b132868efe3e2f78ed18d0988e160859f8",
+          "decision_sha256": {
+            "act": "0cbfd6fba0d0ccff914492ab3cafb1b681688a0d805050e67679027ef201e08a"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "dab678519ea4bc53366fcded60399cdc5168b2ea3d351e855c0cdfcf38f22420",
+          "decision_sha256": {
+            "select_partner": "0c303a8ccd7fc1fe72f2e7f3a479eda8ee0168ce7536c1ddd1e7fe693e197731"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              1,
+              10,
+              10,
+              10,
+              27,
+              0,
+              10,
+              30,
+              6
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "742d4b2c54604654c3dbffa0cec43605ce233017871e595eeacba276caac262a",
+          "decision_sha256": {
+            "act": "fa051d46067d5b7703fe08fdf9feb3c54d943ef87283e0061c4c0462d732eedc"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "3da6a2d81059c63993af0a2881a82959a426261290235d67c5d6810b38e46e01",
+          "decision_sha256": {
+            "select_partner": "fc3818e3c65d07b675468985d459a7d0884fac88e2ef02376ff435bc61673dfb"
+          },
+          "first_decisions": {
+            "select_partner": [
+              1,
+              10,
+              10,
+              14,
+              14,
+              3,
+              19,
+              19,
+              19,
+              19
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "fea5bfc5af3286b987fe91b5b2f4d074f822f0f529d33928c51dbfd278eaa45d",
+          "decision_sha256": {
+            "act": "a24f88f5d1669ce132b38e4511382bd6c4ab7e5fa041ebb1b351177a4f904aab"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "4c875d9b70396f94a490d2742886e4ad447852fb791194f3ccda177578966b11",
+          "decision_sha256": {
+            "select_partner": "772d43b96f0db726f4e4a068eba024c131b8b7b854fcb7d414b185be5a47f87c"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              10,
+              10,
+              27,
+              19,
+              10,
+              0,
+              3,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "4a19c8502f8642203bb09d46e3f2029cdcfb8df71aa8b5793f85b019cb35ec72",
+          "decision_sha256": {
+            "act": "7d3fabc1c9c9c67217425fcb221e865885dbb4017cdad70fc722fcef7c00eb01"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "6f71b424a71fb7ad6df6ae74a1d2c56f07d961e3e13cbf6c77a5972b8bdb3c90",
+          "decision_sha256": {
+            "select_partner": "4a3610e717708edf72d8ef0f57ffc25337eb1b1fa875ae5f88bfd3afae27b4d2"
+          },
+          "first_decisions": {
+            "select_partner": [
+              26,
+              30,
+              19,
+              7,
+              10,
+              4,
+              19,
+              10,
+              10,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "b606209b6d9ad0541a6b5138b8d6ca55d4277ce93198147b07dd7964fd9e1a5b",
+          "decision_sha256": {
+            "act": "2e0e5b453a4bd21cae534d6fa0bfb6ecf7ac2742c085408c81f5d19bd853fe3a"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "b7fd501711e6da9722fe6a7ded1a90d647f8ebf741f80d17250f579ea5280bdb",
+          "decision_sha256": {
+            "select_partner": "dc83d6a2e1356095c57f99f03b2bc4f1350fd92d945cec51c7477357d4a4dcfe"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              10,
+              11,
+              19,
+              11,
+              3,
+              19,
+              4,
+              30,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "f3f53ea1edc5d205624e1da64ad5bc7c8bfe4457facf503c1922c65e4771c16a",
+          "decision_sha256": {
+            "act": "8b6eb547d741fd67835db04d101d3a66d5909f231af6c7b90a33fd61e11d8622"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "e2682bb64045fa63a5915c0134e9682b9fdab71e5db178ab871744e24eb6b61c",
+          "decision_sha256": {
+            "select_partner": "bc38180035e49f4661bd5f2d1cee55eee4ba702738897433a9e2ba1c7808f63f"
+          },
+          "first_decisions": {
+            "select_partner": [
+              8,
+              19,
+              19,
+              11,
+              0,
+              19,
+              6,
+              11,
+              11,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "645104e8b9cd0f2c731b9a89c460230d32808bdf6acb8bba77d80f686eb038c8",
+          "decision_sha256": {
+            "act": "417d32d98d104874c5860603acb2ea6d668d757662fb3ab46eebc84ed8d4110c"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "718c912397f7ba7e96da82d40b69e5f1bf4fa2b2db2e559173e6c27109b553f9",
+          "decision_sha256": {
+            "select_partner": "d7818266841e6317b31d5adb35fb2ba45aa170a55084dd210d76a03f2a5ebc96"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              11,
+              19,
+              11,
+              10,
+              0,
+              30,
+              6,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "17cce0c739b6e08b94af704c232df21be8d332e42077ce64e77bc0887204125a",
+          "decision_sha256": {
+            "act": "6b5f7e8d4686ed7604c8111ddad82badd45987aac0d905d4598812767b5d65dd"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "29408986e2cebf926c16ed440bea30ecdbbf0862258488e7cf2058a4af98b407",
+          "decision_sha256": {
+            "select_partner": "86dfaf5c8b539c552cf675639d035c461c67ad8a15bb3fa2733e06edd26cf071"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              11,
+              0,
+              30,
+              19,
+              6,
+              10,
+              3,
+              6
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "32d6130d0dee913c1b5918dd3b93dcfb57afdf56facf1f4ab1ce5768dff4aae1",
+          "decision_sha256": {
+            "act": "c566a9c26de385dc048c65c142ef3cff190583adda756dc6a7b0324eff820e57"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              0,
+              1,
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "694a45da6a80e274869225c0d5e608ce5f2160dbeba8e14425eca6474f44f25b",
+          "decision_sha256": {
+            "select_partner": "4656e6011f8987f44cb42255715f54267d56e6e722e78e3cbc54dc1d0445ad4d"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              30,
+              30,
+              6,
+              10,
+              4,
+              13,
+              7,
+              7,
+              11
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "fadcbd36646923488eddc010f27309f2fbdc943eee82b87beced6b5cdf56ad34",
+          "decision_sha256": {
+            "act": "ea96d6041b637f48f0e6253e90d33fe208f80cb45232079cfff5fb1705180495"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "4c4c9ea4fb7d124376f54d7a57bb630135b6d34a83e324ab582f0b0c5e18056c",
+          "decision_sha256": {
+            "select_partner": "febd9edb5139602c6f6063759801ca61274986e4147da7c3e3046e12a7f1e2f5"
+          },
+          "first_decisions": {
+            "select_partner": [
+              30,
+              11,
+              30,
+              6,
+              30,
+              19,
+              10,
+              11,
+              11,
+              11
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "da05ee44cb683447ded5d2d002b28ff1eeb76f096a6a023fe535db08099481ed",
+          "decision_sha256": {
+            "act": "e82c2fcfee5ffdb9d66950275ae1f4ed94fd213d782f2be911b206f958d81048"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "82b993a461b41e178eaa0444bd0cf182b9aab26f95635637311721a070178fc1",
+          "decision_sha256": {
+            "select_partner": "8ace6af71c121379116d7ea922c6eeff88e9f649dbdb5a4b9c28b47562d9fa3f"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              10,
+              6,
+              11,
+              19,
+              30,
+              4,
+              10,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "977f3b6e40c042651f0968884f47a4b3089845dc629fd413d4946f7a5e0994a7",
+          "decision_sha256": {
+            "act": "3ed4a436437eec2d581df536d9ce92923333b0b8b2bdca60c6da7a3318af7521"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "ea01eba6e18791a2fa120f599357af2b87b7d6a005bc374170b92b10dc334036",
+          "decision_sha256": {
+            "select_partner": "473c4c287b1cfcc135940e38ee9df5c82a1002fe39dacb39417b700dbe2a4cfa"
+          },
+          "first_decisions": {
+            "select_partner": [
+              30,
+              19,
+              11,
+              19,
+              0,
+              6,
+              13,
+              19,
+              10,
+              3
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "5deb078adaf0eb000b7b7365ca7efd2c1ab1ab3631a9b8caf1558e33f76875b0",
+          "decision_sha256": {
+            "act": "7c4c2b940c41426e36a4cf6c83afababacfb8bb1a1dc39162a95bb812e1d109f"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "f05cd69243f64ca713b4b7bc661a84d95cfee4af7cbad63e0bca8150e20a9ece",
+          "decision_sha256": {
+            "select_partner": "a8ac1f1063cfbf55f58e0067ce7e704d28f85ad86a869b8ab3442a3d6e155b90"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              31,
+              19,
+              10,
+              19,
+              11,
+              10,
+              30,
+              11,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "c71a2430731fcb6d8bde5428c6a8a543c46072a547d63b2183e8b800e7fae9b2",
+          "decision_sha256": {
+            "act": "b8130d6ca308ceaabe47b7b59ccbdfcfc8a1476d0d956e5f0721b735613ec72b"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "2cd65b4ba84bb124b9de5c70256a7b9462d32558559061f63d710a5e48be4418",
+          "decision_sha256": {
+            "select_partner": "c225f304ec0dee89b1bd61be868dbdb5a16c9d91b685e0a3cd561fbd680d0ba3"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              19,
+              10,
+              19,
+              3,
+              27,
+              19,
+              11,
+              4,
+              11
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "3a3db7b18f10ea9cd994808ca31279c4bbefc9a99e310953cf5c1f239abfead5",
+          "decision_sha256": {
+            "act": "fc29b0d758b5b78ab7817ec615b9c1e91f865c09204f19c00cf3a7aad6659e95"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "0d678a80325f4bb7b48ffeac4f4569550f919aee8184fca587f3b5cf434e258e",
+          "decision_sha256": {
+            "select_partner": "5228f6a98e42453bb8b39c20f70569786ee187e58a5c7f8189ea79482120ce82"
+          },
+          "first_decisions": {
+            "select_partner": [
+              1,
+              30,
+              11,
+              0,
+              13,
+              30,
+              10,
+              7,
+              13,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "81eb5b90dc19afbfbcb901c5267ef1d5bc4d28b435c87dfc5d9ced05641391b6",
+          "decision_sha256": {
+            "act": "c3595b27b80cd3c88cb720ac171d6d58b6eda039418bdb818cfe2999829fc541"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "1b450e682c58edeb99d0c3c51cca524e8986c05e62b5881ed3e1d4fbe2d79af2",
+          "decision_sha256": {
+            "select_partner": "bb7c20095ca407916f41f41f6ccfe3ff620e103918c0755df90269a415c87a3c"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              6,
+              19,
+              11,
+              11,
+              27,
+              0,
+              10,
+              30,
+              10
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "8064b00a1f7c02dc3100cd7e5b2e0a64b1361ecbea9e93a8be06286145031b6c",
+          "decision_sha256": {
+            "act": "e404a4404b98a5aa070dc3faa41816deab880fe09c22e7a0c922965a38c1c9b2"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "55ba3a2027da7404d18575f0f3a0ee08b255940c504f85a2328907136a6f8a7d",
+          "decision_sha256": {
+            "select_partner": "11e17b06ac1cb53622e6cc4bd09d862efe9f300ab74087a1392d7e104a9688ca"
+          },
+          "first_decisions": {
+            "select_partner": [
+              30,
+              30,
+              30,
+              7,
+              10,
+              4,
+              13,
+              7,
+              7,
+              11
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "12f290b41066628352eff8fab03551f8518fc6cbbb13aee08a52ed03ebd5a6d1",
+          "decision_sha256": {
+            "act": "4ad32d978d4d35deba444a36d87c8155be32444c904b47ab08dbea4d7ae8da84"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "cb6ca8aef1417b3b4b54c258bb61dd5529f0fbfef02f7c2ef9104afda166e2cc",
+          "decision_sha256": {
+            "select_partner": "b514df3e3384cafe5b5e5822fed65cc086f9504b86606d3b7622c7a8f514f13e"
+          },
+          "first_decisions": {
+            "select_partner": [
+              11,
+              11,
+              11,
+              4,
+              10,
+              10,
+              19,
+              27,
+              30,
+              13
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "ee45b0811aca3a3b23f6a71f85a202b1991ef88ff53aa17e9a356269298865f9",
+          "decision_sha256": {
+            "act": "e5bcdf891f6f4579ab0bdf3798b2518ac0444ed2b683458688f92cc30d24596b"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "a3d255f5638b5a62a31b2b9b1e63a40f7c81a7be665d124837982604e55c963d",
+          "decision_sha256": {
+            "select_partner": "6dd220cb3d48db68ad1590e6efad989020f3385d85ea602bd159ac5a65a178e1"
+          },
+          "first_decisions": {
+            "select_partner": [
+              0,
+              11,
+              19,
+              11,
+              0,
+              4,
+              7,
+              19,
+              11,
+              27
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "19bbef3d1a85be401a904c829bdf11fc5ca12a00aee231901b5b7c77a18d122e",
+          "decision_sha256": {
+            "act": "9a882e85e847e9cd7b9597c617a4c6cbd8436ce3ff9804c2b519051a96c4825c"
+          },
+          "first_decisions": {
+            "act": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              0,
+              1,
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "34352d72e9c11e3856aa3136f7236686d4c09df074e9869d40c507f242486ec6",
+          "decision_sha256": {
+            "select_partner": "f9ea5bd8379a9df12f106e0b3ac7c0a4ef9d5be0065342d33b7f901a6291e6f7"
+          },
+          "first_decisions": {
+            "select_partner": [
+              31,
+              10,
+              10,
+              19,
+              19,
+              10,
+              0,
+              3,
+              3,
+              4
+            ]
+          }
+        },
+        {
+          "name": "dqn",
+          "policy_sha256": "d0a602d2656dbb2788a6b70e568caadaf298958c42aa711070387a202a299d20",
+          "decision_sha256": {
+            "act": "a3d6dc75e390c6f05757b007173a55cab3428eb32d664eac334d34505fffdb6b"
+          },
+          "first_decisions": {
+            "act": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "name": "sac_ps_dqn",
+          "policy_sha256": "b2baf8401895467cd16b473518d625711e09375d72eec4586a8a97e804aba08a",
+          "decision_sha256": {
+            "select_partner": "a365aac98bbb7849a214f7ea01f2d2689a36d19f0d96bdd98af2982640f8d6fb"
+          },
+          "first_decisions": {
+            "select_partner": [
+              26,
+              11,
+              30,
+              10,
+              19,
+              0,
+              7,
+              30,
+              3,
+              4
+            ]
+          }
+        }
+      ],
+      "policy_unchanged": true
+    }
+  ]
+}
