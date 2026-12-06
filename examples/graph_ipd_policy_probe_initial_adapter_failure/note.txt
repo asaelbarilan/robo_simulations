@@ -1,0 +1,1 @@
+Initial probe passed the full config to MatrixGameEnv instead of cfg.matgame; it failed before probing any policy. Fixed the local probe adapter; no training code or checkpoint changed.
