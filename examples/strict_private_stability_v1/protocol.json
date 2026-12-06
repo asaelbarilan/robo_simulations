@@ -1,0 +1,49 @@
+{
+  "agents": 6,
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "specs": [
+    [
+      "shared",
+      true
+    ],
+    [
+      "shared",
+      false
+    ],
+    [
+      "private",
+      true
+    ],
+    [
+      "clear",
+      true
+    ]
+  ],
+  "steps": 120000,
+  "checkpoints": [
+    30000,
+    60000,
+    120000
+  ],
+  "exploration_decay_steps": 24000,
+  "epsilon_floor": 0.05,
+  "gamma": 0.99,
+  "eval_worlds": [
+    2300000,
+    2300001,
+    2300002,
+    2300003,
+    2300004
+  ],
+  "eval_seconds": 3840,
+  "objective": "own material reward only",
+  "notes": "Same persistent training world across checkpoints; no reset, no model selection. Private control retains public activity lamp.",
+  "hashes": {
+    "src/uavsim/private_options_continuing.py": "6170aa3425b2d2a4a04b559d533ba0ca045b42ee24cd079ac47a2ebb75352a25",
+    "src/uavsim/persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18"
+  }
+}

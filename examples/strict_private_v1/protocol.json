@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "agents": [
+    3,
+    6
+  ],
+  "methods": [
+    "primitive",
+    "options"
+  ],
+  "steps": 30000,
+  "gamma": 0.99,
+  "coupling": "shared",
+  "clean_rate": 0.75,
+  "eval_seeds": [
+    2100000,
+    2100001,
+    2100002,
+    2100003,
+    2100004,
+    2100005,
+    2100006,
+    2100007,
+    2100008,
+    2100009
+  ],
+  "seconds": 960,
+  "objective": "own material reward only; all fixed-budget models reported",
+  "hashes": {
+    "src/uavsim/persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18",
+    "src/uavsim/private_options.py": "5a2e23fdcad7910810f05faaa8d2ceb812ebfde2f8ed4d57658339fc3480d02a"
+  }
+}

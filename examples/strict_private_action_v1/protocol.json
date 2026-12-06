@@ -1,0 +1,25 @@
+{
+  "training_seeds": [
+    1001,
+    1002,
+    1003
+  ],
+  "world_seeds": [
+    2400000,
+    2400001,
+    2400002
+  ],
+  "checkpoint": 30000,
+  "agents": 6,
+  "collection_seconds": 480,
+  "horizons": [
+    96,
+    960,
+    3840
+  ],
+  "intervention": "CLEAN versus WORK for one decision only",
+  "selection": "first chosen CLEAN per actor within window; absent actors reported",
+  "gamma": 0.99,
+  "partners": "frozen learned policies",
+  "no_social_reward": true
+}
