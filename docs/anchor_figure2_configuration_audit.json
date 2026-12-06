@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "source": "https://arxiv.org/pdf/2608.28409v1",
+  "source_pdf_sha256": "9ff10750b60c4fc97b47af9d8cee0cb33753be2d565a669ab0c36fdd8f10ce92",
+  "location": "PDF page 10, Figure 2, x-axis labels visually inspected after Poppler rendering",
+  "status": "Published configurations recovered; no new experiment or figure reproduction",
+  "profiles_in_left_to_right_order": [
+    [1, 1, 1, 1],
+    [10, 10, 10, 10],
+    [50, 50, 50, 50],
+    [10, 10, 1, 1],
+    [50, 50, 10, 10]
+  ],
+  "trials_per_profile": 50,
+  "conditions": ["Selfish", "Altruistic"],
+  "metrics_in_left_to_right_order": ["Mean Uncertainty", "Raw Risk", "Weighted Risk", "Min Pairwise Distance"],
+  "error_bars": "Standard error, per caption",
+  "existing_reconstruction_profile": [40, 40, 15, 15],
+  "existing_profile_source": "Figure 1 representative trajectory; not any Figure 2 profile",
+  "numerical_bar_values": "Not digitized; do not infer exact means from the rendered bars",
+  "remaining_unresolved": [
+    "alpha and beta values",
+    "numerical simulation duration; hardware snapshots through 30 seconds do not specify simulation duration",
+    "optimizer step size, iteration budget, stopping and update schedule",
+    "warm-start noise distribution, magnitude and seeds",
+    "quadrature and exact risk/distance aggregation conventions",
+    "printed utility/gradient discrepancies recorded in the earlier audit"
+  ],
+  "next_reproduction_requirement": "Use these five profiles when comparing with Figure 2, retain both modes and all declared trials; label unresolved settings as reconstruction choices. The existing 40/40/15/15 pilot and budget sensitivity cannot be treated as a Figure 2 replication.",
+  "strict_private_reward_goal": "This anchor prescribes social preferences; reproducing it remains a reference comparison, not evidence of independently learned altruism."
+}

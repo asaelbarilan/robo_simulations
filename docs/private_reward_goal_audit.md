@@ -4,6 +4,13 @@ Living research status, 2026-12-06. The goal remains active. No thesis or novelt
 
 ## Current status, 7 December 2026
 
+Figure 2's five value profiles have now been visually recovered from PDF page10:
+`[1,1,1,1]`, `[10,10,10,10]`, `[50,50,50,50]`, `[10,10,1,1]`, and
+`[50,50,10,10]`. The existing anchor reconstruction uses `[40,40,15,15]`
+from Figure1; it matches none of the Figure2 configurations. See
+[the configuration audit](anchor_figure2_configuration_audit.json). This closes
+a specification gap, not the missing parameter or full reproduction gaps.
+
 Completed frozen200k training-regime comparisons and frozen20k cross-population
 compatibility are documented below. Cross-population effects depend on composition;
 all player signs persist when measured per encounter. Continued adaptation in
