@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105
+  ],
+  "actors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "history": [
+    false,
+    true
+  ],
+  "modes": [
+    "frozen_exploring",
+    "adapting"
+  ],
+  "steps": 30000,
+  "exploration": "identical epsilon schedule for all six actors in both modes",
+  "source_checkpoint": 120000,
+  "focal_initialization": "zero Q",
+  "reward": "own material only",
+  "evaluation_worlds": [
+    3000000,
+    3000001,
+    3000002,
+    3000003,
+    3000004
+  ],
+  "seconds": 1920,
+  "selection": "all roles, all seeds; includes collapsed source without history",
+  "limitations": "new adaptation world and empty histories; no mid-world replacement; same-history opponents only",
+  "hashes": {
+    "src/uavsim/private_history_adaptation.py": "0cfcca989fc8d0a88b1dae1c47f74c8b1f45ed19aed689f84f0da6b494966211",
+    "src/uavsim/private_local_history.py": "0acfd359462e135f8d43420a8df89b00a7dcc2a066ac7391d568fa0282003c50",
+    "src/uavsim/persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18"
+  }
+}
