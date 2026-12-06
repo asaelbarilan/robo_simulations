@@ -1,0 +1,19 @@
+{
+  "status": "Declared after short-budget sampling control and before third long-budget result; no ablation outcomes inspected",
+  "task": "cleanup",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "training_seeds": [30, 31, 32],
+  "budgets": [800000, 8000000],
+  "evaluation_worlds": [27001, 27002, 27003, 27004, 27005, 27006, 27007, 27008],
+  "steps_per_episode": 1000,
+  "policies": ["initial", "fixed final trained checkpoint"],
+  "sampling": "Independent per-agent draws as in stored reference evaluations",
+  "intervention": "Replace each requested cleaning action 8 with stay action 6 for every agent; preserve policy sampling and environment RNG splitting",
+  "implementation": "Existing socialjax_frozen_eval.py cleanup --gpu --run RUN --disable-clean; no source environment or reward modification",
+  "readiness": "Start only once all six independent-sampling reference evaluations have completed",
+  "selection": "Evaluate all six declared checkpoints regardless of performance; never select by team return",
+  "primary": ["Within-world private return difference for each agent", "Sum of private-return differences as descriptive team effect", "Trained and initial policy effects retained separately"],
+  "verification": ["Identical checkpoint SHA256 across normal and ablated evaluation", "All social reward flags false", "All seven networks frozen", "Stored reward traces sum to per-agent returns", "Executed actions contain no cleaning; intended actions retained", "Same evaluation seeds and episode length", "No downstream-state identity requirement after interventions"],
+  "interpretation": "A return reduction establishes sensitivity to making cleaning unavailable for these frozen policies. It does not establish the personal cost of an individual helping act, intrinsic altruism, or an optimal policy under the changed environment.",
+  "limitations": ["Policies are not retrained after action replacement", "All-agent intervention combines individual and interaction effects", "Same eight development worlds reused", "Three independent training seeds only", "Batch size and training budgets remain different from paper", "Risk and agent loss are not modeled by this control"]
+}
