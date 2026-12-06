@@ -407,3 +407,19 @@ Generic report generator validates source hash, population counts and epsilon.
 Initial layout check preceded HTML creation and failed FILE_NOT_FOUND; after
 generation,390 light/dark and1280 light passed. No result was changed.
 See [200k player diagnostic](../examples/graph_ipd_player_probe200000_v1/index.html).
+
+
+## Complete200k training-regime comparison
+
+Random-trained evaluation sessions56928/45202 exited0;8 fixed worlds each.
+LL/LR/RR cooperation original .613150/.346850/.023475, corrected
+.861896/.726160/.023475. LR-RR mean private gain258.7/562.1484375;
+all32 player means positive in all three contrasts, both conditions.
+Provenance, checkpoint hashes, unchanged policies, eight worlds and raw
+material accounting verified. Plot inspected;390 light/dark and1280 passed.
+One population/regime, no convergence/intrinsic-preference claim.
+The random-original diagnostic has one conditional player(id16), choosingC
+on four highly cooperative histories; equal aggregate evaluation cooperation
+does not establish identical policies or history visitation.
+All four trainers now on repetition1. Repeated-future study still incomplete.
+See [200k regimes](../examples/graph_ipd_training_control200000_v1/index.html).
