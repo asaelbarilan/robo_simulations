@@ -376,3 +376,18 @@ Handles16645/2541 recorded in workspace research/graph_ipd_eval200000_handles.js
 Training repetitions, random-training controls and repeated-future study
 remain unfinished. Plot inspected; mobile390 light/dark and desktop1280
 passed layout QA. See [200k milestone](../examples/graph_ipd_milestone200000_v1/index.html).
+
+
+## Complete frozen200k learned versus random matching
+
+Sessions16645/2541 exited0. Four conditions, each8 fixed worlds x1000
+rounds, unchanged policies. Cooperation original .613150390625 versus
+.346849609375; corrected .861896484375 versus .72616015625.
+Mean private returns90.5203125 versus-122.5203125, and289.5171875
+versus180.928125. All32 identities improve both mean private return and
+mean per-interaction payoff in each condition. Checkpoint hashes, matched
+policy hashes, world identities and raw material accounting verified.
+Plot inspected, mobile390 light/dark and desktop1280 layout passed.
+One trained population/condition, global histories, no convergence or
+intrinsic altruism claim; random-trained200k controls still pending.
+See [frozen200k comparison](../examples/graph_ipd_eval200000_comparison_v1/index.html).
