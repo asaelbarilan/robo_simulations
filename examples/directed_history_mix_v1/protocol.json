@@ -1,0 +1,41 @@
+{
+  "source_seeds": [
+    1301,
+    1302,
+    1303,
+    1304,
+    1305
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "steps": [
+    120000,
+    240000
+  ],
+  "offsets": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "mixing": "actor i retains role i and receives Q from source index (i+offset)%5; all offsets retained",
+  "evaluation_worlds": [
+    4700000,
+    4700001,
+    4700002,
+    4700003,
+    4700004
+  ],
+  "seconds": 3840,
+  "comparison": "all source teams already evaluated on identical worlds; compare mean over all offsets with mean over sources",
+  "memory": "each robot starts unknown own memory, as in source evaluations; no policy updates during evaluation",
+  "limitations": "correlated mixtures; five source seeds; tests compatibility, not continued adaptation or learned reciprocity",
+  "hashes": {
+    "src/uavsim/directed_history_controls.py": "a4fa4cb200f7914d1998c992b6e942033f471c263b5e2148c4f7a1b8defe7e36",
+    "src/uavsim/directed_history.py": "02140b18d2ba7dfe5e4c56e2b7b6456aa93700b20fa2c3d249484accd976a4c7",
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+  }
+}

@@ -74,7 +74,7 @@ goal, establish an intrinsic altruistic objective, or settle a thesis question.
 | Information controls | Memoryless versus bounded own-action/load-trend history; no peer reward or identity in inputs | Twelve-fold table capacity/sample demand changes; ideal route gauges remain |
 | Dependency controls | Memoryless self-service comparison; history self-service control completed: learned selector prefers self-service, no positive-margin other-service in five seeds | Capability changes action set and geometry, not only dependence |
 | Stability | Continuous memoryless training, mixed partners, replacement/exploration controls; history extension to 240k completed with exact 120k policy/trajectory prefixes; mixed persistence results | No convergence proof; 120k action-cost results cannot be carried over to later checkpoints |
-| Changing learned partners | Extensive memoryless replacement and exploration factorials | History-enabled helping still needs corresponding partner-change evidence |
+| Changing learned partners | Memoryless replacement studies plus20 balanced frozen history-policy mixtures,100 matched-world evaluations; source hashes and120 role-policy equalities verified | Frozen compatibility only; history-enabled adaptation with learning replacement partners remains untested |
 | Literature alignment | Existing evidence ledger and focused 2026 partner-choice review linked from the entry page | Findings are not a demonstrated literature gap or original algorithm |
 | Reviewable artifacts | Code, policies, raw results, readable Hebrew reports and paired native rendering published | A long experiment log is not a completed paper or validated physical demonstration |
 
@@ -91,3 +91,23 @@ Do not select the highest team-return schedule as evidence of spontaneous helpin
 Use the duration/capability controls to decide the next targeted test. If costly candidates remain after more learning, re-probe the declared later checkpoints rather than cherry-picking earlier events. If self-service removes other-service preferences, describe task dependence explicitly. If history-enabled policy behavior is fragile under partner changes, report that as a limitation rather than introducing a social bonus.
 
 Completion remains unproven while these mechanisms and limits are unresolved. This audit should be updated with observed results, not with intentions or a narrower success criterion.
+
+## Reviewed robotic follow-ups previously outside the main index
+
+The saved240k action probe and history-policy mixing study were revalidated on
+6 December; no new training was performed for this review. Source/code hashes,
+policy identities and material reward accounting passed. See
+[the combined report](../examples/directed_history_mix_v1/index.html).
+
+At240k,33 eligible service states generated99 continuation replicates. Against
+working,16 states had negative mean own return and positive summed others'
+return at3840 steps;6 retained these signs in all three continuations. These
+are conditional sampled states, concentrated in a few source seeds, not33
+independent training populations. No state showed positive mean own and
+others-total undiscounted differences at that horizon. This does not establish
+expected-value optimality or an intrinsic altruistic motive.
+
+The20 frozen mixtures varied strongly, with no consistent direction of mean
+change across selection methods/checkpoints. Mixing can change compatibility
+without demonstrating learning-based adaptation to a new partner. The robotic
+requirement remains incomplete.

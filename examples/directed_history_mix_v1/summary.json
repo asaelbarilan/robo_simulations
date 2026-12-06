@@ -1,0 +1,202 @@
+[
+  {
+    "name": "random_120000_offset0",
+    "selection": "random",
+    "steps": 120000,
+    "offset": 0,
+    "material": 104.32000000000001,
+    "source_mean": 1862.208,
+    "strict_feasible_other": 0,
+    "services": 6
+  },
+  {
+    "name": "random_120000_offset1",
+    "selection": "random",
+    "steps": 120000,
+    "offset": 1,
+    "material": 3302.6400000000003,
+    "source_mean": 1862.208,
+    "strict_feasible_other": 82,
+    "services": 1047
+  },
+  {
+    "name": "random_120000_offset2",
+    "selection": "random",
+    "steps": 120000,
+    "offset": 2,
+    "material": 151.92000000000002,
+    "source_mean": 1862.208,
+    "strict_feasible_other": 0,
+    "services": 21
+  },
+  {
+    "name": "random_120000_offset3",
+    "selection": "random",
+    "steps": 120000,
+    "offset": 3,
+    "material": 101.19999999999999,
+    "source_mean": 1862.208,
+    "strict_feasible_other": 0,
+    "services": 5
+  },
+  {
+    "name": "random_120000_offset4",
+    "selection": "random",
+    "steps": 120000,
+    "offset": 4,
+    "material": 3660.7200000000003,
+    "source_mean": 1862.208,
+    "strict_feasible_other": 60,
+    "services": 1251
+  },
+  {
+    "name": "random_240000_offset0",
+    "selection": "random",
+    "steps": 240000,
+    "offset": 0,
+    "material": 104.32000000000001,
+    "source_mean": 1385.6960000000001,
+    "strict_feasible_other": 0,
+    "services": 6
+  },
+  {
+    "name": "random_240000_offset1",
+    "selection": "random",
+    "steps": 240000,
+    "offset": 1,
+    "material": 3043.4400000000005,
+    "source_mean": 1385.6960000000001,
+    "strict_feasible_other": 9,
+    "services": 967
+  },
+  {
+    "name": "random_240000_offset2",
+    "selection": "random",
+    "steps": 240000,
+    "offset": 2,
+    "material": 133.28000000000003,
+    "source_mean": 1385.6960000000001,
+    "strict_feasible_other": 2,
+    "services": 14
+  },
+  {
+    "name": "random_240000_offset3",
+    "selection": "random",
+    "steps": 240000,
+    "offset": 3,
+    "material": 3528.6400000000003,
+    "source_mean": 1385.6960000000001,
+    "strict_feasible_other": 14,
+    "services": 1162
+  },
+  {
+    "name": "random_240000_offset4",
+    "selection": "random",
+    "steps": 240000,
+    "offset": 4,
+    "material": 106.63999999999999,
+    "source_mean": 1385.6960000000001,
+    "strict_feasible_other": 0,
+    "services": 7
+  },
+  {
+    "name": "learned_120000_offset0",
+    "selection": "learned",
+    "steps": 120000,
+    "offset": 0,
+    "material": 113.84,
+    "source_mean": 659.2639999999999,
+    "strict_feasible_other": 0,
+    "services": 17
+  },
+  {
+    "name": "learned_120000_offset1",
+    "selection": "learned",
+    "steps": 120000,
+    "offset": 1,
+    "material": 119.28000000000002,
+    "source_mean": 659.2639999999999,
+    "strict_feasible_other": 2,
+    "services": 19
+  },
+  {
+    "name": "learned_120000_offset2",
+    "selection": "learned",
+    "steps": 120000,
+    "offset": 2,
+    "material": 115.6,
+    "source_mean": 659.2639999999999,
+    "strict_feasible_other": 0,
+    "services": 15
+  },
+  {
+    "name": "learned_120000_offset3",
+    "selection": "learned",
+    "steps": 120000,
+    "offset": 3,
+    "material": 114.64000000000001,
+    "source_mean": 659.2639999999999,
+    "strict_feasible_other": 0,
+    "services": 17
+  },
+  {
+    "name": "learned_120000_offset4",
+    "selection": "learned",
+    "steps": 120000,
+    "offset": 4,
+    "material": 3026.8800000000006,
+    "source_mean": 659.2639999999999,
+    "strict_feasible_other": 205,
+    "services": 924
+  },
+  {
+    "name": "learned_240000_offset0",
+    "selection": "learned",
+    "steps": 240000,
+    "offset": 0,
+    "material": 731.1200000000001,
+    "source_mean": 1003.7760000000001,
+    "strict_feasible_other": 0,
+    "services": 431
+  },
+  {
+    "name": "learned_240000_offset1",
+    "selection": "learned",
+    "steps": 240000,
+    "offset": 1,
+    "material": 306.15999999999997,
+    "source_mean": 1003.7760000000001,
+    "strict_feasible_other": 0,
+    "services": 273
+  },
+  {
+    "name": "learned_240000_offset2",
+    "selection": "learned",
+    "steps": 240000,
+    "offset": 2,
+    "material": 2269.3599999999997,
+    "source_mean": 1003.7760000000001,
+    "strict_feasible_other": 7,
+    "services": 703
+  },
+  {
+    "name": "learned_240000_offset3",
+    "selection": "learned",
+    "steps": 240000,
+    "offset": 3,
+    "material": 114.64000000000001,
+    "source_mean": 1003.7760000000001,
+    "strict_feasible_other": 0,
+    "services": 17
+  },
+  {
+    "name": "learned_240000_offset4",
+    "selection": "learned",
+    "steps": 240000,
+    "offset": 4,
+    "material": 1555.1199999999994,
+    "source_mean": 1003.7760000000001,
+    "strict_feasible_other": 72,
+    "services": 461
+  }
+]

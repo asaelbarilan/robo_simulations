@@ -1,0 +1,38 @@
+[
+  {
+    "selection": "random",
+    "steps": 120000,
+    "source_mean": 1862.208,
+    "mixed_mean": 1464.1600000000003,
+    "mixed_min": 101.19999999999999,
+    "mixed_max": 3660.7200000000003,
+    "strict_feasible_other": 142
+  },
+  {
+    "selection": "random",
+    "steps": 240000,
+    "source_mean": 1385.6960000000001,
+    "mixed_mean": 1383.2640000000004,
+    "mixed_min": 104.32000000000001,
+    "mixed_max": 3528.6400000000003,
+    "strict_feasible_other": 25
+  },
+  {
+    "selection": "learned",
+    "steps": 120000,
+    "source_mean": 659.2639999999999,
+    "mixed_mean": 698.0480000000001,
+    "mixed_min": 113.84,
+    "mixed_max": 3026.8800000000006,
+    "strict_feasible_other": 207
+  },
+  {
+    "selection": "learned",
+    "steps": 240000,
+    "source_mean": 1003.7760000000001,
+    "mixed_mean": 995.28,
+    "mixed_min": 114.64000000000001,
+    "mixed_max": 2269.3599999999997,
+    "strict_feasible_other": 79
+  }
+]
