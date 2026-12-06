@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008
+  ],
+  "steps": 1000,
+  "checkpoint": "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/examples/socialjax_private_800000_seed32_v1/cleanup_params.msgpack",
+  "effective_reward_flags": {
+    "shared_rewards": false,
+    "svo": false,
+    "interest": false,
+    "inequity_aversion": false,
+    "cf": false
+  },
+  "checkpoint_sha256": "53c9710979694d2c30960a6f9d5f7be16765f6a5fa5c26fcedbd3fc23146093f",
+  "intervention": "Replace every requested cleaning action 8 with stay 6; frozen policies",
+  "selection": "Fixed final checkpoint at declared training budget; no return-based policy selection",
+  "training_provenance": "Our saved independent private-reward training run"
+}

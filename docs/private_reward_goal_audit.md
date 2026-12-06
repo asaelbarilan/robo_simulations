@@ -229,3 +229,19 @@ training population per regime/condition, not cross-seed convergence.
 All evaluation protocols, actor hashes, checkpoint hashes and material
 accounting passed. Global history and unlimited interactions remain robotics gaps.
 See [matched50k report](../examples/graph_ipd_training_control50000_v1/index.html).
+
+
+## Complete all-six-checkpoint cleaning-availability control
+
+All96 paired initial/trained world records were retained and validated.
+The one successful8M seed31 falls from mean team return209.125 to0 when
+all requested cleaning actions are replaced by stay; all seven private
+means fall to0. All other trained and all initial policies remain0.
+This supports dependence of the successful frozen policy on cleaning
+availability. It does not isolate an individual's helping cost, recipient
+benefit, conditional expected sacrifice, reciprocity or intrinsic preference.
+The all-agent action substitution changes downstream states and policies
+were not retrained. One successful seed out of3 remains a robustness gap.
+Raw reward sums, requested/executed action mapping, checkpoint/source
+hashes and fixed protocols passed. Mobile report and plot checked.
+See [cleaning report](../examples/socialjax_cleaning_ablation_v1/index.html).
