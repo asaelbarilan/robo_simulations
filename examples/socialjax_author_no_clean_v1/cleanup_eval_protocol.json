@@ -1,0 +1,12 @@
+{
+  "seeds": [
+    17001,
+    17002
+  ],
+  "steps": 1000,
+  "checkpoint": "C:\\Users\\Asael\\PycharmProjects\\swarms\\research\\external\\SocialJax_v1_1_0\\checkpoints\\clean_up_seed30_reward_individual.pkl",
+  "checkpoint_sha256": "c2681adc35db056a4a846a770811a62dc03cabced57b5d9df87e4eb579f6f15f",
+  "intervention": "Replace every requested cleaning action 8 with stay 6; frozen policies",
+  "selection": "Both published task checkpoints fixed before observing evaluation returns; no policy selection",
+  "training_provenance": "unknown for author checkpoint; filename is not a training log"
+}

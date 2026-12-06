@@ -1,0 +1,19 @@
+{
+  "paper": "https://arxiv.org/html/2503.14576v3",
+  "paper_table": 8,
+  "paper_total_timesteps": 300000000,
+  "repository_default_timesteps": 100000000,
+  "paper_num_envs": 256,
+  "paper_num_steps": 1000,
+  "observed_reset_shape": [7,11,11,19],
+  "observed_reset_dtype": "float32",
+  "shape_measurement": "jax.eval_shape(env.reset, PRNGKey(0)) with author Clean_up defaults and num_agents=7",
+  "raw_rollout_observation_bytes": 16479232000,
+  "raw_rollout_observation_GiB": 15.347480773925781,
+  "calculation": "Python integer math.prod([7,11,11,19])*4*256*1000; does not measure compiler peak memory",
+  "local_gpu": "RTX 4060 Laptop GPU",
+  "local_gpu_memory_MiB": 8188,
+  "local_ram_bytes": 34053414912,
+  "gpu_runtime": "WSL Ubuntu, isolated Python3.12, JAX0.6.2 and CUDA12 plugins; device and tiny computation verified",
+  "conclusion": "Naive full rollout tensor exceeds local GPU capacity; full-size training not attempted. Reduced batches change the training protocol and must be labeled adaptations."
+}

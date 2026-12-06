@@ -1,0 +1,79 @@
+{
+  "status": "Author checkpoint inference only; training provenance unresolved",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "82daa827fb6fa91d002fd0ff90bbd9da8e04bbbefd8b32dea6fbbd4fd8a1fab7",
+  "task": "harvest_open",
+  "seeds": [
+    17001,
+    17002
+  ],
+  "steps_per_episode": 1000,
+  "rng": "One batched action key as in author shared-policy evaluation",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "harvest_open",
+      "seed": 17001,
+      "policy": "reference_initial",
+      "returns_by_agent": [
+        56.0,
+        322.0,
+        147.0,
+        140.0,
+        0.0,
+        140.0,
+        378.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 12.14000000001397
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17001,
+      "policy": "author_checkpoint",
+      "returns_by_agent": [
+        364.0,
+        413.0,
+        210.0,
+        161.0,
+        231.0,
+        182.0,
+        77.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 7.390999999945052
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17002,
+      "policy": "reference_initial",
+      "returns_by_agent": [
+        238.0,
+        280.0,
+        126.0,
+        280.0,
+        56.0,
+        0.0,
+        98.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 6.217999999993481
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17002,
+      "policy": "author_checkpoint",
+      "returns_by_agent": [
+        28.0,
+        7.0,
+        196.0,
+        112.0,
+        931.0,
+        343.0,
+        7.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 3.75
+    }
+  ]
+}

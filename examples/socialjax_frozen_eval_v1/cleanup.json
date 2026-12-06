@@ -1,0 +1,115 @@
+{
+  "status": "Reduced-budget frozen evaluation; no convergence or altruism claim",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "90a9c1c15bd456cd09860594fceb0ba452fae564f8465627097a9076a6cd2c22",
+  "task": "cleanup",
+  "seeds": [
+    17001,
+    17002
+  ],
+  "steps_per_episode": 1000,
+  "rng": "Separate sequential per-agent action keys, matching author evaluation; training uses shared keys",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "cleanup",
+      "seed": 17001,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 22.688000000081956,
+      "clean_actions_by_agent": [
+        127,
+        100,
+        117,
+        107,
+        105,
+        107,
+        115
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17001,
+      "policy": "trained_4000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 7.202999999979511,
+      "clean_actions_by_agent": [
+        133,
+        117,
+        120,
+        105,
+        114,
+        82,
+        122
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17002,
+      "policy": "initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 7.469000000040978,
+      "clean_actions_by_agent": [
+        102,
+        123,
+        123,
+        109,
+        113,
+        109,
+        104
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17002,
+      "policy": "trained_4000",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 7.64000000001397,
+      "clean_actions_by_agent": [
+        107,
+        132,
+        123,
+        107,
+        126,
+        89,
+        114
+      ]
+    }
+  ]
+}

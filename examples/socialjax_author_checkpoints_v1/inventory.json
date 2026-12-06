@@ -1,0 +1,244 @@
+[
+  {
+    "task": "cleanup",
+    "file": "clean_up_seed30_reward_individual.pkl",
+    "sha256": "c2681adc35db056a4a846a770811a62dc03cabced57b5d9df87e4eb579f6f15f",
+    "size": 1163141,
+    "arrays": {
+      "/params/CNN_0/Conv_0/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_0/kernel": {
+        "shape": [
+          5,
+          5,
+          19,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_1/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_1/kernel": {
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_2/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_2/kernel": {
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Dense_0/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Dense_0/kernel": {
+        "shape": [
+          3872,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_0/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_0/kernel": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_1/bias": {
+        "shape": [
+          9
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_1/kernel": {
+        "shape": [
+          64,
+          9
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_2/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_2/kernel": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_3/bias": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_3/kernel": {
+        "shape": [
+          64,
+          1
+        ],
+        "dtype": "float32"
+      }
+    },
+    "provenance": "Present in pinned author release; filename says seed30 reward_individual",
+    "training_budget": "not established from checkpoint",
+    "sharing": "single parameter tree; evaluate as shared policy"
+  },
+  {
+    "task": "harvest_open",
+    "file": "harvest_common_open_seed30_reward_individual.pkl",
+    "sha256": "82daa827fb6fa91d002fd0ff90bbd9da8e04bbbefd8b32dea6fbbd4fd8a1fab7",
+    "size": 1150081,
+    "arrays": {
+      "/params/CNN_0/Conv_0/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_0/kernel": {
+        "shape": [
+          5,
+          5,
+          15,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_1/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_1/kernel": {
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_2/bias": {
+        "shape": [
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Conv_2/kernel": {
+        "shape": [
+          3,
+          3,
+          32,
+          32
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Dense_0/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/CNN_0/Dense_0/kernel": {
+        "shape": [
+          3872,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_0/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_0/kernel": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_1/bias": {
+        "shape": [
+          8
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_1/kernel": {
+        "shape": [
+          64,
+          8
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_2/bias": {
+        "shape": [
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_2/kernel": {
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_3/bias": {
+        "shape": [
+          1
+        ],
+        "dtype": "float32"
+      },
+      "/params/Dense_3/kernel": {
+        "shape": [
+          64,
+          1
+        ],
+        "dtype": "float32"
+      }
+    },
+    "provenance": "Present in pinned author release; filename says seed30 reward_individual",
+    "training_budget": "not established from checkpoint",
+    "sharing": "single parameter tree; evaluate as shared policy"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "source": "https://arxiv.org/html/2608.28409v1",
+  "status": "Independent partial reconstruction; not author code or reproduced figures",
+  "seeds": [
+    1601,
+    1602,
+    1603
+  ],
+  "steps": 15,
+  "optimizer": "projected",
+  "iterations": 4,
+  "config": {
+    "values": [
+      40.0,
+      40.0,
+      15.0,
+      15.0
+    ],
+    "grid_size": 40,
+    "horizon": 4,
+    "step": 0.2,
+    "sensing_sigma": 0.1,
+    "alpha": 0.1,
+    "beta": 0.1,
+    "self_overlap": true
+  },
+  "missing_author_settings": [
+    "alpha",
+    "beta",
+    "optimizer budget and step size",
+    "warm-start perturbation distribution",
+    "simulation duration",
+    "quadrature"
+  ],
+  "declared_differences": [
+    "15 executed steps; paper duration unresolved",
+    "Fresh random direction at each round, not shifted warm-start trajectories",
+    "alpha=beta=0.1 chosen, not recovered",
+    "Finite differences and Dykstra projection with Armijo backtracking",
+    "No physical controller, barrier certificates, or sampled failures"
+  ],
+  "module_sha256": "6572b2869042ecb6fe3ab55ce21d11a8f5f2e71f98800845d2795de3134173b8"
+}

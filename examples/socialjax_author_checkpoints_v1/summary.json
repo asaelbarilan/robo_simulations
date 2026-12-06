@@ -1,0 +1,74 @@
+[
+  {
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "team_return": 0.0
+  },
+  {
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "team_return": 4004.0
+  },
+  {
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "team_return": 0.0
+  },
+  {
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "team_return": 4802.0
+  },
+  {
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "team_return": 1183.0
+  },
+  {
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "team_return": 1638.0
+  },
+  {
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "team_return": 1078.0
+  },
+  {
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "team_return": 1624.0
+  },
+  {
+    "task": "cleanup_no_clean",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "team_return": 0.0
+  },
+  {
+    "task": "cleanup_no_clean",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "team_return": 0.0
+  },
+  {
+    "task": "cleanup_no_clean",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "team_return": 0.0
+  },
+  {
+    "task": "cleanup_no_clean",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "team_return": 0.0
+  }
+]

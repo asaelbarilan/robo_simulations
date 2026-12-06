@@ -1,0 +1,61 @@
+{
+  "task": "cleanup",
+  "elapsed_seconds": 49.313000000081956,
+  "optimizer_steps": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "parameters_finite": true,
+  "metrics": {
+    "clean_action_info": [
+      93.75,
+      140.625
+    ],
+    "cleaned_water": [
+      69.3125,
+      69.96875
+    ],
+    "env_step": [
+      64,
+      128
+    ],
+    "loss": [
+      -0.019001558423042297,
+      -0.02216228097677231
+    ],
+    "original_rewards": [
+      0.0,
+      0.0
+    ],
+    "returned_episode": [
+      0.0,
+      0.0
+    ],
+    "returned_episode_lengths": [
+      0.0,
+      0.0
+    ],
+    "returned_episode_returns": [
+      0.0,
+      0.0
+    ],
+    "shaped_rewards": [
+      0.0,
+      0.0
+    ],
+    "update_step": [
+      1,
+      2
+    ],
+    "waste_cleared": [
+      69.3125,
+      69.96875
+    ]
+  },
+  "caution": "128 environment steps; episodes remain 1000 steps. Not training-curve reproduction."
+}

@@ -1,0 +1,45 @@
+{
+  "task": "harvest_open",
+  "elapsed_seconds": 45.125,
+  "optimizer_steps": [
+    32,
+    32,
+    32,
+    32,
+    32,
+    32,
+    32
+  ],
+  "parameters_finite": true,
+  "metrics": {
+    "AppleCount_info": [
+      61.734375,
+      58.59375
+    ],
+    "env_step": [
+      64,
+      128
+    ],
+    "loss": [
+      4.772928237915039,
+      89.28834533691406
+    ],
+    "returned_episode": [
+      0.0,
+      0.0
+    ],
+    "returned_episode_lengths": [
+      0.0,
+      0.0
+    ],
+    "returned_episode_returns": [
+      0.0,
+      0.0
+    ],
+    "update_step": [
+      1,
+      2
+    ]
+  },
+  "caution": "128 environment steps; episodes remain 1000 steps. Not training-curve reproduction."
+}

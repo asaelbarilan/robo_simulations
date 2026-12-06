@@ -1,0 +1,152 @@
+{
+  "status": "Author checkpoint inference only; training provenance unresolved",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "c2681adc35db056a4a846a770811a62dc03cabced57b5d9df87e4eb579f6f15f",
+  "task": "cleanup",
+  "seeds": [
+    17001,
+    17002
+  ],
+  "steps_per_episode": 1000,
+  "intervention": "disable_all_cleaning",
+  "rng": "One batched action key as in author shared-policy evaluation",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "cleanup",
+      "seed": 17001,
+      "policy": "reference_initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 14.609000000054948,
+      "clean_actions_by_agent": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requested_clean_actions_by_agent": [
+        130,
+        123,
+        117,
+        98,
+        104,
+        107,
+        115
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17001,
+      "policy": "author_checkpoint",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 4.219000000040978,
+      "clean_actions_by_agent": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requested_clean_actions_by_agent": [
+        226,
+        267,
+        254,
+        326,
+        268,
+        222,
+        323
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17002,
+      "policy": "reference_initial",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 4.077999999979511,
+      "clean_actions_by_agent": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requested_clean_actions_by_agent": [
+        109,
+        129,
+        117,
+        114,
+        126,
+        104,
+        111
+      ]
+    },
+    {
+      "task": "cleanup",
+      "seed": 17002,
+      "policy": "author_checkpoint",
+      "returns_by_agent": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 5.141000000061467,
+      "clean_actions_by_agent": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "requested_clean_actions_by_agent": [
+        272,
+        211,
+        254,
+        237,
+        243,
+        222,
+        388
+      ]
+    }
+  ]
+}

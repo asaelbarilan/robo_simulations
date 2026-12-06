@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-06",
+  "completed": [
+    "cleanup shared network 128 steps",
+    "harvest_open shared network 128 steps",
+    "cleanup independent networks 128 steps",
+    "harvest_open independent networks 128 steps",
+    "cleanup independent 4000 steps: four completed environment episodes",
+    "harvest_open independent 4000 steps: four completed environment episodes",
+    "20 frozen evaluation episodes checked against raw traces"
+  ],
+  "goal_status": "active",
+  "scientific_status": "Published shared-policy checkpoint succeeds in Clean Up and fails under disabled cleaning on two seeds. Training provenance unknown; no independent emergence or paper training-curve reproduction claim.",
+  "former_run": {
+    "command": "research/.venv_socialjax/Scripts/python.exe robo_simulations/scripts/socialjax_official_smoke.py --independent --episode-check",
+    "session_id": 87173,
+    "process_id": 40176,
+    "tasks_sequential": [
+      "cleanup",
+      "harvest_open"
+    ],
+    "steps_per_task": 4000,
+    "last_observation": "cleanup started; live exec session, CPU time increased from 389.78125 to 715.15625 seconds; no completed episode-check result file yet",
+    "instruction": "Re-poll session and inspect files before asserting completion or restarting. This status file is a historical observation, not proof of current liveness.",
+    "terminal_status": "exit 0; both task result files verified"
+  },
+  "live_experiments": [],
+  "gpu_status": "Compatibility test passed; no GPU training launched; device released"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "trained_4000",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "trained_4000",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "trained_4000",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_frozen_eval_v1",
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "trained_4000",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "harvest_open",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_checkpoints_v1",
+    "task": "harvest_open",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_no_clean_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_no_clean_v1",
+    "task": "cleanup",
+    "seed": 17001,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_no_clean_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "reference_initial",
+    "status": "passed"
+  },
+  {
+    "family": "socialjax_author_no_clean_v1",
+    "task": "cleanup",
+    "seed": 17002,
+    "policy": "author_checkpoint",
+    "status": "passed"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-06",
+  "scope": "Targeted reproduction-first refresh of existing review; not a new systematic review",
+  "existing_protocol": "../../../research/protocol.md",
+  "queries": ["Cooperative Risk-Aware Exploration Altruism", "2608.28409 github", "Brooks Butler altruism github", "Hamilton's Rule for Enabling Altruism code", "Multi-agent Reinforcement Learning in Sequential Social Dilemmas cleanup harvest"],
+  "anchor": {"url":"https://arxiv.org/html/2608.28409v1", "inspection":"methods and experiments plus existing PDF formula audit", "official_code":"not located in inspected paper and targeted search; absence not established", "tasks":1,"robots":4,"configurations":5,"trials_per_configuration":50},
+  "socialjax": {"url":"https://arxiv.org/html/2503.14576v3", "inspection":"methods/results and repository resources; preliminary", "paper_environments":9,"code":"https://github.com/cooperativex/SocialJax", "license":"Apache-2.0", "requirements_blob_sha":"9e5e9aab486a9e6c30b1617931138f54d10d8392", "pyproject_blob_sha":"9f6b3af1187565848b7e913a7a39900ae7f59158", "reproduced":false, "installation_note":"Published requirements request jax[cuda12]==0.6.2. Do not install into current simulator environment. Isolated compatible environment and resource coordination required before full training."},
+  "ssd2017": {"url":"https://arxiv.org/abs/1702.03037", "inspection":"abstract_only in this refresh", "tasks":["Gathering","Wolfpack"], "reproduced":false},
+  "hamilton2025": {"url":"https://faculty.sites.uci.edu/robotecology/hamiltons-rule-for-enabling-altruism-in-multi-agent-systems/", "inspection":"author abstract only in this refresh", "task":"waypoint navigation", "reproduced":false},
+  "next_gate":"Complete anchor missing-setting audit and sensitivity analysis before a figure-reproduction claim; then inspect and execute official SocialJax private-reward baselines in isolation."
+}

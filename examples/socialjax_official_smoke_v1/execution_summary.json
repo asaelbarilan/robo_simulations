@@ -1,0 +1,42 @@
+[
+  {
+    "family": "socialjax_official_smoke_v1",
+    "task": "cleanup",
+    "seconds": 29.469000000040978,
+    "optimizer_steps": 32
+  },
+  {
+    "family": "socialjax_official_smoke_v1",
+    "task": "harvest_open",
+    "seconds": 25.608999999938533,
+    "optimizer_steps": 32
+  },
+  {
+    "family": "socialjax_independent_smoke_v1",
+    "task": "cleanup",
+    "seconds": 49.313000000081956,
+    "optimizer_steps": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ]
+  },
+  {
+    "family": "socialjax_independent_smoke_v1",
+    "task": "harvest_open",
+    "seconds": 45.125,
+    "optimizer_steps": [
+      32,
+      32,
+      32,
+      32,
+      32,
+      32,
+      32
+    ]
+  }
+]

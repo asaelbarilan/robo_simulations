@@ -5,6 +5,46 @@ local communication, cooperative search and rescue, agent failures and replay.
 Extracted from the existing UAV architecture simulator, with its 36 native
 single-drone scenes retained. See [extraction provenance](docs/EXTRACTION.md).
 
+## Paper reproduction first (6 December 2026)
+
+The [anchor reconstruction](examples/anchor_reconstruction_pilot_v1/index.html)
+is explicitly partial; it does not reproduce the published figures.
+The [SocialJax execution audit](examples/socialjax_official_smoke_v1/index.html)
+runs the authors' unchanged IPPO loops in Clean Up and Harvest Open, with seven
+agents and individual rewards. Four smoke checks and two 4,000-step independent
+network checks completed; these budgets do not reproduce paper training curves.
+
+The [author-checkpoint report](examples/socialjax_author_checkpoints_v1/index.html)
+evaluates published shared-policy weights on two fresh seeds. Clean Up team
+return is 4,004 / 4,802 and falls to zero when every cleaning action is replaced
+with staying still. This establishes useful cleaning in those episodes, not
+altruistic preferences or independently learned cooperation: checkpoint training
+provenance is unresolved. Twenty evaluation episodes retain all-agent traces.
+
+Use a separate environment, not the simulator's dependencies. The scripts expect
+the author source at `../research/external/SocialJax_v1_1_0` relative to this repo:
+
+```bash
+git clone --depth 1 --branch socialjax_v1.1.0 https://github.com/cooperativex/SocialJax.git ../research/external/SocialJax_v1_1_0
+# Required commit: ac976f2911a2831760b53ac89a5c4229b1c6e12d
+# Install examples/socialjax_official_smoke_v1/requirements-cpu-lock.txt
+# in an isolated Python 3.12 environment, then use that interpreter:
+python scripts/socialjax_official_smoke.py --independent --episode-check
+python scripts/socialjax_checkpoint_inventory.py
+python scripts/socialjax_frozen_eval.py cleanup
+python scripts/socialjax_frozen_eval.py harvest_open
+python scripts/socialjax_frozen_eval.py cleanup --official
+python scripts/socialjax_frozen_eval.py harvest_open --official
+python scripts/socialjax_frozen_eval.py cleanup --official --disable-clean
+python scripts/verify_socialjax_evaluations.py
+python scripts/socialjax_checkpoint_report.py
+```
+
+The authors designate this release for reproduction and warn that later versions
+fix agent overlap. The paper's IPPO table uses 300 million steps, while the pinned
+repository defaults to 100 million. Neither budget has been reproduced here.
+See the [compute audit](examples/socialjax_official_smoke_v1/compute_audit.json).
+
 ## Aerial ball relay pilot
 
 The [ball-game report](examples/ball_relay_v1/index.html) adds a distinct task

@@ -1,0 +1,79 @@
+{
+  "status": "Reduced-budget frozen evaluation; no convergence or altruism claim",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "checkpoint_sha256": "1a2866f83c55c784c0306ce23520c606bc9b5dfdb477825fe786aeca95d3c256",
+  "task": "harvest_open",
+  "seeds": [
+    17001,
+    17002
+  ],
+  "steps_per_episode": 1000,
+  "rng": "Separate sequential per-agent action keys, matching author evaluation; training uses shared keys",
+  "metric_note": "Returns are scaled environment rewards; clean actions count attempts, not effective or altruistic contribution",
+  "rows": [
+    {
+      "task": "harvest_open",
+      "seed": 17001,
+      "policy": "initial",
+      "returns_by_agent": [
+        161.0,
+        84.0,
+        56.0,
+        126.0,
+        105.0,
+        140.0,
+        168.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 13.562999999965541
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17001,
+      "policy": "trained_4000",
+      "returns_by_agent": [
+        231.0,
+        161.0,
+        56.0,
+        49.0,
+        105.0,
+        336.0,
+        175.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 3.547000000020489
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17002,
+      "policy": "initial",
+      "returns_by_agent": [
+        196.0,
+        245.0,
+        224.0,
+        84.0,
+        196.0,
+        77.0,
+        0.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 3.437999999965541
+    },
+    {
+      "task": "harvest_open",
+      "seed": 17002,
+      "policy": "trained_4000",
+      "returns_by_agent": [
+        189.0,
+        210.0,
+        49.0,
+        70.0,
+        238.0,
+        287.0,
+        217.0
+      ],
+      "completed_episodes": 1,
+      "seconds": 3.64000000001397
+    }
+  ]
+}
