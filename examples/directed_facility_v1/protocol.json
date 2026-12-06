@@ -1,0 +1,32 @@
+{
+  "agents": 6,
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "allow_self": [
+    false,
+    true
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "steps": 30000,
+  "observation": "own route dirt, candidate route dirt/distance bins and self indicator; no partner identity or peer reward/history",
+  "parameter_sharing": "within each actor, same service value function for every candidate with same features",
+  "reward": "own deliveries and own service costs only",
+  "eligibility": "self exclusion is an abstract capability constraint, not a validated hardware constraint",
+  "evaluation_seeds": [
+    3500000,
+    3500001,
+    3500002,
+    3500003,
+    3500004
+  ],
+  "seconds": 1920,
+  "limits": "ideal public route gauges; crossing trajectories, no collision/contact physics; random selector averages recipient values",
+  "exploration": "uniform WORK/WAIT/SERVICE then uniform eligible recipient for both methods",
+  "source_hash": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839"
+}
