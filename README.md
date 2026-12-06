@@ -19,7 +19,13 @@ evaluates published shared-policy weights on two fresh seeds. Clean Up team
 return is 4,004 / 4,802 and falls to zero when every cleaning action is replaced
 with staying still. This establishes useful cleaning in those episodes, not
 altruistic preferences or independently learned cooperation: checkpoint training
-provenance is unresolved. Twenty evaluation episodes retain all-agent traces.
+provenance is unresolved. **The files are excluded from strict private-reward
+emergence evidence:** their latest modification is commit `7102d032` ("fix
+transfer"), and both TRANSFER and SVO save to the same `reward_individual`
+filenames. The TRANSFER configs actually mix others' rewards. The provenance
+audit and effective-reward gate are linked in the report; all six of our executed
+training configs separately pass the private-reward gate. Twenty evaluation
+episodes retain all-agent traces.
 
 Use a separate environment, not the simulator's dependencies. The scripts expect
 the author source at `../research/external/SocialJax_v1_1_0` relative to this repo:

@@ -24,6 +24,8 @@ from hydra import initialize_config_dir, compose
 from omegaconf import OmegaConf
 from flax import serialization
 import wandb
+import socialjax
+from socialjax_reward_audit import require_private_reward
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
@@ -42,10 +44,12 @@ def main():
             config.update(NUM_STEPS=250,TOTAL_TIMESTEPS=4000,NUM_MINIBATCHES=10)
         assert not config['ENV_KWARGS']['shared_rewards']
         config['PARAMETER_SHARING']=not INDEPENDENT
+        effective_reward_flags=require_private_reward(socialjax.make(config['ENV_NAME'],**config['ENV_KWARGS']))
         module=importlib.import_module(f'algorithms.IPPO.ippo_cnn_{name}')
         protocol=dict(source_commit=commit,source_dirty=False,task=name,
             status='CPU integration smoke only; no convergence or cooperation claim',
             original_config=original,executed_config=config,
+            effective_reward_flags=effective_reward_flags,
             seed_call='jax.random.split(PRNGKey(42),1)[0], matching author runner',
             code_sha256=hashlib.sha256(Path(module.__file__).read_bytes()).hexdigest(),
             jax_version=jax.__version__,devices=[str(x) for x in jax.devices()])

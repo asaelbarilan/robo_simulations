@@ -116,7 +116,8 @@
         "dtype": "float32"
       }
     },
-    "provenance": "Present in pinned author release; filename says seed30 reward_individual",
+    "provenance": "Present in pinned release; latest checkpoint change is fix transfer; reward-exchange runner writes this filename",
+    "evidence_use": "Excluded from strict individual-training emergence evidence; historical training log unavailable",
     "training_budget": "not established from checkpoint",
     "sharing": "single parameter tree; evaluate as shared policy"
   },
@@ -237,7 +238,8 @@
         "dtype": "float32"
       }
     },
-    "provenance": "Present in pinned author release; filename says seed30 reward_individual",
+    "provenance": "Present in pinned release; latest checkpoint change is fix transfer; reward-exchange runner writes this filename",
+    "evidence_use": "Excluded from strict individual-training emergence evidence; historical training log unavailable",
     "training_budget": "not established from checkpoint",
     "sharing": "single parameter tree; evaluate as shared policy"
   }

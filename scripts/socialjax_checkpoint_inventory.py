@@ -29,7 +29,8 @@ def main():
         walk(data)
         rows.append(dict(task=task,file=file,sha256=hashlib.sha256(p.read_bytes()).hexdigest(),
             size=p.stat().st_size,arrays=shapes,
-            provenance='Present in pinned author release; filename says seed30 reward_individual',
+            provenance='Present in pinned release; latest checkpoint change is fix transfer; reward-exchange runner writes this filename',
+            evidence_use='Excluded from strict individual-training emergence evidence; historical training log unavailable',
             training_budget='not established from checkpoint',sharing='single parameter tree; evaluate as shared policy'))
     out=root/'examples/socialjax_author_checkpoints_v1';out.mkdir(exist_ok=True)
     (out/'inventory.json').write_text(json.dumps(rows,indent=2),encoding='utf-8')

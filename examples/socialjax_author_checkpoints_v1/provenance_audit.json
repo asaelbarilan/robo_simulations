@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-06",
+  "url": "https://github.com/cooperativex/SocialJax/commit/7102d0320a317e2a19df0cfe187e750c1ee155cc",
+  "commit": "7102d0320a317e2a19df0cfe187e750c1ee155cc",
+  "message": "fix transfer",
+  "changed_checkpoints": [
+    {
+      "path": "checkpoints/clean_up_seed30_reward_individual.pkl",
+      "blob_sha": "872fa22244afcde8d4628081f0119639a6b9dbb5",
+      "status": "modified"
+    },
+    {
+      "path": "checkpoints/harvest_common_open_seed30_reward_individual.pkl",
+      "blob_sha": "da9e6231fe7bc7e3368a3fee8773173654a0c9a0",
+      "status": "modified"
+    }
+  ],
+  "changed_training_configs": [
+    {
+      "path": "algorithms/TRANSFER/config/transfer_base.yaml",
+      "patch": "@@ -36,5 +36,5 @@\n \n # WandB Params\n \"ENTITY\": \"\"\n-\"PROJECT\": \"socialjax\"\n+\"PROJECT\": \"transfer_fixed_socialjax\"\n \"WANDB_MODE\": \"online\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_cleanup.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"clean_up\"\n+\"NUM_ENVS\": 200\n \n \"ENV_KWARGS\": \n   \"num_agents\": 7\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_coins.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"coin_game\"\n+\"NUM_ENVS\": 600\n \n \"ENV_KWARGS\": \n   \"num_agents\": 2\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_coop_mining.yaml",
+      "patch": "@@ -3,7 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"coop_mining\"\n-\"NUM_ENVS\": 256\n+\"NUM_ENVS\": 200\n \"NUM_MINIBATCHES\": 300\n \n \"ENV_KWARGS\": \n@@ -35,3 +35,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_gift.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"gift\"\n+\"NUM_ENVS\": 250\n \n \"ENV_KWARGS\": \n   \"num_agents\": 5\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_harvest_closed.yaml",
+      "patch": "@@ -3,6 +3,11 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"harvest_common_open\"\n+\"NUM_ENVS\": 200\n+\"GIF_NUM_FRAMES\": 25\n+\"SHAPING_BEGIN\": 1e6\n+\"PARAMETER_SHARING\": True\n+\"ANNEAL_LR\": True\n \n \"ENV_KWARGS\": \n   \"num_agents\": 7\n@@ -40,3 +45,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_closed\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_harvest_open.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"harvest_common_open\"\n+\"NUM_ENVS\": 200\n \n \"ENV_KWARGS\": \n   \"num_agents\": 7\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_harvest_partnership.yaml",
+      "patch": "@@ -3,6 +3,11 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"harvest_common_open\"\n+\"NUM_ENVS\": 200\n+\"GIF_NUM_FRAMES\": 25\n+\"SHAPING_BEGIN\": 1e6\n+\"PARAMETER_SHARING\": True\n+\"ANNEAL_LR\": True\n \n \"ENV_KWARGS\": \n   \"num_agents\": 7\n@@ -40,3 +45,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_partnership\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_mushrooms.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"mushrooms\"\n+\"NUM_ENVS\": 250\n \n \"ENV_KWARGS\": \n   \"num_agents\": 5\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    },
+    {
+      "path": "algorithms/TRANSFER/config/transfer_cnn_pd_arena.yaml",
+      "patch": "@@ -3,6 +3,7 @@ defaults:\n   - transfer_base\n \n \"ENV_NAME\": \"pd_arena\"\n+\"NUM_ENVS\": 250\n \n \"ENV_KWARGS\": \n   \"num_agents\": 4\n@@ -24,3 +25,5 @@ defaults:\n \"REWARD\": \"individual\"\n \"WANDB_TAGS\": \n   - INDIVIDUAL_REWARD\n+\n+\"PROJECT\": \"transfer_fixed_socialjax\""
+    }
+  ],
+  "finding": "Checkpoint filenames collide with reward-exchange output. Cannot treat these files as verified own-reward-only models.",
+  "inference": "Reward-exchange provenance is plausible and supported by the commit context and exact output paths, but the commit is not a training log.",
+  "decision": "Exclude both author checkpoints from evidence for spontaneous helping under strictly individual training rewards; retain inference and cleaning-ablation results as demonstrations of useful behavior."
+}

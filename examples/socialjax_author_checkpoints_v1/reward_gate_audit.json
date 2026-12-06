@@ -1,0 +1,308 @@
+{
+  "status": "Effective environment flags checked against pinned runtime; historical author checkpoint training remains unverified",
+  "mechanism": "TRANSFER config uses s=0.25: utility = 0.25*r_i + 0.125*sum(other rewards) for seven agents",
+  "config_checks": [
+    {
+      "algorithm": "IPPO",
+      "task": "cleanup",
+      "label": "individual",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false,
+        "cf": false
+      },
+      "strict_private_gate": "passed",
+      "s_interest": 0.5,
+      "config": {
+        "LR": 0.0005,
+        "NUM_ENVS": 256,
+        "NUM_STEPS": 1000,
+        "TOTAL_TIMESTEPS": 100000000.0,
+        "UPDATE_EPOCHS": 2,
+        "NUM_MINIBATCHES": 500,
+        "GAMMA": 0.99,
+        "GAE_LAMBDA": 0.95,
+        "CLIP_EPS": 0.2,
+        "ENT_COEF": 0.01,
+        "VF_COEF": 0.5,
+        "MAX_GRAD_NORM": 0.5,
+        "ACTIVATION": "relu",
+        "REW_SHAPING_HORIZON": 2500000.0,
+        "SHAPING_BEGIN": 1000000.0,
+        "ENV_KWARGS": {
+          "num_inner_steps": 1000,
+          "shared_rewards": false,
+          "cnn": true,
+          "jit": true,
+          "num_agents": 7
+        },
+        "ANNEAL_LR": true,
+        "PARAMETER_SHARING": true,
+        "TUNE": false,
+        "SEED": 30,
+        "NUM_SEEDS": 1,
+        "GIF_NUM_FRAMES": 250,
+        "ENTITY": "",
+        "PROJECT": "socialjax",
+        "WANDB_MODE": "online",
+        "ENV_NAME": "clean_up",
+        "REWARD": "individual",
+        "WANDB_TAGS": [
+          "INDIVIDUAL_REWARD"
+        ]
+      }
+    },
+    {
+      "algorithm": "IPPO",
+      "task": "harvest_open",
+      "label": "individual",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false
+      },
+      "strict_private_gate": "passed",
+      "s_interest": 0.5,
+      "config": {
+        "LR": 0.0005,
+        "NUM_ENVS": 256,
+        "NUM_STEPS": 1000,
+        "TOTAL_TIMESTEPS": 100000000.0,
+        "UPDATE_EPOCHS": 2,
+        "NUM_MINIBATCHES": 500,
+        "GAMMA": 0.99,
+        "GAE_LAMBDA": 0.95,
+        "CLIP_EPS": 0.2,
+        "ENT_COEF": 0.01,
+        "VF_COEF": 0.5,
+        "MAX_GRAD_NORM": 0.5,
+        "ACTIVATION": "relu",
+        "REW_SHAPING_HORIZON": 2500000.0,
+        "SHAPING_BEGIN": 1000000.0,
+        "ENV_KWARGS": {
+          "num_inner_steps": 1000,
+          "shared_rewards": false,
+          "cnn": true,
+          "jit": true,
+          "num_agents": 7
+        },
+        "ANNEAL_LR": true,
+        "PARAMETER_SHARING": true,
+        "TUNE": false,
+        "SEED": 30,
+        "NUM_SEEDS": 1,
+        "GIF_NUM_FRAMES": 250,
+        "ENTITY": "",
+        "PROJECT": "socialjax",
+        "WANDB_MODE": "online",
+        "ENV_NAME": "harvest_common_open",
+        "REWARD": "individual",
+        "WANDB_TAGS": [
+          "INDIVIDUAL_REWARD"
+        ]
+      }
+    },
+    {
+      "algorithm": "TRANSFER",
+      "task": "cleanup",
+      "label": "individual",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": true,
+        "inequity_aversion": false,
+        "cf": false
+      },
+      "strict_private_gate": "rejected",
+      "s_interest": 0.25,
+      "config": {
+        "LR": 0.0005,
+        "NUM_ENVS": 200,
+        "NUM_STEPS": 1000,
+        "TOTAL_TIMESTEPS": 300000000.0,
+        "UPDATE_EPOCHS": 2,
+        "NUM_MINIBATCHES": 500,
+        "GAMMA": 0.99,
+        "GAE_LAMBDA": 0.95,
+        "CLIP_EPS": 0.2,
+        "ENT_COEF": 0.01,
+        "VF_COEF": 0.5,
+        "MAX_GRAD_NORM": 0.5,
+        "ACTIVATION": "relu",
+        "REW_SHAPING_HORIZON": 2500000.0,
+        "ENV_KWARGS": {
+          "num_inner_steps": 1000,
+          "shared_rewards": false,
+          "cnn": true,
+          "jit": true,
+          "svo": false,
+          "svo_target_agents": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "svo_w": 0.5,
+          "svo_ideal_angle_degrees": 90,
+          "interest": true,
+          "num_agents": 7,
+          "s_interest": 0.25
+        },
+        "ANNEAL_LR": false,
+        "SEED": 30,
+        "NUM_SEEDS": 1,
+        "TUNE": false,
+        "GIF_NUM_FRAMES": 250,
+        "ENTITY": "",
+        "PROJECT": "transfer_fixed_socialjax",
+        "WANDB_MODE": "online",
+        "ENV_NAME": "clean_up",
+        "REWARD": "individual",
+        "WANDB_TAGS": [
+          "INDIVIDUAL_REWARD"
+        ]
+      }
+    },
+    {
+      "algorithm": "TRANSFER",
+      "task": "harvest_open",
+      "label": "individual",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": true,
+        "inequity_aversion": false
+      },
+      "strict_private_gate": "rejected",
+      "s_interest": 0.25,
+      "config": {
+        "LR": 0.0005,
+        "NUM_ENVS": 200,
+        "NUM_STEPS": 1000,
+        "TOTAL_TIMESTEPS": 300000000.0,
+        "UPDATE_EPOCHS": 2,
+        "NUM_MINIBATCHES": 500,
+        "GAMMA": 0.99,
+        "GAE_LAMBDA": 0.95,
+        "CLIP_EPS": 0.2,
+        "ENT_COEF": 0.01,
+        "VF_COEF": 0.5,
+        "MAX_GRAD_NORM": 0.5,
+        "ACTIVATION": "relu",
+        "REW_SHAPING_HORIZON": 2500000.0,
+        "ENV_KWARGS": {
+          "num_inner_steps": 1000,
+          "shared_rewards": false,
+          "cnn": true,
+          "jit": true,
+          "svo": false,
+          "svo_target_agents": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "svo_w": 0.5,
+          "svo_ideal_angle_degrees": 90,
+          "interest": true,
+          "num_agents": 7,
+          "s_interest": 0.25
+        },
+        "ANNEAL_LR": false,
+        "SEED": 30,
+        "NUM_SEEDS": 1,
+        "TUNE": false,
+        "GIF_NUM_FRAMES": 250,
+        "ENTITY": "",
+        "PROJECT": "transfer_fixed_socialjax",
+        "WANDB_MODE": "online",
+        "ENV_NAME": "harvest_common_open",
+        "REWARD": "individual",
+        "WANDB_TAGS": [
+          "INDIVIDUAL_REWARD"
+        ]
+      }
+    }
+  ],
+  "own_run_checks": [
+    {
+      "family": "socialjax_official_smoke_v1",
+      "task": "cleanup",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false,
+        "cf": false
+      },
+      "protocol_sha256": "4c5b81d96f1d478a8e151f3ece28d0a15f7db7ed1a566bb1c26e982fee4fc813"
+    },
+    {
+      "family": "socialjax_official_smoke_v1",
+      "task": "harvest_open",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false
+      },
+      "protocol_sha256": "fbc22ff9b9b9dfb4a691d7945a38035a48ac08bfba962169bc3d3644a8883bca"
+    },
+    {
+      "family": "socialjax_independent_smoke_v1",
+      "task": "cleanup",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false,
+        "cf": false
+      },
+      "protocol_sha256": "10e6823de766fabe257289ff6dfe64eef3a2318e8037acd14b0033c709b7fffc"
+    },
+    {
+      "family": "socialjax_independent_smoke_v1",
+      "task": "harvest_open",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false
+      },
+      "protocol_sha256": "87d218cd8eb195f3b975273b1cc77dab6650b47057924f23dcc240b13735bb02"
+    },
+    {
+      "family": "socialjax_independent_episode_check_v1",
+      "task": "cleanup",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false,
+        "cf": false
+      },
+      "protocol_sha256": "43f290fde02ed8acc7fbe4286c2e8521e6e370548ef839a99d2dc64f9566cef9"
+    },
+    {
+      "family": "socialjax_independent_episode_check_v1",
+      "task": "harvest_open",
+      "flags": {
+        "shared_rewards": false,
+        "svo": false,
+        "interest": false,
+        "inequity_aversion": false
+      },
+      "protocol_sha256": "8865c05c32d21853f723e9ef298d5432df4c05fcfdad108410fc5eb24a0b2ef4"
+    }
+  ],
+  "limitation": "Does not infer historical checkpoint training from current configuration or behavior."
+}

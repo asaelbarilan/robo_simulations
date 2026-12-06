@@ -50,7 +50,7 @@ def main():
         checkpoint_sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
         intervention='Replace every requested cleaning action 8 with stay 6; frozen policies' if no_clean else 'none',
         selection='Both published task checkpoints fixed before observing evaluation returns; no policy selection',
-        training_provenance='unknown for author checkpoint; filename is not a training log'),indent=2),encoding='utf-8')
+        training_provenance='Author checkpoint excluded from strict private-training evidence: output filename collides with TRANSFER/SVO and latest checkpoint commit fixes transfer. See provenance_audit.json.' if official else 'Our saved independent private-reward training run'),indent=2),encoding='utf-8')
     def evaluate(params,key):
         key,reset_key=jax.random.split(key)
         obs,state=env.reset(reset_key)
@@ -90,7 +90,7 @@ def main():
             rows.append(row)
             np.savez_compressed(outdir/f'{task}_{seed}_{label}.npz',rewards=rewards,actions=actions,dones=dones,intended=intended)
             print(json.dumps(row),flush=True)
-    result=dict(status='Author checkpoint inference only; training provenance unresolved' if official else 'Reduced-budget frozen evaluation; no convergence or altruism claim',
+    result=dict(status='Author checkpoint inference only; excluded from strict private-training evidence due to TRANSFER/SVO filename collision and commit context' if official else 'Reduced-budget frozen evaluation; no convergence or altruism claim',
         source_commit=protocol['source_commit'],checkpoint_sha256=hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
         task=task,seeds=[17001,17002],steps_per_episode=1000,
         intervention='disable_all_cleaning' if no_clean else 'none',
