@@ -423,3 +423,35 @@ on four highly cooperative histories; equal aggregate evaluation cooperation
 does not establish identical policies or history visitation.
 All four trainers now on repetition1. Repeated-future study still incomplete.
 See [200k regimes](../examples/graph_ipd_training_control200000_v1/index.html).
+
+## Paper metric alignment: mutual cooperation, not individual C frequency
+
+The paper's Section4.2/Figure6 reports mutually cooperative encounters in
+the final100 training rounds, aggregated over20 independent training runs.
+Our existing charts label cooperative action fraction correctly, but that
+quantity must not be compared directly to the paper's mutual-cooperation rate.
+The new `scripts/graph_ipd_paper_metric_audit.py` reads completed repetition0
+records without touching trainers. It verifies all64000 unique step/player
+rows, all2000 block totals, symmetric DC/CD counts and material rewards.
+
+| Training regime | Code | Mutual cooperation, last100 | Individual C actions, last100 |
+|---|---|---:|---:|
+| Learned matching | Original | 47.375% | 65.265625% |
+| Learned matching | Corrected | 83.78125% | 89.125% |
+| Random matching | Original | 0.03125% | 2.953125% |
+| Random matching | Corrected | 0.03125% | 2.765625% |
+
+These are training observations from one population per condition, not frozen
+evaluation,20-seed estimates, convergence or intrinsic altruism. The final100
+window is taken from the paper, not selected for a favorable outcome. The
+private-reward conclusions still require multiple populations and causal
+individual-cost tests. Source-file hashes are saved in
+[metric audit](../examples/graph_ipd_paper_metric200k_v1/result.json).
+
+Remaining replication gaps: graph study has one history length/noidentity
+setting and three planned seeds versus six settings and20 seeds in the
+partner-selection paper experiment; SocialJax runs are shorter and use fewer
+parallel environments than the publication; anchor reconstruction still lacks
+verified optimizer parameters and the full five-profile/50-trial study.
+Existing3D facility work is an original exploratory environment, not a paper
+reproduction. No successful benchmark run by itself closes the active goal.
