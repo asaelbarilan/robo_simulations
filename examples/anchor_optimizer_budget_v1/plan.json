@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    1601,
+    1602,
+    1603
+  ],
+  "iterations": [
+    4,
+    16,
+    64
+  ],
+  "modes": [
+    "private",
+    "social"
+  ],
+  "steps": 15,
+  "warm_start": true,
+  "noise_std": 0.02,
+  "config": {
+    "values": [
+      40.0,
+      40.0,
+      15.0,
+      15.0
+    ],
+    "grid_size": 40,
+    "horizon": 4,
+    "step": 0.2,
+    "sensing_sigma": 0.1,
+    "alpha": 0.1,
+    "beta": 0.1,
+    "self_overlap": true
+  },
+  "module_sha256": "00d8c9b585cbab7eaab05829ed28f16278c7e1f68f44030a8e2a2a27eb163065",
+  "source": "https://arxiv.org/html/2608.28409v1",
+  "status": "Declared numerical sensitivity, not author figure reproduction",
+  "selection": "All seeds, budgets and utility modes retained; no outcome-based stopping",
+  "limits": [
+    "One sequential agent sweep per execution step; larger inner budget does not establish Nash convergence",
+    "Same three previously inspected seeds: exploratory sensitivity, not untouched confirmation",
+    "Warm shift, noise and optimizer parameters are reconstruction choices",
+    "Only one value profile and 15 execution steps; not full published experiment",
+    "Social utility prescribed; no learning or evidence of emergent preference"
+  ]
+}
