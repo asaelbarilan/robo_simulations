@@ -1,0 +1,51 @@
+{
+  "source_teams": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105
+  ],
+  "train_worlds": [
+    3100000,
+    3100001,
+    3100002,
+    3100003,
+    3100004
+  ],
+  "test_worlds": [
+    3200000,
+    3200001,
+    3200002,
+    3200003,
+    3200004
+  ],
+  "seconds": 800,
+  "horizon": 5,
+  "split": "leave one entire learned team out; test worlds disjoint",
+  "predictors": {
+    "local": [
+      0,
+      1
+    ],
+    "history": [
+      0,
+      1,
+      2
+    ],
+    "privileged_phase_counts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "inputs": "local observation, chosen own action, optional bounded history; privileged control adds counts of peer phases",
+  "target": "any other robot starts CLEAN within next5s, excluding current simultaneous step",
+  "method": "one-hot categorical logistic regression, C=1, max_iter=1000, no model selection",
+  "scope": "offline prediction diagnostic; frozen learned policies; labels not used to train RL",
+  "source_hash": "901b2648f775fe7a8bb02a1661597a38bcd691fa03449d27fa2893c9c0d44b1b"
+}

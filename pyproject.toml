@@ -9,6 +9,9 @@ description = "Rendered shared-world UAV swarms and civilian search-and-rescue e
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23", "pydantic>=2.5", "Pillow>=10", "PyYAML>=6", "matplotlib>=3.7"]
 
+[project.optional-dependencies]
+prediction-probe = ["scikit-learn>=1.5,<2"]
+
 [project.scripts]
 uavsim = "uavsim.cli:main"
 

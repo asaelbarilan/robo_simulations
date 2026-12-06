@@ -1,0 +1,202 @@
+[
+  {
+    "heldout": 1101,
+    "model": "prevalence",
+    "n_train": 8188,
+    "n_test": 2064,
+    "prevalence": 0.3653100775193798,
+    "brier": 0.2334066735540033,
+    "log_loss": 0.6598681295540686,
+    "auc": 0.5
+  },
+  {
+    "heldout": 1101,
+    "model": "local",
+    "n_train": 8188,
+    "n_test": 2064,
+    "prevalence": 0.3653100775193798,
+    "brier": 0.22424742266249395,
+    "log_loss": 0.6450931877070738,
+    "auc": 0.6255578391074573
+  },
+  {
+    "heldout": 1101,
+    "model": "history",
+    "n_train": 8188,
+    "n_test": 2064,
+    "prevalence": 0.3653100775193798,
+    "brier": 0.22130476988824027,
+    "log_loss": 0.6390981457175716,
+    "auc": 0.6379659627027355
+  },
+  {
+    "heldout": 1101,
+    "model": "privileged_phase_counts",
+    "n_train": 8188,
+    "n_test": 2064,
+    "prevalence": 0.3653100775193798,
+    "brier": 0.19669827960025738,
+    "log_loss": 0.5851559149600976,
+    "auc": 0.7383694089537732
+  },
+  {
+    "heldout": 1102,
+    "model": "prevalence",
+    "n_train": 8186,
+    "n_test": 2020,
+    "prevalence": 0.33762376237623765,
+    "brier": 0.22364719912251926,
+    "log_loss": 0.6394764488464125,
+    "auc": 0.5
+  },
+  {
+    "heldout": 1102,
+    "model": "local",
+    "n_train": 8186,
+    "n_test": 2020,
+    "prevalence": 0.33762376237623765,
+    "brier": 0.21873555441546358,
+    "log_loss": 0.6307733864119869,
+    "auc": 0.6046425487333921
+  },
+  {
+    "heldout": 1102,
+    "model": "history",
+    "n_train": 8186,
+    "n_test": 2020,
+    "prevalence": 0.33762376237623765,
+    "brier": 0.21791349573447336,
+    "log_loss": 0.6298689747026663,
+    "auc": 0.6029521674140508
+  },
+  {
+    "heldout": 1102,
+    "model": "privileged_phase_counts",
+    "n_train": 8186,
+    "n_test": 2020,
+    "prevalence": 0.33762376237623765,
+    "brier": 0.2024862251838807,
+    "log_loss": 0.6122521766208384,
+    "auc": 0.686891517518597
+  },
+  {
+    "heldout": 1103,
+    "model": "prevalence",
+    "n_train": 8134,
+    "n_test": 2071,
+    "prevalence": 0.33606953162723324,
+    "brier": 0.22313096123837353,
+    "log_loss": 0.6384032742072234,
+    "auc": 0.5
+  },
+  {
+    "heldout": 1103,
+    "model": "local",
+    "n_train": 8134,
+    "n_test": 2071,
+    "prevalence": 0.33606953162723324,
+    "brier": 0.19534094821386833,
+    "log_loss": 0.5766928776367981,
+    "auc": 0.7033850574712643
+  },
+  {
+    "heldout": 1103,
+    "model": "history",
+    "n_train": 8134,
+    "n_test": 2071,
+    "prevalence": 0.33606953162723324,
+    "brier": 0.19335459146093895,
+    "log_loss": 0.5721635554575594,
+    "auc": 0.7112115987460815
+  },
+  {
+    "heldout": 1103,
+    "model": "privileged_phase_counts",
+    "n_train": 8134,
+    "n_test": 2071,
+    "prevalence": 0.33606953162723324,
+    "brier": 0.15885065770482992,
+    "log_loss": 0.4874461019020444,
+    "auc": 0.8148254963427377
+  },
+  {
+    "heldout": 1104,
+    "model": "prevalence",
+    "n_train": 8186,
+    "n_test": 2007,
+    "prevalence": 0.3333333333333333,
+    "brier": 0.22229395880416677,
+    "log_loss": 0.6366742469570363,
+    "auc": 0.5
+  },
+  {
+    "heldout": 1104,
+    "model": "local",
+    "n_train": 8186,
+    "n_test": 2007,
+    "prevalence": 0.3333333333333333,
+    "brier": 0.19880455097226588,
+    "log_loss": 0.5848927514440456,
+    "auc": 0.683786679357674
+  },
+  {
+    "heldout": 1104,
+    "model": "history",
+    "n_train": 8186,
+    "n_test": 2007,
+    "prevalence": 0.3333333333333333,
+    "brier": 0.1965673146366136,
+    "log_loss": 0.5800223451865866,
+    "auc": 0.6952789675597294
+  },
+  {
+    "heldout": 1104,
+    "model": "privileged_phase_counts",
+    "n_train": 8186,
+    "n_test": 2007,
+    "prevalence": 0.3333333333333333,
+    "brier": 0.17000605673830282,
+    "log_loss": 0.5135692182970157,
+    "auc": 0.7776470693380344
+  },
+  {
+    "heldout": 1105,
+    "model": "prevalence",
+    "n_train": 8138,
+    "n_test": 2060,
+    "prevalence": 0.3233009708737864,
+    "brier": 0.2189634168297879,
+    "log_loss": 0.6297516849712642,
+    "auc": 0.5
+  },
+  {
+    "heldout": 1105,
+    "model": "local",
+    "n_train": 8138,
+    "n_test": 2060,
+    "prevalence": 0.3233009708737864,
+    "brier": 0.20048381673755844,
+    "log_loss": 0.5882887720310468,
+    "auc": 0.6708437275151766
+  },
+  {
+    "heldout": 1105,
+    "model": "history",
+    "n_train": 8138,
+    "n_test": 2060,
+    "prevalence": 0.3233009708737864,
+    "brier": 0.20008531364320065,
+    "log_loss": 0.5874860997799192,
+    "auc": 0.6787626938272563
+  },
+  {
+    "heldout": 1105,
+    "model": "privileged_phase_counts",
+    "n_train": 8138,
+    "n_test": 2060,
+    "prevalence": 0.3233009708737864,
+    "brier": 0.16436141668891932,
+    "log_loss": 0.5006636851661523,
+    "auc": 0.8026597257228534
+  }
+]
