@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "checks": [
+    "All original recorded outcomes reproduced",
+    "All streamed decision hashes identical to full-trace baseline",
+    "First100 decision prefixes identical",
+    "All ten progress blocks match original summaries",
+    "64 finite policy parameter sets load successfully"
+  ],
+  "snapshot_sha256": "b61af1263905bf9e58fd902d24c8b90e1e673444a5f7b464c648ebecc5d7d51a"
+}

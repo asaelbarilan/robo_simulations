@@ -25,3 +25,9 @@ Explicit correction pilots (upstream checkout remains unchanged):
   python scripts/graph_ipd_gradient_order_witness.py
   python scripts/graph_ipd_corrections_report.py
 Each correction run saves an exact patch and source hashes. These are correction ablations, not source-as-written reproductions.
+
+Paper-length three-seed protocol (hours per seed, no outcome-based stopping):
+  python scripts/graph_ipd_original_loop_smoke.py --long-run --rounds 200000 --repeats 3 --run-name graph_ipd_long_original_v1
+  python scripts/graph_ipd_original_loop_smoke.py --long-run --rounds 200000 --repeats 3 --run-name graph_ipd_long_corrected_v1 --fix-loss --fix-order
+Validate the observer before starting using --long-run --rounds 1000 --repeats 1 --run-name graph_ipd_long_harness_check_v1, then scripts/verify_graph_ipd_long_harness.py.
+Progress is written every100 rounds. Policy-only snapshots are saved at5k/20k/50k/100k/200k; these are not full training-resume checkpoints. Full decision streams are hashed and only first100 decisions per method retained.

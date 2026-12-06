@@ -1,0 +1,40 @@
+{
+  "status": "planned; execution status must be checked against live processes and their output",
+  "purpose": "Reproduce paper-length learning before inferring inability to learn private-reward cooperation",
+  "source_commit": "00ef417f60053569175b2b50d0f0e25ff8eb7007",
+  "configuration": "configs/paper/ps_len5_noid.yaml",
+  "players": 32,
+  "learned_selectors": 32,
+  "rounds_per_seed": 200000,
+  "seed_indices": [
+    0,
+    1,
+    2
+  ],
+  "conditions": [
+    "source_as_written",
+    "both_explicit_corrections"
+  ],
+  "paper_repetitions": 20,
+  "our_repetitions": 3,
+  "reward": "Original individual material game payoff only; no reward sharing, social coefficient, scripted reciprocator, or group-return checkpoint selection",
+  "execution": "Documented synchronous CPU adapter, per-actor RNG isolation; three repetitions sequentially within each condition",
+  "snapshots": [
+    5000,
+    20000,
+    50000,
+    100000,
+    200000
+  ],
+  "snapshot_scope": "Policy parameters only, sufficient for subsequent policy evaluation with matching architecture; not full optimizer/environment resume checkpoints",
+  "trace_storage": "First100 decisions per method plus streaming SHA256/counts; full per100-round author outcome summaries saved at end of each repetition",
+  "primary_reporting": "All seeds individually and distribution of last10000-round cooperation fraction and personal payoff per interaction; full learning curves. No selecting best seed or checkpoint.",
+  "controls_available": "Matched frozen initialization at1000 rounds in seed0 only; further controls necessary before any emergence claim",
+  "remaining_limits": [
+    "Three seeds do not reproduce full20-seed statistical protocol",
+    "Distributed equivalence not verified",
+    "Original next-state semantics unchanged; correction branch only fixes DQN loss shape and reward ordering",
+    "No robot or no-communication transfer demonstrated by this matrix game"
+  ],
+  "runtime_expectation": "Hours per seed; measure actual progress rather than assuming completion"
+}
