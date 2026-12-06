@@ -332,3 +332,19 @@ selection, not intrinsic altruism, cross-seed robustness or convergence.
 Raw payoff accounting, provenance, checkpoint and policy hashes passed;
 mobile/desktop report and plot verified.
 See [100k regimes](../examples/graph_ipd_training_control100000_v1/index.html).
+
+
+## Exhaustive100k player response diagnostic
+
+Probe session74250 exited0. Learned-matching original player categories
+5 alwaysC,17 alwaysD,10 conditional; corrected6C,5D,21 conditional.
+Both random-trained populations have32 alwaysD. Saved epsilon=.05 for
+all players, so greedy-D policies still sampleC with probability.025.
+All32 legal five-bit histories were encoded/verified, parameters unchanged.
+All80 single-bit D-to-C history replacements per player were then inspected.
+All10/21 conditional players are monotone nondecreasing in partner-history
+cooperation:192/415 upward and0 downward edges out of2560 per population.
+Random-trained policies have only unchanged edges. This is exploratory
+input-output monotonicity, not visitation-weighted evidence, independent
+replicates, causal long-run reciprocity or intrinsic preference.
+See [player diagnostic](../examples/graph_ipd_player_probe100000_v1/index.html).
