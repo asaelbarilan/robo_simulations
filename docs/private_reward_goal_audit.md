@@ -361,3 +361,18 @@ training trajectories, not independent populations or monotone improvement.
 Repeated-future intervention uses20k policies and cannot be explained
 using100k action rules. All32 legal histories retained, no policy updates.
 See [20k versus100k](../examples/graph_ipd_player_probe20000_v1/index.html).
+
+
+## Prespecified200k training milestone
+
+Both learned-matching rep0 checkpoints reached200000 rounds.
+All2000 action-count blocks verified; last1000 cooperation original
+.649859375 and corrected.7781875; last100 .65265625/.89125.
+The full curves remain variable; one population/condition does not
+establish convergence, a general correction benefit or intrinsic altruism.
+Frozen self/random evaluation launched using unchanged existing evaluator,
+eight worlds10000..10007 and1000 rounds each, no learning.
+Handles16645/2541 recorded in workspace research/graph_ipd_eval200000_handles.json.
+Training repetitions, random-training controls and repeated-future study
+remain unfinished. Plot inspected; mobile390 light/dark and desktop1280
+passed layout QA. See [200k milestone](../examples/graph_ipd_milestone200000_v1/index.html).
