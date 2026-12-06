@@ -1,0 +1,33 @@
+{
+  "seeds": [
+    1201,
+    1202,
+    1203
+  ],
+  "selection": [
+    "random",
+    "learned"
+  ],
+  "allow_self": false,
+  "checkpoints": [
+    30000,
+    60000,
+    120000
+  ],
+  "evaluation_worlds": [
+    3700000,
+    3700001,
+    3700002,
+    3700003,
+    3700004
+  ],
+  "seconds": 1920,
+  "exploration": "original pilot decay through 24000, then .05; no resets",
+  "reward": "own deliveries minus own service costs only",
+  "mixing": "actor i takes same role i from source (i+offset)%3; all three offsets, no selection by return",
+  "scope": "six continuous training paths; correlated checkpoints and mixes are not independent seeds",
+  "hashes": {
+    "src/uavsim/directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839",
+    "C:\\Users\\Asael\\PycharmProjects\\swarms\\robo_simulations\\scripts\\directed_facility_stability.py": "9f50632eafe41282a635e76d5d0b4e29930bbb623d1109923aeee188da4baf82"
+  }
+}
