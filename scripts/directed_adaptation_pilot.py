@@ -1,0 +1,44 @@
+import hashlib,json
+from pathlib import Path
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+from uavsim.directed_facility import rollout
+from uavsim.directed_adaptation import train
+
+ROOT=Path('examples/directed_adaptation_v1')
+
+
+def run(spec):
+    method,seed,actor,mode=spec
+    original=np.load(Path('examples/directed_stability_v1')/f'{method}_{seed}_120000.npy')
+    initial=original.copy();initial[actor]=0
+    mask=np.ones(6,dtype=bool) if mode=='adapting' else np.arange(6)==actor
+    q,curve=train(initial,mask,3900000+seed+100*actor,method)
+    if mode=='frozen_exploring':np.testing.assert_array_equal(q[~mask],original[~mask])
+    before=[rollout(original,s,False,method).metrics() for s in range(4000000,4000005)]
+    after=[rollout(q,s,False,method).metrics() for s in range(4000000,4000005)]
+    d=np.mean([np.array(a['material'])-b['material'] for a,b in zip(after,before)],axis=0)
+    name=f'{method}_{seed}_actor{actor}_{mode}'
+    np.save(ROOT/f'{name}.npy',q)
+    (ROOT/f'{name}.json').write_text(json.dumps(dict(selection=method,seed=seed,actor=actor,mode=mode,curve=curve,before=before,after=after)))
+    return dict(name=name,selection=method,seed=seed,actor=actor,mode=mode,own_change=float(d[actor]),others_change=float(d.sum()-d[actor]),before_return=float(np.mean([x['team_return'] for x in before])),after_return=float(np.mean([x['team_return'] for x in after])),own_services=float(np.mean([x['cleans'][actor] for x in after])),own_removed=float(np.mean([x['removed'][actor] for x in after])))
+
+
+def main():
+    ROOT.mkdir(exist_ok=True,parents=True)
+    protocol=dict(seeds=[1201,1202,1203],selection=['random','learned'],actors=list(range(6)),modes=['frozen_exploring','adapting'],steps=30000,source_checkpoint=120000,
+        exploration='same .6 to .05 schedule for all actors in both modes',reward='own material only',
+        intervention='focal Q reset to zero; new continuous world, not mid-world replacement',
+        evaluation_worlds=list(range(4000000,4000005)),seconds=1920,
+        limitations='same algorithm in newcomer and partners; no identity/history; ideal route gauges; abstract self-service exclusion; three source seeds and correlated actor interventions',
+        hashes={p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in ['src/uavsim/directed_adaptation.py','src/uavsim/directed_facility.py']})
+    (ROOT/'protocol.json').write_text(json.dumps(protocol,indent=2))
+    specs=[(m,s,a,k) for m in protocol['selection'] for s in protocol['seeds'] for a in protocol['actors'] for k in protocol['modes']]
+    rows=[]
+    with ProcessPoolExecutor(max_workers=3) as pool:
+        for row in pool.map(run,specs):
+            rows.append(row);(ROOT/'summary.json').write_text(json.dumps(rows,indent=2))
+            print(json.dumps(dict(done=len(rows),**row)),flush=True)
+
+
+if __name__=='__main__':main()
