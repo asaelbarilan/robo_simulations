@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 84, in <module>
+    try:main()
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 71, in main
+    runner.process_train(cfg,rep,str(OUT))
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/external/graph_ipd/bin/train_ray.py", line 479, in process_train
+    population, selectors = set_population(
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/research/external/graph_ipd/bin/train_ray.py", line 115, in set_population
+    get_type_agent(key)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 53, in remote
+    def remote(self,*args,**kwargs):return Actor(self.cls,*args,**kwargs)
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 46, in __init__
+    self.initial={k:v.detach().clone() for k,v in self.obj.state_dict().items()}
+  File "/mnt/c/Users/Asael/PycharmProjects/swarms/robo_simulations/scripts/graph_ipd_original_loop_smoke.py", line 46, in <dictcomp>
+    self.initial={k:v.detach().clone() for k,v in self.obj.state_dict().items()}
+AttributeError: 'str' object has no attribute 'detach'

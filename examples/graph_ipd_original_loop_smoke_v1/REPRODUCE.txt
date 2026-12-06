@@ -1,0 +1,13 @@
+Source: geronest/graph-ipd commit 00ef417f60053569175b2b50d0f0e25ff8eb7007.
+Use Python 3.9 and the dependency lock in ../graph_ipd_actor_audit_v1/requirements-lock.txt.
+The local runtime is research/.venv_graph_ipd_original (Ubuntu WSL).
+From the simulation repository:
+  python scripts/graph_ipd_original_loop_smoke.py
+  python scripts/graph_ipd_original_loop_smoke.py --paper-pilot
+  python scripts/graph_ipd_original_loop_report.py
+Output directories must not already exist. Preserve prior runs rather than overwrite them.
+The source checkout is expected at ../research/external/graph_ipd.
+Original source files are not modified. The adapter replaces Ray RPC with synchronous method calls and isolates Torch/NumPy/Python random states per actor.
+Original learning and bookkeeping defects are deliberately retained in this source-as-written branch.
+Only the paper pilot changes rounds/repetitions/process count/model export; effective configuration and provenance are saved.
+Do not interpret these short runs as reproduction of published cooperation outcomes, nor as equivalence validation of the distributed runtime.

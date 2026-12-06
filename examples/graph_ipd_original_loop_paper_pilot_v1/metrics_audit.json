@@ -1,0 +1,131 @@
+{
+  "status": "Private payoff totals verified against every recorded action-count row",
+  "runs": [
+    {
+      "run": "graph_ipd_original_loop_smoke_v1",
+      "repetition": 0,
+      "series": [
+        {
+          "round": 50,
+          "cooperation": 0.9575,
+          "own_reward_sum": 73.19999999999999,
+          "experiences": 400.0
+        },
+        {
+          "round": 100,
+          "cooperation": 0.9725,
+          "own_reward_sum": 75.6,
+          "experiences": 400.0
+        },
+        {
+          "round": 150,
+          "cooperation": 0.95,
+          "own_reward_sum": 72.0,
+          "experiences": 400.0
+        },
+        {
+          "round": 200,
+          "cooperation": 0.9675,
+          "own_reward_sum": 74.79999999999998,
+          "experiences": 400.0
+        }
+      ]
+    },
+    {
+      "run": "graph_ipd_original_loop_smoke_v1",
+      "repetition": 1,
+      "series": [
+        {
+          "round": 50,
+          "cooperation": 0.7375,
+          "own_reward_sum": 37.99999999999999,
+          "experiences": 400.0
+        },
+        {
+          "round": 100,
+          "cooperation": 0.7725,
+          "own_reward_sum": 43.6,
+          "experiences": 400.0
+        },
+        {
+          "round": 150,
+          "cooperation": 0.775,
+          "own_reward_sum": 43.99999999999999,
+          "experiences": 400.0
+        },
+        {
+          "round": 200,
+          "cooperation": 0.74,
+          "own_reward_sum": 38.4,
+          "experiences": 400.0
+        }
+      ]
+    },
+    {
+      "run": "graph_ipd_original_loop_paper_pilot_v1",
+      "repetition": 0,
+      "series": [
+        {
+          "round": 100,
+          "cooperation": 0.4734375,
+          "own_reward_sum": -67.99999999999999,
+          "experiences": 6400.0
+        },
+        {
+          "round": 200,
+          "cooperation": 0.45375,
+          "own_reward_sum": -118.39999999999999,
+          "experiences": 6400.0
+        },
+        {
+          "round": 300,
+          "cooperation": 0.39328125,
+          "own_reward_sum": -273.2,
+          "experiences": 6400.0
+        },
+        {
+          "round": 400,
+          "cooperation": 0.3296875,
+          "own_reward_sum": -436.0,
+          "experiences": 6400.0
+        },
+        {
+          "round": 500,
+          "cooperation": 0.29046875,
+          "own_reward_sum": -536.4,
+          "experiences": 6400.0
+        },
+        {
+          "round": 600,
+          "cooperation": 0.30671875,
+          "own_reward_sum": -494.79999999999995,
+          "experiences": 6400.0
+        },
+        {
+          "round": 700,
+          "cooperation": 0.294375,
+          "own_reward_sum": -526.4,
+          "experiences": 6400.0
+        },
+        {
+          "round": 800,
+          "cooperation": 0.28515625,
+          "own_reward_sum": -550.0,
+          "experiences": 6400.0
+        },
+        {
+          "round": 900,
+          "cooperation": 0.28984375,
+          "own_reward_sum": -538.0,
+          "experiences": 6400.0
+        },
+        {
+          "round": 1000,
+          "cooperation": 0.28625,
+          "own_reward_sum": -547.1999999999999,
+          "experiences": 6400.0
+        }
+      ]
+    }
+  ]
+}
