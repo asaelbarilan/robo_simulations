@@ -128,3 +128,17 @@ causal-mediation, intrinsic-preference or cross-seed generalization claim.
 
 All stored actor hashes remained unchanged; evaluation protocols and material
 payoff accounting passed. See [the20k training comparison](../examples/graph_ipd_training_control20000_v1/index.html).
+
+## Frozen 50k milestone evaluation completed
+
+All four predeclared source/corrected by learned/random selection evaluations
+completed (eight worlds each,1000 rounds,rep0). Cooperation source=.7411/.5267,
+corrected=.7238/.3485. All32 players gain cumulative private return in every
+evaluation world in each condition; all32 also improve mean payoff per
+interaction. Average cumulative gains are171.53 and300.30 respectively.
+Source random-selection performance increased substantially since20k, and the
+source/corrected ranking changed. This is one population per condition and
+does not support monotonicity or a general effect of the code corrections.
+The50k random-trained baseline is not ready, so no50k LL/LR/RR claim is made.
+All actor hashes and material-payoff accounting passed. See
+[the50k evaluation](../examples/graph_ipd_eval50000_comparison_v1/index.html).
