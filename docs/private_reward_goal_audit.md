@@ -2,7 +2,20 @@
 
 Living research status, 2026-12-06. The goal remains active. No thesis or novelty claim is selected. This is an evidence map, not a new definition of success.
 
-## Reproduction evidence added on 6 December 2026
+## Current status, 7 December 2026
+
+Completed frozen200k training-regime comparisons and frozen20k cross-population
+compatibility are documented below. Cross-population effects depend on composition;
+all player signs persist when measured per encounter. Continued adaptation in
+the graph game remains untested. Additional training seeds and paper history1/10
+conditions are running; repeated-future causal action study is incomplete.
+CleanUp8M produced positive returns in one of three training seeds, and disabling
+all cleaning removed those returns for that population. This is useful cleaning
+in one population, not replicated personal sacrifice or intrinsic preference.
+The anchor exploration reconstruction and all full statistical paper reproductions
+remain incomplete. No fresh paper-mechanism transfer to native3D has been demonstrated.
+
+## Historical reproduction evidence added on 6 December 2026
 
 The table below this section records the earlier robotic facility work. It must
 not be read as a completed audit of the later paper reproductions.
@@ -55,7 +68,7 @@ not be read as a completed audit of the later paper reproductions.
 | Personal cost versus future return | Completed paired action study, then repeated stochastic continuations from the same states where variability requires them; one realized future is not an expected value |
 | No-communication robotic relevance | Explicit local sensing and memory during training, with visibility and information constraints; both matrix-game global histories and facility recipient gauges are currently idealized |
 | Physical task dependence | Travel, service capacity, battery/risk/agent-loss mechanisms and valid self-service/dependency controls in the existing3D simulator; unlimited simultaneous invitations do not establish this |
-| Cross-population cooperation | Frozen cross-seed compatibility followed by actual adaptation to new learning partners; neither is established by same-population evaluation |
+| Cross-population cooperation | Frozen20k compatibility completed with composition-dependent individual effects; actual adaptation to new learning partners remains needed |
 | Reviewable demonstration | An honest3D trace/video of the tested learned policies and conditions, linked to results; a matrix-game plot cannot stand in for this |
 
 The current matrix-game evidence supports useful learned partner choice under
@@ -532,3 +545,34 @@ recurrent memory and still require globally available candidate information.
 These are additional conditions of the same task, not new robot tasks.
 See [protocol](graph_ipd_history_replication_protocol.json) and
 [validation record](../examples/graph_ipd_configuration_validation_v1/result.json).
+
+## Native3D information audit before transferring paper mechanisms
+
+Read current `src/uavsim/directed_history.py` and `directed_facility.py`.
+`Memory.context` encodes previous own action kind and own discretized load trend
+into12 contexts. It does not retain recipient identity, observed helper identity,
+partner behavior history, or a learned prediction of any partner. `Memory.start`
+stores only own load bin and action kind. The Q-table's twelve-fold expansion
+changes sample demand as well as information. It is not recurrent-model training.
+
+`keys_and_values` adds current own load, recipient need bin, distance bin and
+self-recipient flag. All eligible recipient gauges are available directly from
+world state; there is no occlusion/range model for that information. Recipient
+index chooses the physical target but is not an identity-specific Q-table key.
+Metrics contain actor-recipient transfer counts, but those counts are not fed
+to the policy. Adding them to observations would be a new information treatment,
+not harmless logging or proof of communication-free behavior.
+
+Consequently, the existing native3D bounded-history experiments do not reproduce
+the graph paper's accessible partner-action histories. This does not prove that
+cooperation is impossible: own-resource dependence can still favor helping.
+It does mean they cannot isolate an identity-specific reciprocal strategy or
+credit a learned partner model that is absent from the implementation.
+
+Next transfer experiment must specify what events are physically observable
+(range/visibility, actor and recipient attribution, observation age), preserve
+unknown observations as unknown rather than defection, and keep personal reward
+unchanged. Compare current own-history control, observable partner history and
+matched hidden-identity/history controls with memory/parameter-capacity caveats.
+Current historical return improvements cannot substitute for that experiment.
+No new robotic experiment launched or safety/AGI conclusion inferred in this audit.
