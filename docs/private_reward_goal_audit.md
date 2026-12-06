@@ -504,3 +504,31 @@ equal a complete32-player population. No losses of agents were simulated here.
 Same two populations, same20k snapshot; no new independent evidence or experiment.
 Mobile390 light/dark and1280 layout passed.
 See [return decomposition](../examples/graph_ipd_cross_return_decomposition_v1/index.html).
+
+## Author history-length conditions: validated and launched
+
+The source paper tests histories1/5/10 with/without identity. Existing long
+runs cover history5/noidentity. Added isolated configuration wrapper without
+editing any active trainer. It loads actual author configs and asserts only
+the declared history/identity fields differ from history5. No reward changes.
+Length1/10 smoke100 sessions73302/95606 exited0; length5 regression1000
+session9647 exited0. Validator initially encountered a missing legacy trace
+field (not an outcome mismatch). Final validation uses both the legacy pilot
+raw CSV/arrays and existing long-harness trace baseline: exact equality of
+all recorded64-actor trace hashes, initial hashes, counts, raw summaries and
+outcome arrays. All checkpoint parameters finite and personal payoff accounts
+verified. Validation session40372 exited0.
+
+Then launched source-as-written history1 session8128 and history10 session39378,
+each200000 rounds x3 repetitions, outputs `graph_ipd_history1_long_original_v1`
+and `graph_ipd_history10_long_original_v1`. Live polls and effective configs
+verified both running with dimensions2/20 and no explicit identity. Main
+comparators are existing original-code history5 runs, not corrected-code runs.
+The primary metric is final100-round mutual cooperation, from the paper; report
+all seeds without outcome selection. Long curves and personal returns remain
+secondary diagnostics. Three rather than20 repetitions, no identity-condition
+or graph-topology replication yet. Longer supplied histories are not learned
+recurrent memory and still require globally available candidate information.
+These are additional conditions of the same task, not new robot tasks.
+See [protocol](graph_ipd_history_replication_protocol.json) and
+[validation record](../examples/graph_ipd_configuration_validation_v1/result.json).
