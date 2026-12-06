@@ -212,3 +212,20 @@ Shared randomness does not rescue the two unsuccessful long runs.
 This is not a causal attribution to cleaning or intrinsic altruism.
 All-six-checkpoint cleaning ablation is now active; no outcomes claimed yet.
 See [long sampling report](../examples/socialjax_rng_control_8000000_v1/index.html).
+
+
+## Complete 50k training-regime comparison
+
+Random-trained baselines reached the fixed50k snapshot and completed frozen
+evaluation in all eight worlds. LL/LR/RR cooperation is .741109/.526699/.054371
+in source and .723850/.348471/.057125 in corrected code. Mean personal
+cumulative returns are192.8875/21.359375/-356.503125 and
+179.0796875/-121.2234375/-354.3 respectively.
+All32 identities improve mean personal return in each of LL-RR, LR-RR and
+LL-LR, in both source conditions. The LR-RR gains are377.8625 and233.0765625.
+Thus transfer under common random matching is now positive for all players
+in both conditions, unlike the mixed original20k result. This remains one
+training population per regime/condition, not cross-seed convergence.
+All evaluation protocols, actor hashes, checkpoint hashes and material
+accounting passed. Global history and unlimited interactions remain robotics gaps.
+See [matched50k report](../examples/graph_ipd_training_control50000_v1/index.html).
