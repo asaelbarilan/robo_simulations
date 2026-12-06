@@ -1,0 +1,38 @@
+{
+  "sources": [
+    1101,
+    1102,
+    1103,
+    1104,
+    1105
+  ],
+  "worlds": [
+    3400000,
+    3400001
+  ],
+  "actors": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "horizons": [
+    1,
+    100,
+    1000,
+    10000
+  ],
+  "arms": "CLEAN versus WORK at t0, crossed with partner updates on/off",
+  "epsilon": 0.05,
+  "focal": "always frozen Q; exploratory actions allowed",
+  "reward": "own material reward only",
+  "selection": "all roles and source teams; no successful-case selection",
+  "limitations": "initial ready states only; fresh world and empty histories; not a trained causal predictor or best-response solver",
+  "hashes": {
+    "src/uavsim/partner_response_audit.py": "38c8ac2aad37661a0619e090f89c7f7da189e9642b1c5aa9be122627d057828c",
+    "src/uavsim/private_local_history.py": "0acfd359462e135f8d43420a8df89b00a7dcc2a066ac7391d568fa0282003c50",
+    "src/uavsim/persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18"
+  }
+}
