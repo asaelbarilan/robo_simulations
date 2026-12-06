@@ -301,3 +301,19 @@ no general correction effect from one population. Random-trained100k
 control is still pending. Raw material accounting, checkpoint hashes,
 mobile/desktop layout and plot inspection passed.
 See [frozen100k report](../examples/graph_ipd_eval100000_comparison_v1/index.html).
+
+
+## Complete anchor optimizer budget sensitivity
+
+Session15810 exited0 after2913.55s; all18 predeclared runs complete.
+All six4-iteration runs exactly reproduced prior warm-start data.
+At16 and64 iterations, social-private minimum separation is positive
+in all3 seeds; at4 only1/3. At64 the differences are .117147,.077380,.194811.
+All9 contrasts have lower uncertainty but higher raw and value-weighted
+exposure under social utility. Larger inner budgets change the separation
+finding but do not establish an overall safety benefit or Nash convergence.
+One sequential sweep,3 previously seen seeds,15 steps,assumed parameters;
+not author-figure reproduction or learned altruism. All raw paths, reconstructed
+exposure/coverage/separation and contrasts passed verification; mobile QA
+and plot inspection passed. Exploration source edit claim released.
+See [budget sensitivity](../examples/anchor_optimizer_budget_v1/index.html).
