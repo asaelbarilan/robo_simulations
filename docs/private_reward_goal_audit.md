@@ -165,3 +165,21 @@ so an explanation of literally no reward discovery is ruled out. Aggregate
 logged metrics cannot identify every actor or successful episode. The longer
 budget study and its sampling control remain incomplete. See
 [the sampling control](../examples/socialjax_rng_control_800000_v1/index.html).
+
+
+## Complete 20k single-action mechanism study
+
+Both fixed batches completed all16 cases, eight identities by two forced actions,
+over four worlds each. The analyzer verified all64 matched state contrasts,
+unchanged policy hashes, matched prefixes and material payoff accounting.
+Original policy-selected helping occurs in8/32 states; corrected15/32.
+At1000 rounds and gamma1, costly-to-actor/beneficial-to-others-total counts
+are1/8 and8/15; mutually positive counts are2/8 and4/15. Mean actor effects
+are+4.5625 and-2.3667 respectively. With gamma.99 these means become
+-.9962 and+.0242; category counts also change. These are finite sampled
+continuations, not conditional expected values. One trained population per
+condition, one continuation per state/action, and frozen partners prevent
+inference of stable sacrifice, intrinsic preferences or adaptive reciprocity.
+All forced contrasts, including states where policies did not select helping,
+remain in the artifact. Repeated-future design is documented but not run.
+See [the report](../examples/graph_ipd_action_study20k_analysis_v1/index.html).

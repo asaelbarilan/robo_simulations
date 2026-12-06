@@ -1,0 +1,72 @@
+{
+  "status": "Exploratory mechanism study specified before inspecting any intervention returns",
+  "training_checkpoint": 20000,
+  "training_seed": 0,
+  "conditions": [
+    "original",
+    "corrected"
+  ],
+  "agent_ids": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+  ],
+  "identity_rule": "Every fourth index; fixed before outcomes, not selected by cooperation or group return",
+  "evaluation_worlds": [
+    10000,
+    10001,
+    10002,
+    10003
+  ],
+  "intervention_round": 101,
+  "total_rounds": 1100,
+  "forced_actions": [
+    0,
+    1
+  ],
+  "matching": "Original learned selection; all networks frozen, subsequent decisions responsive",
+  "contrasts": "C minus D for one initiator action from an exactly matched100-round prefix. Original sampler is called in both branches before overriding the action.",
+  "horizons_including_intervention": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "discounts": [
+    1.0,
+    0.99
+  ],
+  "measurements": [
+    "Actor cumulative private reward difference",
+    "Immediate recipient cumulative private reward difference",
+    "All other players total private reward difference",
+    "Original sampled action and greedy Q(C)-Q(D) margin",
+    "Immediate cost-.1 and recipient benefit+.5"
+  ],
+  "learned_help_subset": "Report separately states with original sampled action C and Q(C)-Q(D)>1e-6. A forced C where the policy prefers D is not learned helping. Retain all states, including non-helping decisions, in the full artifact.",
+  "checks": [
+    "All64 prefix action/selection hashes identical between C/D",
+    "Same pre-action state, recipient, sampled action and Q values",
+    "Every parameter unchanged",
+    "Material reward accounting for every player",
+    "Immediate effect exactly matches game",
+    "All declared identities and worlds included"
+  ],
+  "limits": [
+    "Four different initial worlds are not four stochastic continuations from one identical state",
+    "One realized continuation per state/action; signs do not establish expected-value optimality or stable sacrifice",
+    "One trained population per condition",
+    "Frozen policies, not continued learning",
+    "Eight fixed identities do not represent all32 policies",
+    "Same evaluation worlds used previously; exploratory mechanism analysis, not untouched confirmatory test",
+    "No intrinsic preference or physical robotics inference"
+  ],
+  "followup_rule": "Use observed variability and horizons to design multiple continuations from fixed states; do not label any single positive or negative return difference as proof of altruistic preference. No social reward or scripted reciprocator may be introduced.",
+  "condition": "corrected",
+  "checkpoint_sha256": "24e7a809260ed7d953496d7e4c7129809aeb3f958bad3f711128cd879dc9ce94"
+}
