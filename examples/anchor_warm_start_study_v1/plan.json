@@ -1,0 +1,48 @@
+{
+  "source": "https://arxiv.org/html/2608.28409v1",
+  "status": "Declared independent reconstruction sensitivity; not author reproduction",
+  "seeds": [
+    1601,
+    1602,
+    1603
+  ],
+  "steps": 15,
+  "iterations": 4,
+  "optimizer": "projected",
+  "conditions": [
+    "cold",
+    "warm_gaussian_002"
+  ],
+  "modes": [
+    "private",
+    "social"
+  ],
+  "config": {
+    "values": [
+      40.0,
+      40.0,
+      15.0,
+      15.0
+    ],
+    "grid_size": 40,
+    "horizon": 4,
+    "step": 0.2,
+    "sensing_sigma": 0.1,
+    "alpha": 0.1,
+    "beta": 0.1,
+    "self_overlap": true
+  },
+  "noise_std": 0.02,
+  "noise_rationale": "Declared 10% of maximum waypoint displacement, not a recovered author value or tuned outcome",
+  "warm_rule": "First round retains cold random-direction plan; then shift prior path, repeat tail, perturb free waypoints with iid Gaussian noise, project",
+  "paired_rule": "Same initial state, config and first-round randomness; compare all seeds and retain both utility modes",
+  "limits": [
+    "Only 3 seeds and 15 execution rounds, not 50 trials or full paper duration",
+    "Only representative value profile40/40/15/15, not all five published profiles",
+    "Alpha/beta, optimization budget, quadrature and warm-start rule are reconstruction assumptions",
+    "This contrasts shift-plus-noise against fresh random directions; it does not isolate the noise effect",
+    "Social utilities prescribed, no RL or emergent altruistic preference",
+    "Shared plans/history, no sampled agent loss, no UAV dynamics or safety controller"
+  ],
+  "module_sha256": "00d8c9b585cbab7eaab05829ed28f16278c7e1f68f44030a8e2a2a27eb163065"
+}
