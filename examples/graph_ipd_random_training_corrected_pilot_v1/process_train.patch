@@ -1,0 +1,33 @@
+--- original/process_train
++++ corrected/process_train
+@@ -174,15 +174,27 @@
+                     agent_pairs[idx_agent, idx_op],
+                     2 * actions[idx_agent, j] + actions[idx_agent, idx_op],
+                 ] += 1
+-                population[agent_pairs[idx_agent, j]].store_buffer.remote(
+-                    "rewards", rewards[idx_agent, j]
+-                )
+                 returns_agents[agent_pairs[idx_agent, j]].append(rewards[idx_agent, j])
+ 
+             if config.select_partner:
+                 selectors[idx_agent].store_buffer.remote(
+                     "rewards", rewards[idx_agent, 0]
+                 )
++        # Explicit correction: rewards follow the same role-major order as act().
++        for role in range(2):
++            for initiator in acting_agents:
++                population[agent_pairs[initiator, role]].store_buffer.remote(
++                    "rewards", rewards[initiator, role]
++                )
++        # Audit actual buffers during the first twelve rounds; no policy changes.
++        if i < 12:
++            for agent_idx in range(anet.current_agents):
++                events = [(k,j) for j in range(2) for k in acting_agents
++                          if agent_pairs[k,j] == agent_idx]
++                buf = ray.get(population[agent_idx].getattr.remote("train_buffer"))
++                assert np.array_equal(buf["actions"], [actions[k,j] for k,j in events])
++                assert np.array_equal(buf["rewards"], [rewards[k,j] for k,j in events])
++                assert np.array_equal(buf["states"], [states_selected[k,j] for k,j in events])
+         tp.end("loop_act-step_record")
+         tp.end("loop_act")
+ 

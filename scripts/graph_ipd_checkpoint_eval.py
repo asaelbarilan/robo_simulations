@@ -23,6 +23,10 @@ seeds=[int(v) for v in args.seeds.split(',')];assert len(set(seeds))==len(seeds)
 if args.mode=='mixed' and donor==checkpoint:assert args.plumbing_self_donor,'Same checkpoint cannot establish partner transfer'
 if args.mode!='mixed':assert not args.donor
 weights=torch.load(checkpoint,map_location='cpu');other=torch.load(donor,map_location='cpu')
+for policy_path in {checkpoint,donor}:
+    training_provenance=json.loads((policy_path.parent/'provenance.json').read_text())
+    if training_provenance.get('matching_during_training')=='uniform_random':
+        assert args.mode=='random','Random-trained control must not deploy unused learned selector weights'
 assert len(weights['actors'])==len(other['actors'])==64
 cfg0=OmegaConf.create(json.loads((checkpoint.parent/'effective_config.json').read_text()))
 assert cfg0.state.agent_id=='none' and cfg0.population.dqn==32

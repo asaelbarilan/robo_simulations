@@ -1,0 +1,14 @@
+{
+  "status": "Both1000-round validation runs passed; full control jobs launched. Confirm execution via live handles, not this declaration.",
+  "question": "Does training with learned partner selection change the resulting private-reward player policies, compared with training under uniform matching?",
+  "contrast": "Different training regimes, distinct from swapping the selector only at frozen evaluation",
+  "pilot": {"rounds":1000,"training_seed_indices":[0],"players":32,"conditions":["original","both_corrections"]},
+  "full_target_after_validation": {"rounds_per_seed":200000,"training_seed_indices":[0,1,2],"fixed_checkpoints":[5000,20000,50000,100000,200000]},
+  "validation_evidence": "examples/graph_ipd_random_training_validation_v1/result.json; verified128 matching initial hashes,64000 intercepted uniform decisions, valid selected partners, all learner updates,64 material reward accounts",
+  "training_intervention": "Override every SAC selector sample_policy with uniform choice using that selector's existing isolated RNG. Retain all initialization and player training logic.",
+  "unused_selectors": "Retain their objects/updates for matched initial RNG and loop structure, but their learned weights never determine matching. They are computational overhead, not behavioral agents in this condition. Evaluation must use mode=random; deploying their weights would invalidate the contrast.",
+  "invariants": ["Own material rewards only", "Same player initial parameter hashes for paired seed and condition", "Same player observations, candidate set, and original game", "Exactly32*rounds uniform selector calls per population", "No group-based checkpoint or seed selection", "No changes to running learned-selection trainers"],
+  "pilot_checks": ["Every player's parameters changed", "All selector calls intercepted", "Initial parameter hashes match learned-matching pilot", "Material reward accounting for all players", "Recorded selections belong to allowed candidate set"],
+  "interpretation": "Contrasts whole coupled learning dynamics. Different experience distributions and endogenous exposure are part of the intervention; this does not identify intrinsic altruistic preference or isolate a single psychological mechanism.",
+  "limitations": ["Three training seeds remain below the paper's20", "Original global history access retained", "No physical/no-communication claim", "1000-round validation is not a learning outcome study"]
+}
