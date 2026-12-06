@@ -1,0 +1,30 @@
+{
+  "status": "Configuration validation in progress; long runs not launched",
+  "paper": "https://arxiv.org/html/2608.28977v1",
+  "purpose": "Extend reproduction from history5/noidentity to the paper's history1 and history10 conditions before robotic transfer",
+  "source_commit": "00ef417f60053569175b2b50d0f0e25ff8eb7007",
+  "new_author_configs": ["configs/paper/ps_len1_noid.yaml", "configs/paper/ps_len10_noid.yaml"],
+  "existing_comparator": "examples/graph_ipd_long_original_v1",
+  "rounds_per_repetition": 200000,
+  "repetitions": [0, 1, 2],
+  "code_condition": "Source as written through existing synchronous adapter; no silent fixes",
+  "reward": "Original personal material payoff; no social coefficient or helping bonus",
+  "selection": "Both additional noidentity history lengths chosen from the paper, not based on pilot performance",
+  "validation_required_before_long_run": [
+    "Actual author configs differ from history5 only in declared history length",
+    "100-round runs complete without invalid dimensions or nonfinite outputs",
+    "Private payoff accounting and action counts match raw records",
+    "Provenance records actual config, not adapter default",
+    "Length5 wrapper regression reproduces existing1000-round source pilot"
+  ],
+  "primary_measure": "Mutually cooperative encounters in final100 training rounds, report every independent seed",
+  "secondary_measures": ["Full learning curves", "Individual cooperative actions", "Per-agent cumulative private return and payoff per encounter"],
+  "limits": [
+    "Three planned seeds rather than paper20; not full statistical reproduction",
+    "Binary-identity settings and graph-topology experiments not included here",
+    "Source loss-shape/reward-order issues remain explicit; corrected length5 is not a matched history comparator",
+    "Information histories remain globally available; no local-sensing or physical-robot claim",
+    "Longer input history is not learned recurrent memory",
+    "Paper-derived window fixed before new long training; do not choose best seed/checkpoint"
+  ]
+}
