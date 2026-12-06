@@ -1,0 +1,17 @@
+{
+  "fix_loss": true,
+  "fix_order": true,
+  "scope": "Only DQN loss shape and/or reward append order. SAC unchanged. Original source files untouched. Not an exact source reproduction.",
+  "patches": [
+    {
+      "name": "dqn_step_train",
+      "original_sha256": "a6a70a69e93d99272a241c83fda52404b64cef3f71cfa6542b6814365250d394",
+      "modified_sha256": "ed09d648ef0b78e3f2a04e42f6fca692f7a035bd726dc4aad37bcad4f90cfc7b"
+    },
+    {
+      "name": "process_train",
+      "original_sha256": "75ac94773ce8575c9a59518a17020a40c98640bbbf89d10c119a0e77dabb3a35",
+      "modified_sha256": "ee683224683020d342eddb735ca2175636b131a4bb817a85c1c268f1b0dc9b68"
+    }
+  ]
+}
