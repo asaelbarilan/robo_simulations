@@ -1,0 +1,233 @@
+{
+  "results": [
+    {
+      "source": "examples/directed_facility_v1/replay_random/trace.json",
+      "source_sha256": "c8fea70406efd8991f468f19054b63c8e311fed042ac85f7a3a5d48cc732eb30",
+      "branch": 0,
+      "frames": 481,
+      "first_time": 0,
+      "last_time": 480,
+      "agents": 6,
+      "radii": [
+        {
+          "radius_m": 1.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 387,
+          "visible_peer_frames": 228,
+          "gauge_coverage": 0.02681912681912682,
+          "peer_coverage": 0.0158004158004158,
+          "service_observer_frame_opportunities": 1310,
+          "visible_service_frames": 64,
+          "service_coverage": 0.04885496183206107
+        },
+        {
+          "radius_m": 3.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 3087,
+          "visible_peer_frames": 2590,
+          "gauge_coverage": 0.21392931392931394,
+          "peer_coverage": 0.1794871794871795,
+          "service_observer_frame_opportunities": 1310,
+          "visible_service_frames": 335,
+          "service_coverage": 0.25572519083969464
+        },
+        {
+          "radius_m": 5.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 7672,
+          "visible_peer_frames": 6412,
+          "gauge_coverage": 0.5316701316701317,
+          "peer_coverage": 0.44435204435204434,
+          "service_observer_frame_opportunities": 1310,
+          "visible_service_frames": 760,
+          "service_coverage": 0.5801526717557252
+        },
+        {
+          "radius_m": 10.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 13731,
+          "visible_peer_frames": 13650,
+          "gauge_coverage": 0.9515592515592516,
+          "peer_coverage": 0.9459459459459459,
+          "service_observer_frame_opportunities": 1310,
+          "visible_service_frames": 1264,
+          "service_coverage": 0.9648854961832061
+        }
+      ]
+    },
+    {
+      "source": "examples/directed_facility_v1/replay_learned/trace.json",
+      "source_sha256": "8b9a59e548922c3f1f7f12c285c08b8655ffbfc01059404d4943582ac8152d41",
+      "branch": 0,
+      "frames": 481,
+      "first_time": 0,
+      "last_time": 480,
+      "agents": 6,
+      "radii": [
+        {
+          "radius_m": 1.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 0,
+          "visible_peer_frames": 0,
+          "gauge_coverage": 0.0,
+          "peer_coverage": 0.0,
+          "service_observer_frame_opportunities": 0,
+          "visible_service_frames": 0,
+          "service_coverage": null
+        },
+        {
+          "radius_m": 3.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 186,
+          "visible_peer_frames": 4484,
+          "gauge_coverage": 0.01288981288981289,
+          "peer_coverage": 0.31074151074151074,
+          "service_observer_frame_opportunities": 0,
+          "visible_service_frames": 0,
+          "service_coverage": null
+        },
+        {
+          "radius_m": 5.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 8455,
+          "visible_peer_frames": 8196,
+          "gauge_coverage": 0.5859320859320859,
+          "peer_coverage": 0.567983367983368,
+          "service_observer_frame_opportunities": 0,
+          "visible_service_frames": 0,
+          "service_coverage": null
+        },
+        {
+          "radius_m": 10.0,
+          "gauge_observer_frame_opportunities": 14430,
+          "visible_other_gauges": 13460,
+          "visible_peer_frames": 14182,
+          "gauge_coverage": 0.9327789327789328,
+          "peer_coverage": 0.9828135828135828,
+          "service_observer_frame_opportunities": 0,
+          "visible_service_frames": 0,
+          "service_coverage": null
+        }
+      ]
+    },
+    {
+      "source": "examples/directed_history_probe_v1/replay_comparison/trace.json",
+      "source_sha256": "2117bf060192401b5b31d173688534a1be7717f493de077cc13c8cf73b668ea1",
+      "branch": 0,
+      "frames": 501,
+      "first_time": 2263,
+      "last_time": 2763,
+      "agents": 6,
+      "radii": [
+        {
+          "radius_m": 1.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 250,
+          "visible_peer_frames": 96,
+          "gauge_coverage": 0.0166333998669328,
+          "peer_coverage": 0.006387225548902195,
+          "service_observer_frame_opportunities": 830,
+          "visible_service_frames": 29,
+          "service_coverage": 0.03493975903614458
+        },
+        {
+          "radius_m": 3.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 2029,
+          "visible_peer_frames": 2208,
+          "gauge_coverage": 0.1349966733200266,
+          "peer_coverage": 0.1469061876247505,
+          "service_observer_frame_opportunities": 830,
+          "visible_service_frames": 201,
+          "service_coverage": 0.2421686746987952
+        },
+        {
+          "radius_m": 5.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 7931,
+          "visible_peer_frames": 6110,
+          "gauge_coverage": 0.5276779773785761,
+          "peer_coverage": 0.40652029274783763,
+          "service_observer_frame_opportunities": 830,
+          "visible_service_frames": 437,
+          "service_coverage": 0.5265060240963856
+        },
+        {
+          "radius_m": 10.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 14053,
+          "visible_peer_frames": 13672,
+          "gauge_coverage": 0.9349966733200266,
+          "peer_coverage": 0.9096473719228211,
+          "service_observer_frame_opportunities": 830,
+          "visible_service_frames": 768,
+          "service_coverage": 0.9253012048192771
+        }
+      ]
+    },
+    {
+      "source": "examples/directed_history_probe_v1/replay_comparison/trace.json",
+      "source_sha256": "2117bf060192401b5b31d173688534a1be7717f493de077cc13c8cf73b668ea1",
+      "branch": 1,
+      "frames": 501,
+      "first_time": 2263,
+      "last_time": 2763,
+      "agents": 6,
+      "radii": [
+        {
+          "radius_m": 1.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 231,
+          "visible_peer_frames": 110,
+          "gauge_coverage": 0.015369261477045908,
+          "peer_coverage": 0.007318695941450432,
+          "service_observer_frame_opportunities": 755,
+          "visible_service_frames": 25,
+          "service_coverage": 0.033112582781456956
+        },
+        {
+          "radius_m": 3.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 1871,
+          "visible_peer_frames": 2452,
+          "gauge_coverage": 0.12448436460412508,
+          "peer_coverage": 0.16314038589487692,
+          "service_observer_frame_opportunities": 755,
+          "visible_service_frames": 149,
+          "service_coverage": 0.19735099337748344
+        },
+        {
+          "radius_m": 5.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 8067,
+          "visible_peer_frames": 6206,
+          "gauge_coverage": 0.5367265469061876,
+          "peer_coverage": 0.41290751829673983,
+          "service_observer_frame_opportunities": 755,
+          "visible_service_frames": 383,
+          "service_coverage": 0.5072847682119205
+        },
+        {
+          "radius_m": 10.0,
+          "gauge_observer_frame_opportunities": 15030,
+          "visible_other_gauges": 14047,
+          "visible_peer_frames": 13390,
+          "gauge_coverage": 0.9345974717232203,
+          "peer_coverage": 0.8908848968729208,
+          "service_observer_frame_opportunities": 755,
+          "visible_service_frames": 683,
+          "service_coverage": 0.904635761589404
+        }
+      ]
+    }
+  ],
+  "observation_source_sha256": "9a4a6443ea70b438ab1033ddb1a7f9684a5a0a5b67a99a604fdf9433c39a5322",
+  "limitations": [
+    "Existing showcase traces, not representative or independent training samples.",
+    "Policies acted with their original information. Offline visibility does not predict retrained behavior.",
+    "Counts weight repeated frames, not distinct service episodes, benefit or altruism.",
+    "Ideal omnidirectional range, readable gauges and recognizable identity; no occlusion or camera errors.",
+    "A zero denominator is reported as null, not zero service coverage.",
+    "Service activity inferred at saved frames may omit the final dwell frame after phase transition."
+  ]
+}

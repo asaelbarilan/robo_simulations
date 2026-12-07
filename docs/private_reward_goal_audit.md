@@ -702,3 +702,21 @@ memory, observer/time separation and invalid range. Six tests pass with
 An initial invocation without PYTHONPATH failed to import the package; the
 configured test run passed. No training result changes and no local-only learned
 policy claim follow: policy integration and information-matched trials remain.
+
+### Offline sensing coverage on saved showcase trajectories
+
+`scripts/native_replay_visibility_audit.py` applied the new range-only sensor
+to all four branches in the three existing directed-service showcase trace
+files, at radii1/3/5/10m. No policy or physical rollout was rerun. All numerator
+bounds and monotonicity with range passed. At5m, service observer-frame coverage
+was760/1310 (58.0%) for the random-recipient replay,437/830 (52.7%) and383/755
+(50.7%) for the two saved history-action branches. The learned-recipient replay
+had no service frames, hence null rather than zero service coverage.
+
+These are observer-frame opportunity counts, not independent repetitions or
+distinct service episodes. The original policies had their original information;
+masking saved traces cannot establish local-policy performance. Showcase selection,
+ideal sensing, no occlusion and omission of the final dwell frame after phase
+transition limit interpretation. All source hashes and all radii are preserved in
+`examples/native_replay_visibility_v1/result.json`. The rendered report passes
+390px light/dark and1280px layout checks and visual inspection.
