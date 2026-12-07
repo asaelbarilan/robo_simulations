@@ -4,6 +4,22 @@ Living research status, 2026-12-06. The goal remains active. No thesis or novelt
 
 ## Current status, 7 December 2026
 
+Latest anchor reconstruction revision is **v4**. v2 stopped after50 complete
+cases at profile0/private/seed1726; v3's200000 projection cap also failed later
+within that case. Both failures and all completed rows are preserved. The v4
+module retains v2 Dykstra behavior and replaces only its failure branch with
+SLSQP on the same convex Euclidean projection problem, checking physical
+feasibility and a quadratic Lagrangian dual-gap certificate. Three captured
+failure inputs,100 random inputs and seven exploration regression tests pass.
+The final solver's maximum absolute diagnostic dual gap was1.49e-11. All50
+v2 completed rows are inherited with hashes and exact source equivalence
+outside the previously unreached failure branch. A versioned protocol records
+the numerical adaptation; it is not an author implementation or evidence of
+the scientific effect. The full seed1726/private rollout has now completed,
+and independent path-derived metrics verified all51 rows available at that
+check. The run has subsequently reached55/500 rows. Full-study robustness and
+aggregate effects remain unverified. Earlier v2/v3 descriptions below are historical.
+
 Scope clarification: the paper-derived learning environments run so far are
 CleanUp, Commons Harvest and Graph-IPD, trained separately. The native robotic
 facility is an additional task family. Seeds, history lengths and reward/control
