@@ -4,6 +4,21 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 
 class ExplorationChecks(unittest.TestCase):
+    def test_projection_fourth_failure_with_certified_repair(self):
+        from uavsim.projection import project_with_certificate, _solve
+        raw=np.array([[-1.299999999986053,1.],[-1.544007403461092,.999787339395162],
+                      [-1.4758931201459786,1.0455365266283092],[-1.5960375540692837,.9930999690875518]])
+        with self.assertRaisesRegex(RuntimeError,'Projection infeasible'):
+            _solve(raw,raw[0])
+        result,certificate=project_with_certificate(raw,raw[0])
+        self.assertTrue(certificate['feasibility_repaired'])
+        self.assertLessEqual(abs(certificate['gap']),1e-10)
+        self.assertLessEqual(np.linalg.norm(np.diff(result,axis=0),axis=1).max(),.2+1e-10)
+        self.assertTrue(np.all(result<=[1.5,1.]))
+        self.assertTrue(np.all(result>=[-1.5,-1.]))
+        np.testing.assert_array_equal(result[0],raw[0])
+        self.assertAlmostEqual(.5*np.square(result-raw).sum(),.006616723400085762,places=12)
+
     def test_certified_projection_third_failure(self):
         from uavsim.projection import project_with_certificate
         raw=np.array([[-1.4996878005232004,.8000002437540719],

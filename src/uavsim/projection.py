@@ -5,7 +5,7 @@ import numpy as np
 from scipy.optimize import minimize, nnls
 
 
-def project_with_certificate(raw, position, step=.2, low=(-1.5,-1.), high=(1.5,1.)):
+def _solve(raw, position, step=.2, low=(-1.5,-1.), high=(1.5,1.), repair_feasibility=False):
     raw=np.asarray(raw); position=np.asarray(position)
     if raw.ndim!=2 or raw.shape[1]!=2 or len(raw)<2 or position.shape!=(2,):
         raise ValueError('Expected a two-dimensional path and fixed start')
@@ -27,6 +27,19 @@ def project_with_certificate(raw, position, step=.2, low=(-1.5,-1.), high=(1.5,1
     result=minimize(objective,np.tile(position,n),jac=lambda y:y-target,
         method='SLSQP',constraints=[dict(type='ineq',fun=constraints,jac=jac)],
         options=dict(ftol=1e-13,maxiter=2000))
+    # BEGIN FEASIBILITY REPAIR
+    if repair_feasibility:
+        # Box projection is nonexpansive. Uniform contraction toward the fixed
+        # start then enforces every edge bound while retaining box feasibility.
+        # Recompute the full certificate below; do not relax either tolerance.
+        y=np.clip(result.x,lo,hi)
+        trial=np.vstack([position,y.reshape(n,2)])
+        longest=float(np.linalg.norm(np.diff(trial,axis=0),axis=1).max())
+        if longest>step:
+            scale=(step/longest)*(1-8*np.finfo(float).eps)
+            y=(position+scale*(y.reshape(n,2)-position)).ravel()
+        result.x=y
+    # END FEASIBILITY REPAIR
     y=result.x; g=constraints(y); j=jac(y)
     active=np.flatnonzero(g<=1e-7)
     lam=np.zeros(len(g))
@@ -48,6 +61,17 @@ def project_with_certificate(raw, position, step=.2, low=(-1.5,-1.), high=(1.5,1
         raise RuntimeError(f'Projection optimality certificate failed: gap={gap}')
     return projected,dict(success=bool(result.success),
         objective=objective(y),dual_bound=dual,gap=gap,violation=feasible,iterations=result.nit)
+
+# COMPATIBILITY WRAPPER
+def project_with_certificate(raw, position, step=.2, low=(-1.5,-1.), high=(1.5,1.)):
+    try:
+        return _solve(raw,position,step,low,high)
+    except RuntimeError as error:
+        if not str(error).startswith('Projection infeasible:'):
+            raise
+        result, certificate=_solve(raw,position,step,low,high,repair_feasibility=True)
+        certificate.update(feasibility_repaired=True,original_failure=str(error))
+        return result, certificate
 
 
 

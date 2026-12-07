@@ -13,8 +13,8 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 PLAN_PATH = ROOT / 'docs/anchor_five_profiles_protocol.json'
 PLAN = json.loads(PLAN_PATH.read_text())
-OUT = ROOT / 'examples/anchor_five_profiles_v4'
-PARENT = ROOT / 'examples/anchor_five_profiles_v2'
+OUT = ROOT / 'examples/anchor_five_profiles_v5'
+PARENT = ROOT / 'examples/anchor_five_profiles_v4'
 
 
 def digest(path):
@@ -49,15 +49,23 @@ def main():
     parent_provenance = json.loads((PARENT/'provenance.json').read_text())
     parent_source = PARENT/'exploration_source.py'
     assert digest(parent_source) == parent_provenance['module_sha256']
-    fallback = "from .projection import project_with_certificate\n        projected, _ = project_with_certificate(path, position, self.config.step, self.low, self.high)\n        return projected"
-    assert source.read_text().replace(fallback, "raise RuntimeError('Trajectory projection did not converge')") == parent_source.read_text()
+    assert source.read_text() == parent_source.read_text()
+    parent_fallback = PARENT/'projection_source.py'
+    assert digest(parent_fallback) == parent_provenance['fallback']['source_sha256']
+    fallback_source = (ROOT/'src/uavsim/projection.py').read_text()
+    unchanged = fallback_source.split('\n# COMPATIBILITY WRAPPER')[0]
+    unchanged = unchanged.replace('def _solve(', 'def project_with_certificate(').replace(', repair_feasibility=False', '')
+    before, remaining = unchanged.split('    # BEGIN FEASIBILITY REPAIR\n')
+    _, after = remaining.split('    # END FEASIBILITY REPAIR\n')
+    assert (before+after).strip() == parent_fallback.read_text().strip()
     ignored = {'revision', 'projection_iteration_cap'}
     assert {k:v for k,v in PLAN.items() if k not in ignored} == {k:v for k,v in parent_provenance['protocol'].items() if k not in ignored}
     inherited = {p.name:digest(p) for p in sorted(PARENT.glob('profile*.json'))}
-    assert len(inherited) == 50
+    assert len(inherited) == 138
     provenance['inherited_completed_rows'] = dict(directory=PARENT.name, hashes=inherited,
-        reason='Only failure branch changed; completed deterministic calls never reach the fallback')
+        reason='Original solver body and successful calls unchanged; only previously rejected infeasible output gets repaired and recertified')
     import scipy
+    assert scipy.__version__ == parent_provenance['fallback']['scipy_version']
     provenance['fallback'] = dict(source_sha256=digest(ROOT/'src/uavsim/projection.py'), scipy_version=scipy.__version__)
     if OUT.exists():
         assert args.resume, 'Existing study requires explicit --resume'

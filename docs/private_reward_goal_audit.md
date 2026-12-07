@@ -4,6 +4,24 @@ Living research status, 2026-12-06. The goal remains active. No thesis or novelt
 
 ## Current status, 7 December 2026
 
+Anchor **v4 terminated with exit1** after138 completed cases, before completing
+profile1/private/seed1720. Exact failing input was captured in a separate
+deterministic rerun: physical projection violation1.7805459884279173e-10 exceeded
+the unchanged1e-10 tolerance. Failure status and exact exploration/projection
+source snapshots are retained with v4. No case was discarded.
+
+Prepared **v5** preserves the complete successful solver body. A wrapper only
+catches its infeasibility rejection, reruns the same solver, projects onto the
+box and contracts uniformly toward the fixed start if an edge exceeds its
+bound, then recomputes the original feasibility and dual-gap certificates.
+No tolerance or scientific setting changed. The captured case has certified
+gap1.7101081835e-11 after repair. All103 previously passing diagnostic outputs
+and certificates are exactly unchanged; the fourth captured failure is repaired.
+Eight exploration tests pass. The runner verifies source equivalence, SciPy
+version and all138 inherited row hashes, with separate v5 outputs. At this
+entry, full rollout recovery and new batch completion remain unverified.
+Historical v4 progress below predates this numerical failure.
+
 The all-seed Graph-IPD report renderer is prepared in
 `scripts/graph_ipd_all_seeds_report.py`. It refuses partial batches before
 reading outcomes or writing artifacts. Once all18 populations are audited,
@@ -13,7 +31,7 @@ Compilation and the current incomplete-study refusal passed. No full report
 has been generated; visual QA and scientific interpretation await completed data.
 This change does not touch active trainers or evaluators.
 
-Latest anchor reconstruction revision is **v4**. v2 stopped after50 complete
+The previous anchor reconstruction revision was **v4**. v2 stopped after50 complete
 cases at profile0/private/seed1726; v3's200000 projection cap also failed later
 within that case. Both failures and all completed rows are preserved. The v4
 module retains v2 Dykstra behavior and replaces only its failure branch with
