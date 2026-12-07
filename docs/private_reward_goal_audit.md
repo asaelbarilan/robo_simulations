@@ -18,8 +18,12 @@ No tolerance or scientific setting changed. The captured case has certified
 gap1.7101081835e-11 after repair. All103 previously passing diagnostic outputs
 and certificates are exactly unchanged; the fourth captured failure is repaired.
 Eight exploration tests pass. The runner verifies source equivalence, SciPy
-version and all138 inherited row hashes, with separate v5 outputs. At this
-entry, full rollout recovery and new batch completion remain unverified.
+version and all138 inherited row hashes, with separate v5 outputs. The new batch
+is now live (session80832), and the complete previously failing seed1720/private
+rollout finished successfully. Independent path-derived metrics verified all139
+available rows, including that new case. Provenance SHA256 is
+94cb6d1595f8f4565def6727570e5578e572f1e0aa1236604dbb31bc84807a4e.
+Full-study robustness and aggregate effects remain unverified.
 Historical v4 progress below predates this numerical failure.
 
 The all-seed Graph-IPD report renderer is prepared in
