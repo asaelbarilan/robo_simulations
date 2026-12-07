@@ -4,6 +4,19 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 
 class ExplorationChecks(unittest.TestCase):
+    def test_projection_second_boundary_failure(self):
+        model=ExplorationModel()
+        raw=np.array([[-1.4996878005232004,.8000002437540719],
+                      [-1.524354477709409,1.0285013726100076],
+                      [-1.2962143812706324,.9695185977768517],
+                      [-1.080664964247638,1.0076699734820216]])
+        projected=model.project(raw,raw[0])
+        np.testing.assert_array_equal(projected[0],raw[0])
+        self.assertTrue(np.all(projected>=model.low-1e-10))
+        self.assertTrue(np.all(projected<=model.high+1e-10))
+        self.assertLessEqual(np.linalg.norm(np.diff(projected,axis=0),axis=1).max(),.2+1e-10)
+        self.assertAlmostEqual(.5*np.square(projected-raw).sum(),.0010119636136502342,places=10)
+
     def test_projection_boundary_failure_regression(self):
         # Actual profile [1,1,1,1], seed1703 input; the former2000 cap fails.
         model=ExplorationModel()

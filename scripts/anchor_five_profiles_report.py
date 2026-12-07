@@ -6,7 +6,7 @@ import subprocess
 import sys
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'examples/anchor_five_profiles_v2'
+OUT=ROOT/'examples/anchor_five_profiles_v3'
 
 
 def main():

@@ -1,7 +1,7 @@
 {
   "status": "Declared before execution; reconstruction with unresolved author parameters",
-  "revision": "v2: v1 stopped at profile0/private/seed1703 after four completed rollouts because projection reached its2000-iteration cap. Raise only the projection cap to20000 at unchanged tolerance1e-10; preserve v1 and rerun all cases, checking first four for exact equality.",
-  "projection_iteration_cap": 20000,
+  "revision": "v3: v2 stopped after50 completed cases at profile0/private/seed1726. Captured projection converges with cap200000 at unchanged1e-10 tolerance and matches SLSQP coordinates within1.01e-8. Only the default cap changes. Retain the50 validated completed rows with source hashes and an exact source comparison showing only the cap change; preserve failed v2 and its source snapshot. No outcome-based selection.",
+  "projection_iteration_cap": 200000,
   "source": "https://arxiv.org/html/2608.28409v1",
   "profiles": [[1,1,1,1],[10,10,10,10],[50,50,50,50],[10,10,1,1],[50,50,10,10]],
   "seeds": {"start_inclusive": 1701, "stop_exclusive": 1751},

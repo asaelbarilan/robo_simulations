@@ -110,7 +110,7 @@ class ExplorationModel:
             choices.append(choice)
         return plans, choices
 
-    def project(self, path, position, tolerance=1e-10, max_iterations=20000):
+    def project(self, path, position, tolerance=1e-10, max_iterations=200000):
         """Euclidean projection by Dykstra onto box, fixed start and step balls.
 
         A one-pass forward clamp is feasible but is generally not the Euclidean

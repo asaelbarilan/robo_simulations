@@ -13,7 +13,8 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 PLAN_PATH = ROOT / 'docs/anchor_five_profiles_protocol.json'
 PLAN = json.loads(PLAN_PATH.read_text())
-OUT = ROOT / 'examples/anchor_five_profiles_v2'
+OUT = ROOT / 'examples/anchor_five_profiles_v3'
+PARENT = ROOT / 'examples/anchor_five_profiles_v2'
 
 
 def digest(path):
@@ -45,6 +46,16 @@ def main():
     source = ROOT / 'src/uavsim/exploration.py'
     provenance = dict(protocol_sha256=digest(PLAN_PATH), module_sha256=digest(source),
                       runner_sha256=digest(Path(__file__)), protocol=PLAN)
+    parent_provenance = json.loads((PARENT/'provenance.json').read_text())
+    parent_source = PARENT/'exploration_source.py'
+    assert digest(parent_source) == parent_provenance['module_sha256']
+    assert source.read_text().replace('max_iterations=200000)', 'max_iterations=20000)') == parent_source.read_text()
+    ignored = {'revision', 'projection_iteration_cap'}
+    assert {k:v for k,v in PLAN.items() if k not in ignored} == {k:v for k,v in parent_provenance['protocol'].items() if k not in ignored}
+    inherited = {p.name:digest(p) for p in sorted(PARENT.glob('profile*.json'))}
+    assert len(inherited) == 50
+    provenance['inherited_completed_rows'] = dict(directory=PARENT.name, hashes=inherited,
+        reason='Only iteration cap changed; completed deterministic calls terminate before the old cap')
     if OUT.exists():
         assert args.resume, 'Existing study requires explicit --resume'
         assert json.loads((OUT / 'provenance.json').read_text()) == provenance
@@ -60,6 +71,10 @@ def main():
                 path = OUT / f'profile{pi}_{mode}_{seed}.json'
                 if path.exists():
                     row = json.loads(path.read_text())
+                elif path.name in inherited:
+                    row = json.loads((PARENT/path.name).read_text())
+                    validate(row, profile, mode, seed)
+                    save(path, row)
                 else:
                     config = ExplorationConfig(values=tuple(profile), alpha=PLAN['alpha'], beta=PLAN['beta'])
                     row = ExplorationModel(config).rollout(mode, seed, steps=PLAN['steps'],

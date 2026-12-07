@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'examples/anchor_five_profiles_v2'
+OUT=ROOT/'examples/anchor_five_profiles_v3'
 
 
 def kernel(query,samples):
@@ -44,6 +44,13 @@ def main():
     parser.add_argument('--verify-ready',action='store_true')
     args=parser.parse_args()
     provenance=json.loads((OUT/'provenance.json').read_text())
+    inheritance=provenance['inherited_completed_rows']
+    assert inheritance['directory']=='anchor_five_profiles_v2'
+    assert len(inheritance['hashes'])==50
+    for name,expected_hash in inheritance['hashes'].items():
+        original=ROOT/'examples'/inheritance['directory']/name
+        assert hashlib.sha256(original.read_bytes()).hexdigest()==expected_hash
+        assert json.loads((OUT/name).read_text())==json.loads(original.read_text())
     plan=provenance['protocol']
     files=list(OUT.glob('profile*.json'))
     expected={(i,seed,mode) for i in range(5)
