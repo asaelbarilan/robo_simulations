@@ -16,8 +16,9 @@ v2 completed rows are inherited with hashes and exact source equivalence
 outside the previously unreached failure branch. A versioned protocol records
 the numerical adaptation; it is not an author implementation or evidence of
 the scientific effect. The full seed1726/private rollout has now completed,
-and independent path-derived metrics verified all51 rows available at that
-check. The run has subsequently reached55/500 rows. Full-study robustness and
+and independent path-derived metrics verified all97 rows available at the latest
+check, with provenance SHA256316d1a537bf6aef5e016ce1fc82ece156dc4dbd0f796c39dc809e03317b3b086.
+Full-study robustness and
 aggregate effects remain unverified. Earlier v2/v3 descriptions below are historical.
 
 Scope clarification: the paper-derived learning environments run so far are
@@ -28,7 +29,7 @@ is not counted among the trained environments. No multi-task policy has been
 demonstrated. Paper reproduction takes priority over adding invented tasks.
 
 The predeclared CleanUp300M batch is now live on the local GPU, with seeds30/31/32
-scheduled sequentially. The first seed has passed6.72M environment steps;
+scheduled sequentially. The first seed has passed32.8M environment steps;
 none of these300M runs has completed. See
 `socialjax_cleanup_300m_protocol.json` for the source commit and deviations.
 The nominal horizon matches paper Table8, but8 environments/16 minibatches and
