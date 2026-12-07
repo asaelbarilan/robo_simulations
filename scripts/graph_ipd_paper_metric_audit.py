@@ -13,10 +13,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def audit(path):
+def audit(path, repetition=0):
     raw = path.read_bytes()
     rows = list(csv.DictReader(io.StringIO(gzip.decompress(raw).decode())))
-    rows = [r for r in rows if int(r['iteration']) == 0]
+    rows = [r for r in rows if int(r['iteration']) == repetition]
     keys = [(int(r['step']), int(r['idx_agent'])) for r in rows]
     assert len(keys) == len(set(keys)) == 2000 * 32
     assert set(keys) == {(s, i) for s in range(99, 200000, 100) for i in range(32)}
@@ -38,7 +38,7 @@ def audit(path):
     individual = (final[2] + final[3]) / sum(final)
     assert fraction <= individual <= (1 + fraction) / 2
     return dict(source=str(path.relative_to(ROOT)), source_sha256=hashlib.sha256(raw).hexdigest(),
-                repetition=0, completed_rounds=200000, window_rounds=100,
+                repetition=repetition, completed_rounds=200000, window_rounds=100,
                 participant_counts=dict(zip(['DD','DC','CD','CC'], final)),
                 encounters=3200, mutual_cooperation=fraction,
                 cooperative_action_fraction=individual,
