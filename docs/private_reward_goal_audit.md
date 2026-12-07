@@ -4,6 +4,39 @@ Living research status, 2026-12-06. The goal remains active. No thesis or novelt
 
 ## Current status, 7 December 2026
 
+Scope clarification: the paper-derived learning environments run so far are
+CleanUp, Commons Harvest and Graph-IPD, trained separately. The native robotic
+facility is an additional task family. Seeds, history lengths and reward/control
+conditions are not additional tasks. The anchor exploration task has no RL and
+is not counted among the trained environments. No multi-task policy has been
+demonstrated. Paper reproduction takes priority over adding invented tasks.
+
+The predeclared CleanUp300M batch is now live on the local GPU, with seeds30/31/32
+scheduled sequentially. The first seed has passed6.72M environment steps;
+none of these300M runs has completed. See
+`socialjax_cleanup_300m_protocol.json` for the source commit and deviations.
+The nominal horizon matches paper Table8, but8 environments/16 minibatches and
+independent parameters differ from its256 environments/500 minibatches and
+shared policy. This is a paper-horizon private-reward experiment, not an exact
+replication of the main paper figure. It also changes the linear learning-rate
+schedule relative to8M. No outcome or convergence conclusion follows from
+training progress, and no best-seed selection is allowed.
+
+The saved seed30 executed configuration was checked directly: `REWARD=individual`,
+`PARAMETER_SHARING=false`, and effective `shared_rewards`, `svo`, `interest`,
+`inequity_aversion`, `cf` flags are all false. Source tracing in pinned
+`algorithms/IPPO/ippo_cnn_cleanup.py` lines147-178 shows the independent
+transition receives `reward[:,i]`; the grouped-reward transformation at
+lines151-153 is commented out. Thus the retained `SHAPING_BEGIN` and
+`REW_SHAPING_HORIZON` configuration fields do not activate social shaping in
+this path. The environment's default branch at
+`socialjax/environments/cleanup/clean_up.py` lines1454-1456 gives the agent's
+apple-collection indicator multiplied by `num_agents` (7); terminal reset
+steps zero this reward at lines1501-1505. Cleaning has no direct bonus in
+this branch. The factor7 is a reward scale, not a sum of teammates' rewards;
+it must be retained when comparing absolute returns to the source. These
+checks establish the implemented reward path, not learned altruistic motives.
+
 Figure 2's five value profiles have now been visually recovered from PDF page10:
 `[1,1,1,1]`, `[10,10,10,10]`, `[50,50,50,50]`, `[10,10,1,1]`, and
 `[50,50,10,10]`. The existing anchor reconstruction uses `[40,40,15,15]`
@@ -23,6 +56,11 @@ Five exploration tests, including the captured boundary-case regression, pass.
 Version2 reruns every case with the larger cap and checks exact equality against
 all four completed v1 rollouts. This numerical repair changes neither utilities
 nor profiles; full-run robustness and aggregate results remain unverified.
+Independent reconstruction from saved paths has now verified all37 completed
+v2 cases available at the check: uncertainty, raw and value-weighted exposure,
+minimum separation, movement limits, bounds and case identities. No partial
+effect comparison was computed; this verifies data integrity, not reproduction
+of the paper's conclusions.
 
 History1/history10 rep0 checkpoints at20k passed integrity checks across all64
 actors and224 input layers per condition. Input dimensions are2 and20 as required;
