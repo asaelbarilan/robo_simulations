@@ -15,8 +15,14 @@ The five-profile reconstruction is now running under the predeclared
 `anchor_five_profiles_protocol.json`: 50 paired seeds per profile, 500 rollouts
 total, with the unresolved reconstruction settings explicitly retained. It is
 an anchor reference comparison with prescribed social utility, not private-reward
-learning. The first paired rollout passed path-feasibility and reward-accounting
-checks; aggregate results are pending.
+learning. Version1 stopped after four completed rollouts: profile0/private/seed1703
+hit the2000-iteration Dykstra projection cap. Its failure and completed outputs
+are retained. A captured-input diagnosis converged at unchanged1e-10 tolerance
+with a20000 cap and matched independent SLSQP within8.8e-9 in coordinates.
+Five exploration tests, including the captured boundary-case regression, pass.
+Version2 reruns every case with the larger cap and checks exact equality against
+all four completed v1 rollouts. This numerical repair changes neither utilities
+nor profiles; full-run robustness and aggregate results remain unverified.
 
 History1/history10 rep0 checkpoints at20k passed integrity checks across all64
 actors and224 input layers per condition. Input dimensions are2 and20 as required;

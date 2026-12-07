@@ -13,7 +13,7 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 PLAN_PATH = ROOT / 'docs/anchor_five_profiles_protocol.json'
 PLAN = json.loads(PLAN_PATH.read_text())
-OUT = ROOT / 'examples/anchor_five_profiles_v1'
+OUT = ROOT / 'examples/anchor_five_profiles_v2'
 
 
 def digest(path):
@@ -73,6 +73,9 @@ def main():
                     validate(row, profile, mode, seed)
                     save(path, row)
                 validate(row, profile, mode, seed)
+                prior = ROOT / 'examples/anchor_five_profiles_v1' / path.name
+                if prior.exists():
+                    assert row == json.loads(prior.read_text()), 'Projection cap change must preserve completed v1 cases'
                 rows.append(row)
                 progress = dict(status='running', completed=len(rows), total=PLAN['total_rollouts'],
                     profile=pi, seed=seed, mode=mode, current_process_elapsed_seconds=time.monotonic()-start)
