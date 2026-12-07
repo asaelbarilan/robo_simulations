@@ -666,3 +666,18 @@ unchanged. Compare current own-history control, observable partner history and
 matched hidden-identity/history controls with memory/parameter-capacity caveats.
 Current historical return improvements cannot substitute for that experiment.
 No new robotic experiment launched or safety/AGI conclusion inferred in this audit.
+
+### Executed counterfactual observation-boundary probe
+
+`scripts/native_information_boundary_probe.py` now demonstrates the dependency
+with two six-agent world states. For observer0, only station5's obstruction
+changes (0 to5), at distance10.4403m. Own state and a proposed5m-range gauge
+observation remain identical, as does the existing own-history context.
+The current service action's Q lookup key changes from(1,0,2,0,2) to(1,2,2,0,2).
+Only the input for servicing station5 changes. This is input dependence, not
+evidence that an actual trained policy chooses a different action. Five meters
+is an explicit candidate boundary, not an existing sensor or calibrated camera.
+No training, physical occlusion, perception or messaging was added. A local
+observation adapter remains necessary before a local-information claim.
+Source hashes and the executed probe are in
+`examples/native_information_boundary_probe_v1/result.json`.

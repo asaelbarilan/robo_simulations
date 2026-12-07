@@ -1,0 +1,44 @@
+{
+  "kind": "Deterministic counterfactual input-dependence audit; no training",
+  "agents": 6,
+  "observer": 0,
+  "changed_station": 5,
+  "candidate_sensor_radius_m": 5.0,
+  "changed_station_distance_m": 10.44030650891055,
+  "local_observation_equal": true,
+  "own_memory_context_equal": true,
+  "policy_service_input_before": [
+    1,
+    0,
+    2,
+    0,
+    2
+  ],
+  "policy_service_input_after": [
+    1,
+    2,
+    2,
+    0,
+    2
+  ],
+  "changed_loads": [
+    0.0,
+    5.0
+  ],
+  "action_ids_with_changed_inputs": [
+    7
+  ],
+  "sources_sha256": {
+    "directed_facility.py": "2b07f963a90a477193ba0fd9dfcd757c8c452d0b378b20d38e17851eea2ff839",
+    "directed_history.py": "02140b18d2ba7dfe5e4c56e2b7b6456aa93700b20fa2c3d249484accd976a4c7",
+    "persistent_facility.py": "0ed8180ad7095ab31e6b83f015db26640129082488b296baccd10c575788ba18"
+  },
+  "conclusion": "Current service policy inputs depend on a gauge outside the proposed local range.",
+  "limitations": [
+    "Five-meter sensing is a proposed boundary, not an existing sensor or calibrated camera.",
+    "No occlusion, identity detection, visual perception or noisy measurements tested.",
+    "This detects input dependence, not an action difference in a trained policy.",
+    "A local sensing adapter and information-matched training remain unimplemented.",
+    "No communication messages does not imply local-only information."
+  ]
+}
