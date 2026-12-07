@@ -1,6 +1,6 @@
 """Local sensor boundary for the open directed-service facility.
 
-Not yet connected to training. Assumptions: omnidirectional ideal ranging,
+Used by the experimental local_facility learner. Assumptions: omnidirectional ideal ranging,
 readable station gauges, visually identifiable peers and service activity.
 Known station coordinates and team identities are static priors. No cameras,
 walls/occlusion, noisy detection or communication are modeled here.
