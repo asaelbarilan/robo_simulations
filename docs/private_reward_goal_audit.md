@@ -742,3 +742,55 @@ ideal sensing, no occlusion and omission of the final dwell frame after phase
 transition limit interpretation. All source hashes and all radii are preserved in
 `examples/native_replay_visibility_v1/result.json`. The rendered report passes
 390px light/dark and1280px layout checks and visual inspection.
+
+### 7 December continuation: local policy integration and frozen evaluation
+
+The earlier "not yet used by learners" observation-interface status is now
+superseded for a new experimental adapter, not for historical experiments.
+Commits0464efd/a52b06c add `src/uavsim/local_facility.py`: independent tabular
+learners consume immutable percepts and scalar personal rewards. Unknown remote
+gauges remain unknown. Static station identities and map coordinates, own route
+instrumentation, ideal range sensing and optional expiring last-seen gauges are
+explicit inputs. No group reward, social coefficient, help bonus, partner reward
+or scripted reciprocator enters training. Peer activity is not yet encoded.
+
+Six learner tests and six sensor tests passed, including a200-step native
+six-agent execution check. A100-step frozen evaluation test confirms source Q,
+memory and RNG remain untouched, deliberately corrupted old training history
+does not affect evaluation, and replay reward sums equal measured returns.
+Evaluation copies Q values into fresh-memory agents and records the same native
+trajectory that is measured. These are technical checks, not evidence of useful
+helping, convergence or generalization. No long local training was launched.
+
+The new table encodes recipient identity, unlike the old recipient-feature
+table, so direct old/new comparisons would confound architecture and information.
+Matched controls using this same architecture are still required. Last-seen
+gauge storage is engineered memory, not learned recurrence or a partner model.
+This remains ground logistics with native velocity dynamics, not simulated UAV
+flight, sensor occlusion, hazard exposure or agent loss. Full status and limits:
+`docs/local_facility_learning_status.md`.
+
+### Complete-population evaluation prepared, not yet executed
+
+Commits65798c8/e045686/5d38cea prepare fixed final-checkpoint evaluation,
+raw-data analysis and a readable report for all six Graph-IPD conditions, three
+training populations each:30cases/240worlds. All declared training batches must
+finish before evaluation. Each learned-selector population is evaluated with
+its learned selection and with evaluation-time random selection; random-trained
+controls use random selection only. No checkpoint or population is selected by
+cooperation or group return. The independent unit is the training population.
+
+The report preserves all three population values and individual private-return
+changes rather than hiding losses behind a population mean. It distinguishes
+selection effects from single-action causal sacrifice, and notes the algebraic
+dependence between aggregate payoff and cooperative actions. Compilation and
+refusal to render incomplete data passed. Actual full-data rendering and visual
+QA remain pending; no new outcomes are implied by prepared report code.
+
+Latest verified-wait boundary: all ten long-running job handles were live.
+Anchor reconstruction reached250/500cases; independent path-derived validation
+had passed249cases. Repeated-future batches reached461/512 and459/512; independent
+prefix/hash/private-payoff validation passed455+453=908completed branches.
+The CleanUp300M run and all six Graph-IPD training batches were still running.
+These counts are a dated operational snapshot, not statistical results or a
+completion claim. The active goal remains incomplete.
