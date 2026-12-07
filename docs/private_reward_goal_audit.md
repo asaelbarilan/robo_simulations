@@ -681,3 +681,24 @@ No training, physical occlusion, perception or messaging was added. A local
 observation adapter remains necessary before a local-information claim.
 Source hashes and the executed probe are in
 `examples/native_information_boundary_probe_v1/result.json`.
+
+### Isolated local observation interface, not yet used by learners
+
+Added `src/uavsim/facility_observation.py` without changing existing world,
+trainer or evaluator sources. It returns immutable own-state, static-map,
+range-limited gauge and peer-detection fields. Missing gauges/peers are None.
+Visible service attribution uses proximity to visible static stations, never
+the actor's private recipient command. This reports observable service activity,
+not verified material transfer. Static map/team roster, ideal visual identity,
+omnidirectional range and readable gauges are explicit assumptions; occlusion,
+camera perception and noisy identification remain absent.
+
+The separate last-observation memory records timestamps, preserves them during
+non-observation, and expires stale entries at query time. It is a fixed memory
+mechanism, not learned memory or an opponent model. Tests cover hidden-state
+invariance, visible zero versus unknown, recipient-command non-leakage, stale
+memory, observer/time separation and invalid range. Six tests pass with
+`PYTHONPATH=src python -m unittest discover -s tests -p test_facility_observation.py`.
+An initial invocation without PYTHONPATH failed to import the package; the
+configured test run passed. No training result changes and no local-only learned
+policy claim follow: policy integration and information-matched trials remain.
