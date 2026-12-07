@@ -1,0 +1,26 @@
+{
+  "status": "Declared before long training",
+  "paper": "https://arxiv.org/html/2503.14576v3#A4",
+  "source_commit": "ac976f2911a2831760b53ac89a5c4229b1c6e12d",
+  "task": "cleanup",
+  "training_seeds": [30,31,32],
+  "total_steps_per_seed": 300000000,
+  "evaluation_seeds": [27001,27002,27003,27004,27005,27006,27007,27008],
+  "reward": "Own material reward only; social flags disabled; seven independent parameter sets",
+  "implementation": "Pinned official IPPO through existing socialjax_official_smoke.py adapter; original source action RNG retained",
+  "comparison": "Existing8M runs for the same seeds and development evaluation worlds; final checkpoints only, all seeds included",
+  "primary_measure": "Every agent's frozen evaluation cumulative material reward; report each training seed and all evaluation worlds",
+  "secondary": "Task returns and cleaning activity, without treating cleaning count as altruistic preference",
+  "known_differences": [
+    "Paper Table8:256 parallel environments,500 minibatches,shared parameters; ours8 environments,16 minibatches,independent parameters",
+    "Paper appendix compares parameter sharing and nonsharing; ours is not main Figure2 shared-policy replication",
+    "300M matches the nominal paper horizon; pinned repository default is100M",
+    "Batch-size adaptation changes policy update frequency; this is not full protocol reproduction",
+    "Linear learning-rate horizon differs from8M; comparison changes duration and schedule together",
+    "Known original RNG coupling and environment overlap behavior retained and documented in existing audits",
+    "No optimizer resume; use fresh training, not8M checkpoint continuation",
+    "Development evaluation worlds reused; no held-out generalization or intrinsic altruism claim"
+  ],
+  "resources": "Single local GPU; sequential seeds, no parallel GPU experiments. Rough45 GPU hours extrapolated from prior8M runs; estimate not a completion guarantee.",
+  "selection": "No early stopping based on reward, best-seed selection, social objective or prescribed reciprocal partner"
+}
