@@ -4,6 +4,19 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 
 class ExplorationChecks(unittest.TestCase):
+    def test_certified_projection_third_failure(self):
+        from uavsim.projection import project_with_certificate
+        raw=np.array([[-1.4996878005232004,.8000002437540719],
+                      [-1.5249142236636284,1.027687365642604],
+                      [-1.2963772343379447,.9767645567897449],
+                      [-1.0792683638817615,1.0068653053596064]])
+        result,certificate=project_with_certificate(raw,raw[0])
+        self.assertLessEqual(abs(certificate['gap']),1e-10)
+        self.assertAlmostEqual(.5*np.square(result-raw).sum(),.000989675973554653,places=10)
+        np.testing.assert_array_equal(result[0],raw[0])
+        # Exercise the actual exhausted-Dykstra fallback, not only the helper.
+        np.testing.assert_array_equal(ExplorationModel().project(raw,raw[0],max_iterations=0),result)
+
     def test_projection_second_boundary_failure(self):
         model=ExplorationModel()
         raw=np.array([[-1.4996878005232004,.8000002437540719],

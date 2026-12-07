@@ -1,7 +1,7 @@
 {
   "status": "Declared before execution; reconstruction with unresolved author parameters",
-  "revision": "v3: v2 stopped after50 completed cases at profile0/private/seed1726. Captured projection converges with cap200000 at unchanged1e-10 tolerance and matches SLSQP coordinates within1.01e-8. Only the default cap changes. Retain the50 validated completed rows with source hashes and an exact source comparison showing only the cap change; preserve failed v2 and its source snapshot. No outcome-based selection.",
-  "projection_iteration_cap": 200000,
+  "revision": "v4: v3 also failed on a later projection in seed1726/private. Restore v2 Dykstra cap20000 and replace only its failure branch with analytic-Jacobian SLSQP on the same Euclidean projection problem, fixed start eliminated. Require physical feasibility1e-10 and a nonnegative-multiplier quadratic Lagrangian dual-gap certificate within1e-10 times max(1,objective). Three captured failures and100 random diagnostic inputs pass. Retain all50 v2 completed rows with hashes and exact source equivalence outside the previously unreached failure branch. Preserve v2/v3 failures. No outcome-based selection.",
+  "projection_iteration_cap": 20000,
   "source": "https://arxiv.org/html/2608.28409v1",
   "profiles": [[1,1,1,1],[10,10,10,10],[50,50,50,50],[10,10,1,1],[50,50,10,10]],
   "seeds": {"start_inclusive": 1701, "stop_exclusive": 1751},

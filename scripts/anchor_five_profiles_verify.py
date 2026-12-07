@@ -6,7 +6,7 @@ import json
 import numpy as np
 
 ROOT=Path(__file__).resolve().parents[1]
-OUT=ROOT/'examples/anchor_five_profiles_v3'
+OUT=ROOT/'examples/anchor_five_profiles_v4'
 
 
 def kernel(query,samples):

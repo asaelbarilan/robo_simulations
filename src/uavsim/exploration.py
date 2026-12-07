@@ -110,7 +110,7 @@ class ExplorationModel:
             choices.append(choice)
         return plans, choices
 
-    def project(self, path, position, tolerance=1e-10, max_iterations=200000):
+    def project(self, path, position, tolerance=1e-10, max_iterations=20000):
         """Euclidean projection by Dykstra onto box, fixed start and step balls.
 
         A one-pass forward clamp is feasible but is generally not the Euclidean
@@ -142,7 +142,9 @@ class ExplorationModel:
             if feasible and np.max(np.abs(x-old))<tolerance:
                 x[0]=position
                 return x
-        raise RuntimeError('Trajectory projection did not converge')
+        from .projection import project_with_certificate
+        projected, _ = project_with_certificate(path, position, self.config.step, self.low, self.high)
+        return projected
 
     def warm_plan(self, previous, positions, rng, noise_std=0.):
         """Shift a prior plan, repeat its tail, perturb and project.

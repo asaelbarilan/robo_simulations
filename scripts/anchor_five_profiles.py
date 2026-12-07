@@ -13,7 +13,7 @@ from uavsim.exploration import ExplorationConfig, ExplorationModel
 
 PLAN_PATH = ROOT / 'docs/anchor_five_profiles_protocol.json'
 PLAN = json.loads(PLAN_PATH.read_text())
-OUT = ROOT / 'examples/anchor_five_profiles_v3'
+OUT = ROOT / 'examples/anchor_five_profiles_v4'
 PARENT = ROOT / 'examples/anchor_five_profiles_v2'
 
 
@@ -49,13 +49,16 @@ def main():
     parent_provenance = json.loads((PARENT/'provenance.json').read_text())
     parent_source = PARENT/'exploration_source.py'
     assert digest(parent_source) == parent_provenance['module_sha256']
-    assert source.read_text().replace('max_iterations=200000)', 'max_iterations=20000)') == parent_source.read_text()
+    fallback = "from .projection import project_with_certificate\n        projected, _ = project_with_certificate(path, position, self.config.step, self.low, self.high)\n        return projected"
+    assert source.read_text().replace(fallback, "raise RuntimeError('Trajectory projection did not converge')") == parent_source.read_text()
     ignored = {'revision', 'projection_iteration_cap'}
     assert {k:v for k,v in PLAN.items() if k not in ignored} == {k:v for k,v in parent_provenance['protocol'].items() if k not in ignored}
     inherited = {p.name:digest(p) for p in sorted(PARENT.glob('profile*.json'))}
     assert len(inherited) == 50
     provenance['inherited_completed_rows'] = dict(directory=PARENT.name, hashes=inherited,
-        reason='Only iteration cap changed; completed deterministic calls terminate before the old cap')
+        reason='Only failure branch changed; completed deterministic calls never reach the fallback')
+    import scipy
+    provenance['fallback'] = dict(source_sha256=digest(ROOT/'src/uavsim/projection.py'), scipy_version=scipy.__version__)
     if OUT.exists():
         assert args.resume, 'Existing study requires explicit --resume'
         assert json.loads((OUT / 'provenance.json').read_text()) == provenance
@@ -97,6 +100,7 @@ def main():
                 save(OUT / 'progress.json', progress)
                 print(json.dumps(progress), flush=True)
     assert digest(source) == provenance['module_sha256']
+    assert digest(ROOT/'src/uavsim/projection.py') == provenance['fallback']['source_sha256']
     summaries = []
     for profile in PLAN['profiles']:
         paired = {mode: sorted([r for r in rows if r['values']==profile and r['mode']==mode],
