@@ -11,6 +11,19 @@ from Figure1; it matches none of the Figure2 configurations. See
 [the configuration audit](anchor_figure2_configuration_audit.json). This closes
 a specification gap, not the missing parameter or full reproduction gaps.
 
+The five-profile reconstruction is now running under the predeclared
+`anchor_five_profiles_protocol.json`: 50 paired seeds per profile, 500 rollouts
+total, with the unresolved reconstruction settings explicitly retained. It is
+an anchor reference comparison with prescribed social utility, not private-reward
+learning. The first paired rollout passed path-feasibility and reward-accounting
+checks; aggregate results are pending.
+
+History1/history10 rep0 checkpoints at20k passed integrity checks across all64
+actors and224 input layers per condition. Input dimensions are2 and20 as required;
+all tensors are finite, and the effective configs have no initial cooperation
+bias option enabled. See `graph_ipd_history20k_integrity.json`. This is model
+integrity evidence, not a performance comparison or convergence result.
+
 Completed frozen200k training-regime comparisons and frozen20k cross-population
 compatibility are documented below. Cross-population effects depend on composition;
 all player signs persist when measured per encounter. Continued adaptation in
