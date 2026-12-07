@@ -1,0 +1,19 @@
+{
+  "training_seeds": [
+    2101,
+    2102,
+    2103
+  ],
+  "evaluation_seeds": [
+    4101,
+    4102,
+    4103
+  ],
+  "steps": 20000,
+  "agents": 3,
+  "radius": 5,
+  "memory_seconds": 120,
+  "reward": "own delivery +4; own service start -0.4; no other terms",
+  "video": "first training seed, first evaluation seed, final checkpoint",
+  "caveat": "ground robots; abstract service, no contacts, aerial dynamics or threats"
+}

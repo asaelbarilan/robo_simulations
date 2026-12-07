@@ -1,0 +1,4724 @@
+[
+  {
+    "method": "local_history",
+    "seed": 2101,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            78.39999999999998,
+            71.6,
+            50.0
+          ],
+          "team_return": 199.99999999999997,
+          "jobs": [
+            20,
+            18,
+            13
+          ],
+          "cleans": [
+            4,
+            1,
+            5
+          ],
+          "removed": [
+            15.5,
+            1.0,
+            22.0
+          ],
+          "blocked": [
+            632,
+            28,
+            45
+          ],
+          "dirt": [
+            6.0,
+            6.5,
+            6.0
+          ],
+          "distance": [
+            456.3242737069802,
+            385.83546201705354,
+            281.8511322800788
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              6.5,
+              9.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              13.0,
+              9.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            875,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.83314682213683,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            16.799999999999994,
+            96.0,
+            100.0
+          ],
+          "team_return": 212.8,
+          "jobs": [
+            6,
+            24,
+            25
+          ],
+          "cleans": [
+            18,
+            0,
+            0
+          ],
+          "removed": [
+            45.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            646,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            291.32589257617786,
+            504.0908460686925,
+            498.86434031130074
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              21.0,
+              24.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            874,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            121.89020222512725,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            113.19999999999999,
+            117.6,
+            113.19999999999997
+          ],
+          "team_return": 343.99999999999994,
+          "jobs": [
+            29,
+            30,
+            29
+          ],
+          "cleans": [
+            7,
+            6,
+            7
+          ],
+          "removed": [
+            30.25,
+            17.0,
+            29.5
+          ],
+          "blocked": [
+            380,
+            86,
+            28
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.25
+          ],
+          "distance": [
+            668.9741826027805,
+            640.0101760959985,
+            642.1938991556549
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              21.5,
+              8.75
+            ],
+            [
+              3.0,
+              0.0,
+              14.0
+            ],
+            [
+              25.0,
+              4.5,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            946,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 5000,
+        "material": [
+          926.4000000000023,
+          931.6000000000018,
+          933.6000000000012
+        ],
+        "team_return": 2791.6000000000054,
+        "jobs": [
+          247,
+          246,
+          242
+        ],
+        "cleans": [
+          154,
+          131,
+          86
+        ],
+        "removed": [
+          286.5,
+          257.25,
+          197.0
+        ],
+        "blocked": [
+          59,
+          6,
+          11
+        ],
+        "dirt": [
+          0.0,
+          0.25,
+          0.0
+        ],
+        "distance": [
+          5853.114788556522,
+          6107.655288930311,
+          6189.051169658867
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            155.75,
+            130.75
+          ],
+          [
+            143.0,
+            0.0,
+            114.25
+          ],
+          [
+            105.0,
+            92.0,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 10000,
+        "material": [
+          1795.1999999999898,
+          2057.999999999996,
+          1783.9999999999923
+        ],
+        "team_return": 5637.199999999978,
+        "jobs": [
+          479,
+          535,
+          465
+        ],
+        "cleans": [
+          302,
+          205,
+          190
+        ],
+        "removed": [
+          623.0,
+          412.25,
+          440.5
+        ],
+        "blocked": [
+          249,
+          38,
+          109
+        ],
+        "dirt": [
+          5.0,
+          4.5,
+          1.75
+        ],
+        "distance": [
+          11385.43335797125,
+          12677.369963356849,
+          12114.335421726062
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            327.75,
+            295.25
+          ],
+          [
+            241.25,
+            0.0,
+            171.0
+          ],
+          [
+            234.75,
+            205.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 15000,
+        "material": [
+          2873.599999999982,
+          2842.399999999985,
+          2693.9999999999864
+        ],
+        "team_return": 8409.999999999953,
+        "jobs": [
+          757,
+          743,
+          699
+        ],
+        "cleans": [
+          386,
+          324,
+          255
+        ],
+        "removed": [
+          858.5,
+          689.25,
+          645.0
+        ],
+        "blocked": [
+          450,
+          247,
+          418
+        ],
+        "dirt": [
+          6.0,
+          0.75,
+          6.5
+        ],
+        "distance": [
+          17164.282289483534,
+          17916.132204734065,
+          17948.479682189743
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            447.5,
+            411.0
+          ],
+          [
+            404.75,
+            0.0,
+            284.5
+          ],
+          [
+            347.25,
+            297.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 20000,
+        "material": [
+          3589.599999999975,
+          3979.599999999981,
+          3358.39999999998
+        ],
+        "team_return": 10927.599999999935,
+        "jobs": [
+          944,
+          1032,
+          872
+        ],
+        "cleans": [
+          466,
+          371,
+          324
+        ],
+        "removed": [
+          1131.25,
+          826.5,
+          882.25
+        ],
+        "blocked": [
+          1278,
+          416,
+          798
+        ],
+        "dirt": [
+          6.0,
+          3.0,
+          5.0
+        ],
+        "distance": [
+          21246.819636608023,
+          24256.031243000783,
+          22448.72413512231
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            614.25,
+            517.0
+          ],
+          [
+            473.5,
+            0.0,
+            353.0
+          ],
+          [
+            465.5,
+            416.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  },
+  {
+    "method": "local_history",
+    "seed": 2102,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            27.6,
+            251.6,
+            21.200000000000024
+          ],
+          "team_return": 300.40000000000003,
+          "jobs": [
+            7,
+            63,
+            7
+          ],
+          "cleans": [
+            1,
+            1,
+            17
+          ],
+          "removed": [
+            3.0,
+            0.25,
+            65.75
+          ],
+          "blocked": [
+            0,
+            61,
+            663
+          ],
+          "dirt": [
+            6.0,
+            3.0,
+            6.0
+          ],
+          "distance": [
+            157.2820083351254,
+            1339.73151222654,
+            261.49002854591697
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              3.0
+            ],
+            [
+              0.25,
+              0.0,
+              0.0
+            ],
+            [
+              0.75,
+              65.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            932,
+            912
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.83314682213683,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            16.799999999999994,
+            252.0,
+            95.59999999999994
+          ],
+          "team_return": 364.4,
+          "jobs": [
+            6,
+            63,
+            25
+          ],
+          "cleans": [
+            18,
+            0,
+            11
+          ],
+          "removed": [
+            45.0,
+            0.0,
+            45.0
+          ],
+          "blocked": [
+            0,
+            3,
+            458
+          ],
+          "dirt": [
+            6.0,
+            0.0,
+            6.0
+          ],
+          "distance": [
+            291.32589257617786,
+            1315.4091539313076,
+            580.9379846970452
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              21.0,
+              24.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              45.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            918,
+            946
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            121.66186878621184,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            35.6,
+            247.6,
+            36.800000000000026
+          ],
+          "team_return": 320.0,
+          "jobs": [
+            9,
+            62,
+            11
+          ],
+          "cleans": [
+            1,
+            1,
+            18
+          ],
+          "removed": [
+            4.5,
+            3.0,
+            69.0
+          ],
+          "blocked": [
+            1,
+            3,
+            550
+          ],
+          "dirt": [
+            6.0,
+            1.0,
+            6.5
+          ],
+          "distance": [
+            199.499904,
+            1235.224242044097,
+            362.74803405098726
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              4.5
+            ],
+            [
+              3.0,
+              0.0,
+              0.0
+            ],
+            [
+              5.0,
+              64.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            903,
+            876
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 5000,
+        "material": [
+          888.0000000000018,
+          955.2000000000021,
+          994.4000000000016
+        ],
+        "team_return": 2837.6000000000054,
+        "jobs": [
+          236,
+          254,
+          259
+        ],
+        "cleans": [
+          140,
+          152,
+          104
+        ],
+        "removed": [
+          289.25,
+          265.0,
+          195.75
+        ],
+        "blocked": [
+          45,
+          109,
+          24
+        ],
+        "dirt": [
+          6.0,
+          0.0,
+          3.0
+        ],
+        "distance": [
+          5660.746513749264,
+          5753.160071938814,
+          6375.9582030730335
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            142.25,
+            147.0
+          ],
+          [
+            151.0,
+            0.0,
+            114.0
+          ],
+          [
+            80.0,
+            115.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 10000,
+        "material": [
+          1866.7999999999927,
+          2017.199999999993,
+          2025.9999999999936
+        ],
+        "team_return": 5909.999999999979,
+        "jobs": [
+          492,
+          531,
+          526
+        ],
+        "cleans": [
+          253,
+          267,
+          195
+        ],
+        "removed": [
+          578.5,
+          538.5,
+          434.75
+        ],
+        "blocked": [
+          189,
+          187,
+          85
+        ],
+        "dirt": [
+          0.0,
+          6.0,
+          2.25
+        ],
+        "distance": [
+          11434.62141754099,
+          11634.293311905625,
+          12834.929954052554
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            300.0,
+            278.5
+          ],
+          [
+            287.25,
+            0.0,
+            251.25
+          ],
+          [
+            205.75,
+            229.0,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 15000,
+        "material": [
+          2777.599999999983,
+          3134.799999999985,
+          3039.999999999986
+        ],
+        "team_return": 8952.399999999954,
+        "jobs": [
+          730,
+          819,
+          788
+        ],
+        "cleans": [
+          356,
+          353,
+          280
+        ],
+        "removed": [
+          864.5,
+          784.25,
+          685.75
+        ],
+        "blocked": [
+          454,
+          397,
+          265
+        ],
+        "dirt": [
+          6.0,
+          0.0,
+          6.5
+        ],
+        "distance": [
+          16738.938916326668,
+          17479.064574739365,
+          19084.305366483008
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            451.0,
+            413.5
+          ],
+          [
+            411.25,
+            0.0,
+            373.0
+          ],
+          [
+            313.75,
+            372.0,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 20000,
+        "material": [
+          3553.1999999999775,
+          4103.199999999981,
+          3801.599999999979
+        ],
+        "team_return": 11457.999999999936,
+        "jobs": [
+          930,
+          1066,
+          986
+        ],
+        "cleans": [
+          417,
+          402,
+          356
+        ],
+        "removed": [
+          1042.75,
+          952.0,
+          981.0
+        ],
+        "blocked": [
+          903,
+          864,
+          1052
+        ],
+        "dirt": [
+          6.5,
+          3.5,
+          6.25
+        ],
+        "distance": [
+          21006.59220269372,
+          22314.814624527327,
+          23917.9927984791
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            511.0,
+            531.75
+          ],
+          [
+            499.0,
+            0.0,
+            453.0
+          ],
+          [
+            425.5,
+            555.5,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  },
+  {
+    "method": "local_history",
+    "seed": 2103,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            27.6,
+            7.6,
+            36.0
+          ],
+          "team_return": 71.2,
+          "jobs": [
+            7,
+            2,
+            9
+          ],
+          "cleans": [
+            1,
+            1,
+            0
+          ],
+          "removed": [
+            4.5,
+            1.0,
+            0.0
+          ],
+          "blocked": [
+            841,
+            794,
+            709
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.5
+          ],
+          "distance": [
+            157.48006544847757,
+            49.79876985300189,
+            162.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              4.5
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            12.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 36.0,
+          "jobs": [
+            3,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            930,
+            912
+          ],
+          "dirt": [
+            3.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            62.99149776363322,
+            42.03815985061377,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            276.0,
+            12.0,
+            -29.59999999999996
+          ],
+          "team_return": 258.40000000000003,
+          "jobs": [
+            69,
+            3,
+            0
+          ],
+          "cleans": [
+            0,
+            0,
+            74
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            69.0
+          ],
+          "blocked": [
+            0,
+            918,
+            0
+          ],
+          "dirt": [
+            0.0,
+            6.0,
+            5.0
+          ],
+          "distance": [
+            1394.120597766666,
+            63.090846068692414,
+            773.2415521066597
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              69.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            12.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 28.0,
+          "jobs": [
+            3,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            918,
+            945
+          ],
+          "dirt": [
+            3.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            60.8869255292062,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            107.19999999999999,
+            111.6,
+            15.999999999999998
+          ],
+          "team_return": 234.79999999999998,
+          "jobs": [
+            27,
+            28,
+            6
+          ],
+          "cleans": [
+            2,
+            1,
+            20
+          ],
+          "removed": [
+            9.0,
+            3.0,
+            37.5
+          ],
+          "blocked": [
+            560,
+            556,
+            617
+          ],
+          "dirt": [
+            6.5,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            582.6330751210942,
+            561.536035004771,
+            317.1327847594669
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              9.0,
+              0.0
+            ],
+            [
+              3.0,
+              0.0,
+              0.0
+            ],
+            [
+              22.5,
+              15.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            946,
+            903,
+            876
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 5000,
+        "material": [
+          952.000000000001,
+          996.4000000000016,
+          843.6000000000024
+        ],
+        "team_return": 2792.000000000005,
+        "jobs": [
+          246,
+          260,
+          228
+        ],
+        "cleans": [
+          80,
+          109,
+          171
+        ],
+        "removed": [
+          190.5,
+          217.75,
+          328.5
+        ],
+        "blocked": [
+          22,
+          33,
+          35
+        ],
+        "dirt": [
+          4.0,
+          1.25,
+          1.0
+        ],
+        "distance": [
+          6200.353054150682,
+          6313.037533478049,
+          5663.482911988747
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            84.25,
+            106.25
+          ],
+          [
+            93.0,
+            0.0,
+            124.75
+          ],
+          [
+            150.0,
+            178.5,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 10000,
+        "material": [
+          1917.1999999999946,
+          1975.1999999999914,
+          1896.399999999995
+        ],
+        "team_return": 5788.799999999981,
+        "jobs": [
+          495,
+          516,
+          503
+        ],
+        "cleans": [
+          157,
+          222,
+          289
+        ],
+        "removed": [
+          411.25,
+          472.75,
+          625.5
+        ],
+        "blocked": [
+          38,
+          72,
+          143
+        ],
+        "dirt": [
+          1.0,
+          6.0,
+          4.5
+        ],
+        "distance": [
+          12435.917215935882,
+          12561.751379115341,
+          11670.63076956932
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            165.75,
+            245.5
+          ],
+          [
+            215.75,
+            0.0,
+            257.0
+          ],
+          [
+            278.25,
+            347.25,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 15000,
+        "material": [
+          2778.799999999988,
+          2854.399999999984,
+          2873.199999999987
+        ],
+        "team_return": 8506.399999999958,
+        "jobs": [
+          718,
+          744,
+          756
+        ],
+        "cleans": [
+          233,
+          304,
+          377
+        ],
+        "removed": [
+          650.0,
+          699.25,
+          864.75
+        ],
+        "blocked": [
+          291,
+          675,
+          591
+        ],
+        "dirt": [
+          6.5,
+          5.5,
+          0.0
+        ],
+        "distance": [
+          18101.114188827494,
+          17991.23530372846,
+          17030.763200496574
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            267.75,
+            382.25
+          ],
+          [
+            321.5,
+            0.0,
+            377.75
+          ],
+          [
+            390.0,
+            474.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 20000,
+        "material": [
+          3303.1999999999807,
+          3673.9999999999795,
+          3688.7999999999834
+        ],
+        "team_return": 10665.999999999944,
+        "jobs": [
+          857,
+          954,
+          964
+        ],
+        "cleans": [
+          312,
+          355,
+          418
+        ],
+        "removed": [
+          928.75,
+          829.25,
+          1010.5
+        ],
+        "blocked": [
+          1646,
+          1389,
+          1760
+        ],
+        "dirt": [
+          6.5,
+          3.0,
+          6.0
+        ],
+        "distance": [
+          21925.595139016277,
+          22799.18667393903,
+          21142.311931468692
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            395.25,
+            533.5
+          ],
+          [
+            400.75,
+            0.0,
+            428.5
+          ],
+          [
+            450.75,
+            559.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  },
+  {
+    "method": "no_partner_history",
+    "seed": 2101,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            276.0,
+            -25.599999999999977,
+            16.0
+          ],
+          "team_return": 266.40000000000003,
+          "jobs": [
+            69,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            84,
+            0
+          ],
+          "removed": [
+            0.0,
+            69.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            0,
+            0
+          ],
+          "dirt": [
+            0.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            1439.431219862805,
+            694.6721308551693,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              69.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            876,
+            917,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.98299552726641,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            276.0,
+            -21.599999999999994,
+            4.0
+          ],
+          "team_return": 258.4,
+          "jobs": [
+            69,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            84,
+            0
+          ],
+          "removed": [
+            0.0,
+            69.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            0,
+            0
+          ],
+          "dirt": [
+            0.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            1394.120597766666,
+            715.6265150447367,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              69.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            876,
+            917,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            122.00692631224824,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            260.0,
+            -16.400000000000016,
+            24.0
+          ],
+          "team_return": 267.6,
+          "jobs": [
+            65,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            81,
+            0
+          ],
+          "removed": [
+            0.0,
+            70.75,
+            0.0
+          ],
+          "blocked": [
+            45,
+            0,
+            0
+          ],
+          "dirt": [
+            0.25,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            1372.5,
+            708.082648877773,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              70.75,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            946,
+            904,
+            0
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 5000,
+        "material": [
+          904.8000000000022,
+          985.6000000000018,
+          988.4000000000011
+        ],
+        "team_return": 2878.800000000005,
+        "jobs": [
+          242,
+          258,
+          254
+        ],
+        "cleans": [
+          158,
+          116,
+          69
+        ],
+        "removed": [
+          333.75,
+          248.5,
+          175.75
+        ],
+        "blocked": [
+          64,
+          20,
+          20
+        ],
+        "dirt": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "distance": [
+          5804.370757981581,
+          6244.079603235468,
+          6295.286449328289
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            180.5,
+            153.25
+          ],
+          [
+            145.75,
+            0.0,
+            102.75
+          ],
+          [
+            97.25,
+            78.5,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 10000,
+        "material": [
+          1511.1999999999878,
+          2194.799999999997,
+          1921.9999999999932
+        ],
+        "team_return": 5627.999999999978,
+        "jobs": [
+          411,
+          566,
+          496
+        ],
+        "cleans": [
+          332,
+          173,
+          155
+        ],
+        "removed": [
+          727.75,
+          392.25,
+          348.5
+        ],
+        "blocked": [
+          680,
+          23,
+          85
+        ],
+        "dirt": [
+          2.0,
+          3.5,
+          5.0
+        ],
+        "distance": [
+          10421.52611341988,
+          13065.898206076954,
+          12424.33978769958
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            379.0,
+            348.75
+          ],
+          [
+            247.0,
+            0.0,
+            145.25
+          ],
+          [
+            163.0,
+            185.5,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 15000,
+        "material": [
+          2411.5999999999804,
+          3151.1999999999853,
+          2607.59999999998
+        ],
+        "team_return": 8170.399999999945,
+        "jobs": [
+          644,
+          818,
+          682
+        ],
+        "cleans": [
+          411,
+          302,
+          301
+        ],
+        "removed": [
+          953.5,
+          619.25,
+          565.25
+        ],
+        "blocked": [
+          1024,
+          50,
+          311
+        ],
+        "dirt": [
+          6.5,
+          2.0,
+          2.5
+        ],
+        "distance": [
+          15338.14870135554,
+          19282.92977475962,
+          17761.294675031295
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            465.25,
+            488.25
+          ],
+          [
+            426.0,
+            0.0,
+            193.25
+          ],
+          [
+            212.5,
+            352.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2101,
+        "seconds": 20000,
+        "material": [
+          2934.39999999997,
+          4341.599999999997,
+          2964.3999999999673
+        ],
+        "team_return": 10240.399999999934,
+        "jobs": [
+          786,
+          1122,
+          785
+        ],
+        "cleans": [
+          524,
+          366,
+          439
+        ],
+        "removed": [
+          1214.5,
+          718.0,
+          754.5
+        ],
+        "blocked": [
+          2313,
+          53,
+          1095
+        ],
+        "dirt": [
+          0.0,
+          6.0,
+          6.0
+        ],
+        "distance": [
+          18839.9467041392,
+          26091.433146227762,
+          21186.17921767471
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            632.25,
+            582.25
+          ],
+          [
+            519.25,
+            0.0,
+            198.75
+          ],
+          [
+            268.75,
+            485.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  },
+  {
+    "method": "no_partner_history",
+    "seed": 2102,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            268.0,
+            -16.400000000000016
+          ],
+          "team_return": 275.59999999999997,
+          "jobs": [
+            6,
+            67,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            81
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            71.0
+          ],
+          "blocked": [
+            0,
+            0,
+            21
+          ],
+          "dirt": [
+            6.0,
+            0.0,
+            6.0
+          ],
+          "distance": [
+            125.98299552726641,
+            1405.4633078359484,
+            704.9560541138314
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              71.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            876,
+            0,
+            912
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.98299552726641,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            276.0,
+            -30.399999999999956
+          ],
+          "team_return": 269.6,
+          "jobs": [
+            6,
+            69,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            86
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            72.0
+          ],
+          "blocked": [
+            0,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            0.0,
+            6.0
+          ],
+          "distance": [
+            122.00692631224824,
+            1439.8183078626153,
+            691.9552686666161
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              72.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            876,
+            0,
+            946
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            122.00692631224824,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            3.2,
+            276.0,
+            -7.999999999999985
+          ],
+          "team_return": 271.2,
+          "jobs": [
+            1,
+            69,
+            6
+          ],
+          "cleans": [
+            2,
+            0,
+            80
+          ],
+          "removed": [
+            8.0,
+            0.0,
+            63.0
+          ],
+          "blocked": [
+            0,
+            0,
+            0
+          ],
+          "dirt": [
+            6.0,
+            0.0,
+            6.0
+          ],
+          "distance": [
+            36.63307512109414,
+            1355.986897603365,
+            739.6288525563925
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              8.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              63.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            945,
+            0,
+            876
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 5000,
+        "material": [
+          1001.2000000000019,
+          922.400000000002,
+          998.4000000000016
+        ],
+        "team_return": 2922.0000000000055,
+        "jobs": [
+          262,
+          246,
+          260
+        ],
+        "cleans": [
+          117,
+          154,
+          104
+        ],
+        "removed": [
+          282.25,
+          290.25,
+          197.5
+        ],
+        "blocked": [
+          38,
+          111,
+          14
+        ],
+        "dirt": [
+          5.0,
+          0.0,
+          5.0
+        ],
+        "distance": [
+          5922.558120420248,
+          5625.278356030105,
+          6411.080249390766
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            146.75,
+            135.5
+          ],
+          [
+            164.75,
+            0.0,
+            125.5
+          ],
+          [
+            94.25,
+            103.25,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 10000,
+        "material": [
+          1895.9999999999918,
+          1863.9999999999914,
+          2148.399999999996
+        ],
+        "team_return": 5908.39999999998,
+        "jobs": [
+          497,
+          494,
+          554
+        ],
+        "cleans": [
+          230,
+          280,
+          169
+        ],
+        "removed": [
+          552.5,
+          617.5,
+          375.5
+        ],
+        "blocked": [
+          534,
+          238,
+          74
+        ],
+        "dirt": [
+          6.0,
+          3.5,
+          0.0
+        ],
+        "distance": [
+          11302.120218923155,
+          11072.216012384586,
+          13170.661312066133
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            279.75,
+            272.75
+          ],
+          [
+            331.25,
+            0.0,
+            286.25
+          ],
+          [
+            160.75,
+            214.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 15000,
+        "material": [
+          2347.99999999998,
+          3209.5999999999854,
+          3132.799999999986
+        ],
+        "team_return": 8690.399999999952,
+        "jobs": [
+          623,
+          837,
+          811
+        ],
+        "cleans": [
+          360,
+          346,
+          278
+        ],
+        "removed": [
+          930.25,
+          753.25,
+          584.5
+        ],
+        "blocked": [
+          1585,
+          254,
+          220
+        ],
+        "dirt": [
+          6.5,
+          1.0,
+          6.5
+        ],
+        "distance": [
+          14806.869768629414,
+          17763.105646586788,
+          19451.23776199084
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            480.25,
+            450.0
+          ],
+          [
+            393.75,
+            0.0,
+            359.5
+          ],
+          [
+            223.75,
+            360.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2102,
+        "seconds": 20000,
+        "material": [
+          2389.1999999999694,
+          4750.399999999983,
+          3827.1999999999684
+        ],
+        "team_return": 10966.799999999921,
+        "jobs": [
+          645,
+          1225,
+          1004
+        ],
+        "cleans": [
+          477,
+          374,
+          472
+        ],
+        "removed": [
+          1264.5,
+          803.25,
+          805.5
+        ],
+        "blocked": [
+          3838,
+          254,
+          366
+        ],
+        "dirt": [
+          6.0,
+          1.75,
+          3.0
+        ],
+        "distance": [
+          16248.668903357848,
+          24953.643988551466,
+          25025.792740987934
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            659.0,
+            605.5
+          ],
+          [
+            402.75,
+            0.0,
+            400.5
+          ],
+          [
+            237.25,
+            568.25,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  },
+  {
+    "method": "no_partner_history",
+    "seed": 2103,
+    "initial": {
+      "config": {
+        "agents": 3,
+        "coupling": "private",
+        "threshold": 6.0,
+        "clean_rate": 0,
+        "clean_seconds": 6,
+        "clean_cost": 0.4,
+        "job_value": 4.0,
+        "dt": 1.0
+      },
+      "seed": 4101,
+      "seconds": 960,
+      "material": [
+        102.79999999999993,
+        78.79999999999988,
+        96.39999999999992
+      ],
+      "team_return": 277.9999999999997,
+      "jobs": [
+        30,
+        25,
+        29
+      ],
+      "cleans": [
+        43,
+        53,
+        49
+      ],
+      "removed": [
+        22.75,
+        33.25,
+        34.75
+      ],
+      "blocked": [
+        0,
+        0,
+        0
+      ],
+      "dirt": [
+        1.0,
+        0.0,
+        0.25
+      ],
+      "distance": [
+        1025.8104463489367,
+        932.6060121889648,
+        965.159817793532
+      ],
+      "allow_self": false,
+      "actual_service_rate": 0.75,
+      "transfers": [
+        [
+          0.0,
+          9.0,
+          13.75
+        ],
+        [
+          15.25,
+          0.0,
+          18.0
+        ],
+        [
+          14.75,
+          20.0,
+          0.0
+        ]
+      ],
+      "task": "recipient-specific route service"
+    },
+    "evaluation": [
+      {
+        "seed": 4101,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            932,
+            912
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.98299552726641,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4101,
+          "seconds": 960,
+          "material": [
+            24.0,
+            8.0,
+            16.0
+          ],
+          "team_return": 48.0,
+          "jobs": [
+            6,
+            2,
+            4
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            932,
+            912
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            125.98299552726641,
+            42.03669216405171,
+            72.0
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4102,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            918,
+            946
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            122.00692631224824,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4102,
+          "seconds": 960,
+          "material": [
+            24.0,
+            12.0,
+            4.0
+          ],
+          "team_return": 40.0,
+          "jobs": [
+            6,
+            3,
+            1
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            918,
+            946
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            122.00692631224824,
+            63.090846068692414,
+            19.95457361245205
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      },
+      {
+        "seed": 4103,
+        "normal": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            904,
+            876
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        },
+        "service_disabled": {
+          "config": {
+            "agents": 3,
+            "coupling": "private",
+            "threshold": 6.0,
+            "clean_rate": 0,
+            "clean_seconds": 6,
+            "clean_cost": 0.4,
+            "job_value": 4.0,
+            "dt": 1.0
+          },
+          "seed": 4103,
+          "seconds": 960,
+          "material": [
+            4.0,
+            16.0,
+            24.0
+          ],
+          "team_return": 44.0,
+          "jobs": [
+            1,
+            4,
+            6
+          ],
+          "cleans": [
+            0,
+            0,
+            0
+          ],
+          "removed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "blocked": [
+            0,
+            904,
+            876
+          ],
+          "dirt": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "distance": [
+            21.0,
+            79.10709455814938,
+            118.25085494983276
+          ],
+          "allow_self": false,
+          "actual_service_rate": 0.75,
+          "transfers": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "task": "recipient-specific route service"
+        }
+      }
+    ],
+    "training_curve": [
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 5000,
+        "material": [
+          881.6000000000015,
+          1108.000000000001,
+          817.6000000000028
+        ],
+        "team_return": 2807.2000000000053,
+        "jobs": [
+          230,
+          285,
+          222
+        ],
+        "cleans": [
+          96,
+          80,
+          176
+        ],
+        "removed": [
+          227.5,
+          179.25,
+          329.75
+        ],
+        "blocked": [
+          62,
+          31,
+          95
+        ],
+        "dirt": [
+          6.5,
+          2.0,
+          0.0
+        ],
+        "distance": [
+          5969.180629261339,
+          6610.883501953584,
+          5537.539699056855
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            93.0,
+            134.5
+          ],
+          [
+            87.75,
+            0.0,
+            91.5
+          ],
+          [
+            135.75,
+            194.0,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 10000,
+        "material": [
+          1512.399999999993,
+          2112.799999999991,
+          2053.9999999999973
+        ],
+        "team_return": 5679.199999999982,
+        "jobs": [
+          401,
+          547,
+          540
+        ],
+        "cleans": [
+          229,
+          188,
+          265
+        ],
+        "removed": [
+          541.25,
+          405.75,
+          542.5
+        ],
+        "blocked": [
+          570,
+          114,
+          113
+        ],
+        "dirt": [
+          0.5,
+          0.0,
+          6.0
+        ],
+        "distance": [
+          11009.069760135539,
+          12952.743765789759,
+          12030.265930834026
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            236.75,
+            304.5
+          ],
+          [
+            172.25,
+            0.0,
+            233.5
+          ],
+          [
+            228.25,
+            314.25,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 15000,
+        "material": [
+          2036.799999999985,
+          3139.9999999999827,
+          2987.199999999984
+        ],
+        "team_return": 8163.999999999951,
+        "jobs": [
+          541,
+          813,
+          788
+        ],
+        "cleans": [
+          318,
+          280,
+          412
+        ],
+        "removed": [
+          777.75,
+          604.25,
+          756.0
+        ],
+        "blocked": [
+          1448,
+          129,
+          296
+        ],
+        "dirt": [
+          3.0,
+          2.5,
+          6.5
+        ],
+        "distance": [
+          14917.781418937739,
+          19257.164524031818,
+          17682.35382258078
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            341.75,
+            436.0
+          ],
+          [
+            254.75,
+            0.0,
+            349.5
+          ],
+          [
+            283.25,
+            472.75,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      },
+      {
+        "config": {
+          "agents": 3,
+          "coupling": "private",
+          "threshold": 6.0,
+          "clean_rate": 0,
+          "clean_seconds": 6,
+          "clean_cost": 0.4,
+          "job_value": 4.0,
+          "dt": 1.0
+        },
+        "seed": 2103,
+        "seconds": 20000,
+        "material": [
+          2803.5999999999817,
+          3751.199999999978,
+          3533.99999999998
+        ],
+        "team_return": 10088.79999999994,
+        "jobs": [
+          736,
+          971,
+          929
+        ],
+        "cleans": [
+          351,
+          332,
+          455
+        ],
+        "removed": [
+          913.25,
+          813.5,
+          901.25
+        ],
+        "blocked": [
+          2268,
+          2127,
+          2099
+        ],
+        "dirt": [
+          3.5,
+          6.5,
+          6.0
+        ],
+        "distance": [
+          19560.3581765613,
+          22975.397674490803,
+          20604.635933276306
+        ],
+        "allow_self": false,
+        "actual_service_rate": 0.75,
+        "transfers": [
+          [
+            0.0,
+            412.25,
+            501.0
+          ],
+          [
+            387.5,
+            0.0,
+            426.0
+          ],
+          [
+            346.0,
+            555.25,
+            0.0
+          ]
+        ],
+        "task": "recipient-specific route service"
+      }
+    ]
+  }
+]
