@@ -1,0 +1,34 @@
+{
+  "status": "Prepared before remaining training seeds complete; evaluation not launched",
+  "purpose": "Extend frozen-policy assessment beyond the previously assessed first training population",
+  "training_conditions": ["history1_original", "history5_original", "history10_original", "history5_corrected", "random_original", "random_corrected"],
+  "population_repetitions": [0, 1, 2],
+  "checkpoint_round": 200000,
+  "evaluation_world_seeds": [10000, 10001, 10002, 10003, 10004, 10005, 10006, 10007],
+  "rounds_per_world": 1000,
+  "modes": {
+    "learned_selection_training": ["self", "random"],
+    "random_selection_training": ["random"]
+  },
+  "case_count": 30,
+  "world_count": 240,
+  "gate": "All six training batches must finish all three 200000-round repetitions before any evaluation starts",
+  "selection": "Every declared population; final fixed checkpoint only; no selection by cooperation or return",
+  "evaluation": "Frozen parameters, original stored player exploration and stochastic selector behavior, fresh histories; no adaptation",
+  "measures": [
+    "Mutual CC encounter fraction and cooperative-action fraction",
+    "Every player's cumulative private return and private payoff per encounter",
+    "Within-population learned-selection minus random-selection differences averaged over the eight paired world seeds",
+    "Random-trained controls compared at population level; player identities across separate training regimes are not matched individuals"
+  ],
+  "aggregation": "Report all three population values, then mean and descriptive standard error across populations; evaluation worlds and players are nested observations, not independent training replications",
+  "limits": [
+    "Extension of reproduction, not a paper-reported frozen-evaluation protocol",
+    "Previously inspected seed0 outcomes make this an explicitly declared extension, not a fully outcome-blind experiment",
+    "Three populations rather than paper20; no intrinsic-altruism identification",
+    "Evaluation-time random selection is a distinct intervention from random-selection training",
+    "Shared world seeds do not guarantee identical random events after policies diverge",
+    "Global histories, source adapter and known source-code issues remain; no robotic or local-information claim",
+    "No cross-population partner replacement or continued learning in this assessment"
+  ]
+}

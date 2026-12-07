@@ -1,0 +1,22 @@
+{
+  "status": "Checkpoint integrity verified; no performance comparison",
+  "runs": [
+    {
+      "history_length": 1,
+      "checkpoint_sha256": "79f7789976b7eabf4da16028c134cb7acbc3fae3983fb9d8537fac831fbe2e9e",
+      "actors": 64,
+      "checked_input_layers": 224,
+      "input_dimension": 2,
+      "rounds": 100000
+    },
+    {
+      "history_length": 10,
+      "checkpoint_sha256": "d0551e75b8ca2817bf960782a3b30ffa2cabfc4c92e2e5f7b52a9e3cd65565ac",
+      "actors": 64,
+      "checked_input_layers": 224,
+      "input_dimension": 20,
+      "rounds": 100000
+    }
+  ],
+  "limits": "Policy parameters only, not optimizer resume; early checkpoints; no cooperation conclusion."
+}
