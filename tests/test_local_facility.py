@@ -4,7 +4,7 @@ import numpy as np
 
 from uavsim.directed_facility import DirectedWorld
 from uavsim.facility_observation import observe
-from uavsim.local_facility import LocalLearner, train
+from uavsim.local_facility import LocalLearner, train, frozen_population, rollout
 
 
 class LocalLearningTests(unittest.TestCase):
@@ -54,6 +54,36 @@ class LocalLearningTests(unittest.TestCase):
         self.assertTrue(all(a.updates > 0 for a in learners))
         self.assertTrue(all(np.isfinite(list(a.q.values())).all() for a in learners))
         self.assertTrue(np.allclose(world.total, 4*world.jobs-.4*world.cleans))
+
+    def test_evaluation_discards_training_history_and_preserves_source(self):
+        trained, _ = train(3, 21, steps=100, max_age=10)
+        source = copy.deepcopy(trained)
+        first = rollout(trained, 7001, steps=100, record=True)
+        for a, b in zip(trained, source):
+            self.assertEqual(a.q, b.q)
+            self.assertEqual(a.memory.__dict__, b.memory.__dict__)
+            self.assertEqual(a.rng.bit_generator.state, b.rng.bit_generator.state)
+            self.assertEqual(a.pending, b.pending)
+            self.assertEqual(a.accumulated, b.accumulated)
+        # Destroy the old trajectories while preserving only the Q tables.
+        for agent in trained:
+            agent.memory.gauges = [(999999, 100.)] * 3
+            agent.memory.time = 999999
+            agent.accumulated = 999999
+            agent.rng.random(50)
+        second = rollout(trained, 7001, steps=100, record=True)
+        self.assertEqual(first.trace, second.trace)
+        self.assertEqual(first.events, second.events)
+        self.assertEqual(len(first.trace), 101)
+        self.assertTrue(np.allclose(np.sum([e['reward'] for e in first.events], axis=0), first.total))
+
+    def test_frozen_population_rejects_wrong_identity_and_invalid_values(self):
+        agents = [LocalLearner(i, 3, i) for i in range(3)]
+        with self.assertRaises(ValueError):
+            frozen_population(agents[::-1], 1)
+        agents[0].q[(0,)] = float('nan')
+        with self.assertRaises(ValueError):
+            frozen_population(agents, 1)
 
 
 if __name__ == '__main__':

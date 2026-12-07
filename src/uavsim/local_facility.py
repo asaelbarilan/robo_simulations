@@ -94,3 +94,41 @@ does not supply social rewards, peer payoffs, world state or scripted partners.
         for i, agent in enumerate(learners):
             agent.reward(float(rewards[i]))
     return learners, world
+
+
+def frozen_population(trained, seed):
+    """Copy values only: no training history, partial returns or RNG is reused."""
+    count = len(trained)
+    if not 2 <= count <= 10:
+        raise ValueError('population size')
+    clones = []
+    for i, source in enumerate(trained):
+        if source.identity != i or source.agents != count:
+            raise ValueError('ordered population required')
+        if not all(math.isfinite(float(value)) for value in source.q.values()):
+            raise ValueError('nonfinite policy')
+        target = LocalLearner(i, count, seed+800000+i, source.max_age, source.gamma, source.rate)
+        target.q = source.q.copy()
+        clones.append(target)
+    return clones
+
+
+def rollout(trained, seed, steps=1920, radius=5., record=False):
+    """Evaluate all supplied policies unchanged; optionally retain native replay.
+
+No exploration beyond random tie breaking. Return the exact measured world so
+its native trace can be rendered, without rerunning or selecting a better seed.
+"""
+    if steps <= 0:
+        raise ValueError('steps')
+    agents = frozen_population(trained, seed)
+    before = [agent.q.copy() for agent in agents]
+    world = DirectedWorld(len(agents), seed, False, record=record)
+    for _ in range(steps):
+        actions = [agent.decision(observe(world, i, radius), learning=False)
+                   for i, agent in enumerate(agents)]
+        rewards = world.step(actions)
+        for i, agent in enumerate(agents):
+            agent.reward(float(rewards[i]))
+    assert all(agent.q == saved and agent.updates == 0 for agent, saved in zip(agents, before))
+    return world
