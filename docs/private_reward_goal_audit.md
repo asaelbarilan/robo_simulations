@@ -794,3 +794,38 @@ prefix/hash/private-payoff validation passed455+453=908completed branches.
 The CleanUp300M run and all six Graph-IPD training batches were still running.
 These counts are a dated operational snapshot, not statistical results or a
 completion claim. The active goal remains incomplete.
+
+
+## 2026-12-07: completed repeated-future intervention study
+
+Both batch processes exited successfully: 512 branches per condition, 1,024
+total. The complete report command validated all branch checkpoint/prefix/RNG
+and private-payoff invariants and summarized 64 fixed states. Each state has
+eight paired C-versus-D futures. Source populations are repetition0 at20k,
+not the200k checkpoints; this is one training population per code condition.
+Policies remain frozen while responding to changed histories. No social reward
+or further partner learning was introduced.
+
+Among policy-selected/preferred helping states (original8, corrected15),
+counts with mean actor effect negative and others-total positive, and counts
+with both means positive, respectively:
+
+|Condition|Horizon|Discount|Costly helping|Mutual gain|
+|---|---:|---:|---:|---:|
+|Original|10|1|7|0|
+|Corrected|10|1|0|7|
+|Original|1000|1|1|0|
+|Corrected|1000|1|5|1|
+|Original|1000|0.99|6|0|
+|Corrected|1000|0.99|3|6|
+
+These are signs of eight-future sample means, not significance tests or
+proof of expected sacrifice. Remaining states may harm others or have zero
+effects; the two columns do not partition all states. The plotted uncertainty
+is one Monte Carlo standard error, not a confidence interval. Horizon and
+discount dependence preclude a single categorical altruism conclusion.
+
+Artifact: examples/graph_ipd_repeated_future_analysis_v1/index.html, with all
+raw summarized futures in result.json and four plots. Mobile390 light/dark
+and desktop1280 overflow/image-load checks passed. Broader training continues;
+the active goal remains incomplete.
