@@ -4,6 +4,15 @@ Living research status, 2026-12-06. The goal remains active. No thesis or novelt
 
 ## Current status, 7 December 2026
 
+The all-seed Graph-IPD report renderer is prepared in
+`scripts/graph_ipd_all_seeds_report.py`. It refuses partial batches before
+reading outcomes or writing artifacts. Once all18 populations are audited,
+it checks raw-summary hashes, seed identities and summary statistics, then
+shows every seed and mean +/-1SE for mutual CC and C-action fractions separately.
+Compilation and the current incomplete-study refusal passed. No full report
+has been generated; visual QA and scientific interpretation await completed data.
+This change does not touch active trainers or evaluators.
+
 Latest anchor reconstruction revision is **v4**. v2 stopped after50 complete
 cases at profile0/private/seed1726; v3's200000 projection cap also failed later
 within that case. Both failures and all completed rows are preserved. The v4
